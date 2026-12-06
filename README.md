@@ -1,5 +1,7 @@
 # Clasificación de riesgo de las empresas supervisadas por la SBS
 
+**Dashboard en línea:** https://clasificacion-riesgo-sbs.streamlit.app/
+
 **Curso:** Formulación, Evaluación y Gestión de Proyectos
 
 **Integrantes:**
