@@ -1,0 +1,9 @@
+[browser]
+gatherUsageStats = false
+
+# Colores de acento para el modo claro y el oscuro (el dashboard sigue el tema del sistema).
+[theme.light]
+primaryColor = "#2a78d6"
+
+[theme.dark]
+primaryColor = "#3987e5"

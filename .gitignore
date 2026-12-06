@@ -1,0 +1,8 @@
+# Entorno de Python (cada integrante crea el suyo)
+.venv/
+__pycache__/
+
+# Archivos de trabajo del scraper: no hacen falta para el dashboard
+data/html/
+# Informes PDF de las clasificadoras: se consultan desde los enlaces de la SBS
+data/pdfs/
