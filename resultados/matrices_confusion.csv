@@ -71,12 +71,12 @@ cambio,Random Forest,Mantiene,Sube,3
 cambio,Random Forest,Sube,Baja,2
 cambio,Random Forest,Sube,Mantiene,39
 cambio,Random Forest,Sube,Sube,2
-cambio,LightGBM,Baja,Baja,11
-cambio,LightGBM,Baja,Mantiene,40
+cambio,LightGBM,Baja,Baja,10
+cambio,LightGBM,Baja,Mantiene,41
 cambio,LightGBM,Baja,Sube,0
-cambio,LightGBM,Mantiene,Baja,17
-cambio,LightGBM,Mantiene,Mantiene,609
-cambio,LightGBM,Mantiene,Sube,6
+cambio,LightGBM,Mantiene,Baja,20
+cambio,LightGBM,Mantiene,Mantiene,607
+cambio,LightGBM,Mantiene,Sube,5
 cambio,LightGBM,Sube,Baja,2
 cambio,LightGBM,Sube,Mantiene,39
 cambio,LightGBM,Sube,Sube,2

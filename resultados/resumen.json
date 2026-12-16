@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16 12:49",
+  "generado": "2026-12-16 18:02",
   "filas_modelo": 1278,
   "entidades": 57,
   "variables": 63,
@@ -43,5 +43,5 @@
     "corte_actual": "2026-10",
     "entidades": 41
   },
-  "segundos": 328.6
+  "segundos": 245.7
 }

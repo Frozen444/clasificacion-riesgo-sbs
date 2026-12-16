@@ -1,31 +1,31 @@
 ﻿modelo,parametros,macro_f1_validacion,balanced_accuracy_validacion,log_loss_validacion,elegido,puntaje_seleccion,objetivo
-Regresión logística,"{""modelo__C"": 0.3}",0.9813732871960615,0.9838667707520167,0.15255343607051,True,0.9826200289740391,categoria
-Regresión logística,"{""modelo__C"": 2.0}",0.9699759259582574,0.9693165062017521,0.13470100873710425,False,,categoria
-Regresión logística,"{""modelo__C"": 0.05}",0.9612200859715297,0.9662373145979704,0.23242597593108386,False,,categoria
-Random Forest,"{""modelo__min_samples_leaf"": 2, ""modelo__max_features"": 0.3}",0.9886804323451862,0.9905672651574292,0.08286565662905253,True,0.9896238487513077,categoria
+Regresión logística,"{""modelo__C"": 0.3}",0.9813732871960615,0.9838667707520167,0.15255343607058744,True,0.9826200289740391,categoria
+Regresión logística,"{""modelo__C"": 2.0}",0.9699759259582574,0.9693165062017521,0.13470100873710208,False,,categoria
+Regresión logística,"{""modelo__C"": 0.05}",0.9612200859715297,0.9662373145979704,0.23242597593108424,False,,categoria
+Random Forest,"{""modelo__min_samples_leaf"": 2, ""modelo__max_features"": 0.3}",0.9886804323451862,0.9905672651574292,0.08286565662905254,True,0.9896238487513077,categoria
 Random Forest,"{""modelo__min_samples_leaf"": 2, ""modelo__max_features"": ""sqrt""}",0.9886804323451862,0.9905672651574292,0.1476824478354998,False,,categoria
-Random Forest,"{""modelo__min_samples_leaf"": 8, ""modelo__max_features"": 0.3}",0.9847424121581937,0.9878350247202706,0.12119507731445818,False,,categoria
+Random Forest,"{""modelo__min_samples_leaf"": 8, ""modelo__max_features"": 0.3}",0.9847424121581937,0.9878350247202706,0.12119507731445817,False,,categoria
 Random Forest,"{""modelo__min_samples_leaf"": 8, ""modelo__max_features"": ""sqrt""}",0.9813732871960615,0.9838667707520167,0.22415677763213177,False,,categoria
-LightGBM,"{""num_leaves"": 15, ""min_child_samples"": 10, ""reg_lambda"": 1.0}",0.9886804323451862,0.9905672651574292,0.07533543966895757,True,0.9896238487513077,categoria
-LightGBM,"{""num_leaves"": 7, ""min_child_samples"": 10, ""reg_lambda"": 1.0}",0.9886804323451862,0.9905672651574292,0.07756902174092443,False,,categoria
-LightGBM,"{""num_leaves"": 15, ""min_child_samples"": 30, ""reg_lambda"": 1.0}",0.9886804323451862,0.9905672651574292,0.07757599569280016,False,,categoria
-LightGBM,"{""num_leaves"": 7, ""min_child_samples"": 30, ""reg_lambda"": 1.0}",0.9886804323451862,0.9905672651574292,0.07768615148976855,False,,categoria
-Red neuronal (MLP),"{""modelo__hidden_layer_sizes"": [64, 32], ""modelo__alpha"": 0.1}",0.9516480595427964,0.9583008066614624,0.18630207126927678,True,0.9625877176503985,categoria
-Red neuronal (MLP),"{""modelo__hidden_layer_sizes"": [64, 32], ""modelo__alpha"": 0.001}",0.9482153415113536,0.9543325526932085,0.18582725869509847,False,,categoria
-Red neuronal (MLP),"{""modelo__hidden_layer_sizes"": [32], ""modelo__alpha"": 0.1}",0.8950453026699979,0.9059328649492584,0.3704596898966746,False,,categoria
-Red neuronal (MLP),"{""modelo__hidden_layer_sizes"": [32], ""modelo__alpha"": 0.001}",0.8913165266106442,0.9032006245120998,0.37256915136843843,False,,categoria
-Regresión logística,"{""modelo__C"": 2.0}",0.3308667775278799,0.3699112978524743,1.5161553798151486,True,0.3503890376901771,cambio
-Regresión logística,"{""modelo__C"": 0.3}",0.3197506652668,0.38496732026143793,1.2786212201008311,False,,cambio
-Regresión logística,"{""modelo__C"": 0.05}",0.3099586866710154,0.39037114845938375,1.1294106479155328,False,,cambio
+LightGBM,"{""num_leaves"": 15, ""min_child_samples"": 10, ""reg_lambda"": 1.0}",0.9886804323451862,0.9905672651574292,0.0752232315351125,True,0.9896238487513077,categoria
+LightGBM,"{""num_leaves"": 7, ""min_child_samples"": 30, ""reg_lambda"": 1.0}",0.9886804323451862,0.9905672651574292,0.07753118160179559,False,,categoria
+LightGBM,"{""num_leaves"": 15, ""min_child_samples"": 30, ""reg_lambda"": 1.0}",0.9886804323451862,0.9905672651574292,0.07754736581254892,False,,categoria
+LightGBM,"{""num_leaves"": 7, ""min_child_samples"": 10, ""reg_lambda"": 1.0}",0.9886804323451862,0.9905672651574292,0.07758090259726931,False,,categoria
+Red neuronal (MLP),"{""modelo__hidden_layer_sizes"": [64, 32], ""modelo__alpha"": 0.1}",0.9516480595427964,0.9583008066614624,0.18630207126927623,True,0.9625877176503985,categoria
+Red neuronal (MLP),"{""modelo__hidden_layer_sizes"": [64, 32], ""modelo__alpha"": 0.001}",0.9482153415113536,0.9543325526932085,0.18582725869509797,False,,categoria
+Red neuronal (MLP),"{""modelo__hidden_layer_sizes"": [32], ""modelo__alpha"": 0.1}",0.8950453026699979,0.9059328649492584,0.3704596898966759,False,,categoria
+Red neuronal (MLP),"{""modelo__hidden_layer_sizes"": [32], ""modelo__alpha"": 0.001}",0.8913165266106442,0.9032006245120998,0.3725691513684396,False,,categoria
+Regresión logística,"{""modelo__C"": 2.0}",0.3308667775278799,0.3699112978524743,1.5161553776175158,True,0.3503890376901771,cambio
+Regresión logística,"{""modelo__C"": 0.3}",0.3197506652668,0.38496732026143793,1.278621220100867,False,,cambio
+Regresión logística,"{""modelo__C"": 0.05}",0.3099586866710154,0.39037114845938375,1.1294106479155401,False,,cambio
 Random Forest,"{""modelo__min_samples_leaf"": 8, ""modelo__max_features"": 0.3}",0.39154786150712834,0.40126050420168075,0.5381537659903245,True,0.39640418285440454,cambio
 Random Forest,"{""modelo__min_samples_leaf"": 8, ""modelo__max_features"": ""sqrt""}",0.3882910740053597,0.399859943977591,0.562569000253933,False,,cambio
 Random Forest,"{""modelo__min_samples_leaf"": 2, ""modelo__max_features"": ""sqrt""}",0.3122529644268775,0.3319327731092437,0.43415282297228414,False,,cambio
 Random Forest,"{""modelo__min_samples_leaf"": 2, ""modelo__max_features"": 0.3}",0.31084656084656087,0.3291316526610644,0.43997160714139133,False,,cambio
-LightGBM,"{""num_leaves"": 15, ""min_child_samples"": 10, ""reg_lambda"": 1.0}",0.39887084570164716,0.38883053221288516,0.5502041205493723,True,0.39385068895726616,cambio
-LightGBM,"{""num_leaves"": 7, ""min_child_samples"": 10, ""reg_lambda"": 1.0}",0.38239050409435804,0.381827731092437,0.5532740433200617,False,,cambio
-LightGBM,"{""num_leaves"": 15, ""min_child_samples"": 30, ""reg_lambda"": 1.0}",0.37655359312213815,0.3804271708683474,0.5432328403602077,False,,cambio
-LightGBM,"{""num_leaves"": 7, ""min_child_samples"": 30, ""reg_lambda"": 1.0}",0.37655359312213815,0.3804271708683474,0.5432599714539404,False,,cambio
-Red neuronal (MLP),"{""modelo__hidden_layer_sizes"": [64, 32], ""modelo__alpha"": 0.001}",0.2793000156465317,0.2891923436041083,0.9371617458912095,True,0.3084642422184007,cambio
-Red neuronal (MLP),"{""modelo__hidden_layer_sizes"": [64, 32], ""modelo__alpha"": 0.1}",0.27786400261647787,0.28779178338001865,0.9353920458076421,False,,cambio
-Red neuronal (MLP),"{""modelo__hidden_layer_sizes"": [32], ""modelo__alpha"": 0.1}",0.26666595098100504,0.40101540616246495,1.1097173757304457,False,,cambio
-Red neuronal (MLP),"{""modelo__hidden_layer_sizes"": [32], ""modelo__alpha"": 0.001}",0.25275657336726043,0.39121148459383753,1.1264257527461985,False,,cambio
+LightGBM,"{""num_leaves"": 15, ""min_child_samples"": 10, ""reg_lambda"": 1.0}",0.39453386988598255,0.38742997198879553,0.5492379749439125,True,0.39098192093738904,cambio
+LightGBM,"{""num_leaves"": 7, ""min_child_samples"": 10, ""reg_lambda"": 1.0}",0.38239050409435804,0.381827731092437,0.5565726425806846,False,,cambio
+LightGBM,"{""num_leaves"": 15, ""min_child_samples"": 30, ""reg_lambda"": 1.0}",0.3797450014488554,0.381827731092437,0.5470555990462153,False,,cambio
+LightGBM,"{""num_leaves"": 7, ""min_child_samples"": 30, ""reg_lambda"": 1.0}",0.37655359312213815,0.3804271708683474,0.5404917951568616,False,,cambio
+Red neuronal (MLP),"{""modelo__hidden_layer_sizes"": [64, 32], ""modelo__alpha"": 0.001}",0.2793000156465317,0.2891923436041083,0.9371617458912201,True,0.3084642422184007,cambio
+Red neuronal (MLP),"{""modelo__hidden_layer_sizes"": [64, 32], ""modelo__alpha"": 0.1}",0.27786400261647787,0.28779178338001865,0.9353920458076529,False,,cambio
+Red neuronal (MLP),"{""modelo__hidden_layer_sizes"": [32], ""modelo__alpha"": 0.1}",0.26666595098100504,0.40101540616246495,1.1097173757304466,False,,cambio
+Red neuronal (MLP),"{""modelo__hidden_layer_sizes"": [32], ""modelo__alpha"": 0.001}",0.25275657336726043,0.39121148459383753,1.1264257527461987,False,,cambio

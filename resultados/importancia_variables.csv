@@ -1,67 +1,67 @@
 ﻿objetivo,modelo,variable,importancia
-categoria,Regresión logística,nota,0.09583895810091476
-categoria,Regresión logística,nota_t1,0.08038929633273595
-categoria,Regresión logística,nota_t2,0.07580908969010944
-categoria,Regresión logística,delta_1,0.009684858762036326
-categoria,Regresión logística,delta_2,0.01577647396664873
-categoria,Regresión logística,n_clasificadoras,0.008875931887944874
-categoria,Regresión logística,dispersion,0.01577260401621864
-categoria,Regresión logística,subio_t,0.009029106876229001
-categoria,Regresión logística,bajo_t,0.007031677126971015
-categoria,Regresión logística,semestres_igual,0.007596102215727588
-categoria,Regresión logística,rcg,0.014314033846577553
-categoria,Regresión logística,pasivo_capital,0.007439504407087536
-categoria,Regresión logística,morosidad,0.006378119376573314
-categoria,Regresión logística,alto_riesgo_u,0.026384503478584707
-categoria,Regresión logística,provisiones,0.019752365778192574
-categoria,Regresión logística,gastos_adm,0.02077583078613335
-categoria,Regresión logística,gastos_margen,0.016900317585903022
-categoria,Regresión logística,ing_fin_activo,0.013532286679870172
-categoria,Regresión logística,roe,0.008632145821204753
-categoria,Regresión logística,roa,0.012065371580274558
-categoria,Regresión logística,liquidez_mn,0.01795805589014716
-categoria,Regresión logística,liquidez_me,0.009580198592371192
-categoria,Regresión logística,log_activo,0.05081836092288155
-categoria,Regresión logística,patrimonio_activo,0.02887628800177887
-categoria,Regresión logística,log_creditos_personal,0.006742295434749721
-categoria,Regresión logística,morosidad_d6,0.006365237213202423
-categoria,Regresión logística,alto_riesgo_u_d6,0.00296916271172074
-categoria,Regresión logística,rcg_d6,0.0011343243263433418
-categoria,Regresión logística,roe_d6,0.011011968543873457
-categoria,Regresión logística,roa_d6,0.0037674169505704227
-categoria,Regresión logística,liquidez_mn_d6,0.003180647063395214
-categoria,Regresión logística,provisiones_d6,0.0022951243707924496
-categoria,Regresión logística,gastos_margen_d6,0.005645059421778985
-categoria,Regresión logística,patrimonio_activo_d6,0.004457225651271487
-categoria,Regresión logística,morosidad_d12,0.005339740847719461
-categoria,Regresión logística,alto_riesgo_u_d12,0.005441651175828125
-categoria,Regresión logística,rcg_d12,0.001138191767523508
-categoria,Regresión logística,roe_d12,0.005937618763988464
-categoria,Regresión logística,roa_d12,0.013360306220989795
-categoria,Regresión logística,liquidez_mn_d12,0.00942628885234113
-categoria,Regresión logística,provisiones_d12,0.0034006972634284837
-categoria,Regresión logística,gastos_margen_d12,0.010384715993596067
-categoria,Regresión logística,patrimonio_activo_d12,0.006564171114537552
-categoria,Regresión logística,crec_activo_12,0.0049760580446995785
-categoria,Regresión logística,morosidad_vol12,0.006969235646639021
-categoria,Regresión logística,roe_vol12,0.007503471666689515
-categoria,Regresión logística,roa_vol12,0.01222388694035532
-categoria,Regresión logística,rcg_vol12,0.005637335275537687
-categoria,Regresión logística,liquidez_mn_vol12,0.008830215699709088
-categoria,Regresión logística,morosidad_pend12,0.009083642466791652
-categoria,Regresión logística,roe_pend12,0.01486313877093253
-categoria,Regresión logística,morosidad_rel,0.017659978107641094
-categoria,Regresión logística,alto_riesgo_u_rel,0.0057385646382049306
-categoria,Regresión logística,roe_rel,0.01620673542783957
-categoria,Regresión logística,rcg_rel,0.01729705403729147
-categoria,Regresión logística,log_activo_rel,0.025736978866037936
-categoria,Regresión logística,gastos_margen_rel,0.015509383012048426
-categoria,Regresión logística,liquidez_mn_rel,0.006698531200042184
-categoria,Regresión logística,pct_tamano,0.03179793812899164
-categoria,Regresión logística,tipo_Banco,0.029368412572417655
-categoria,Regresión logística,tipo_Financiera,0.01569637365640772
-categoria,Regresión logística,tipo_Caja Municipal,0.04168858501840734
-categoria,Regresión logística,tipo_Caja Rural,0.01874115541254833
+categoria,Regresión logística,nota,0.09583895810092685
+categoria,Regresión logística,nota_t1,0.08038929633274533
+categoria,Regresión logística,nota_t2,0.07580908969011681
+categoria,Regresión logística,delta_1,0.009684858762029432
+categoria,Regresión logística,delta_2,0.015776473966649007
+categoria,Regresión logística,n_clasificadoras,0.008875931887943405
+categoria,Regresión logística,dispersion,0.015772604016218262
+categoria,Regresión logística,subio_t,0.009029106876220553
+categoria,Regresión logística,bajo_t,0.007031677126975015
+categoria,Regresión logística,semestres_igual,0.007596102215727549
+categoria,Regresión logística,rcg,0.014314033846578256
+categoria,Regresión logística,pasivo_capital,0.007439504407071816
+categoria,Regresión logística,morosidad,0.006378119376564633
+categoria,Regresión logística,alto_riesgo_u,0.026384503478579877
+categoria,Regresión logística,provisiones,0.0197523657782012
+categoria,Regresión logística,gastos_adm,0.02077583078612895
+categoria,Regresión logística,gastos_margen,0.016900317585900944
+categoria,Regresión logística,ing_fin_activo,0.013532286679865724
+categoria,Regresión logística,roe,0.00863214582120789
+categoria,Regresión logística,roa,0.012065371580276549
+categoria,Regresión logística,liquidez_mn,0.017958055890158673
+categoria,Regresión logística,liquidez_me,0.009580198592371036
+categoria,Regresión logística,log_activo,0.050818360922881195
+categoria,Regresión logística,patrimonio_activo,0.028876288001784656
+categoria,Regresión logística,log_creditos_personal,0.0067422954347462465
+categoria,Regresión logística,morosidad_d6,0.006365237213202121
+categoria,Regresión logística,alto_riesgo_u_d6,0.0029691627117239047
+categoria,Regresión logística,rcg_d6,0.0011343243263535012
+categoria,Regresión logística,roe_d6,0.011011968543875785
+categoria,Regresión logística,roa_d6,0.0037674169505704344
+categoria,Regresión logística,liquidez_mn_d6,0.0031806470633863756
+categoria,Regresión logística,provisiones_d6,0.0022951243707822833
+categoria,Regresión logística,gastos_margen_d6,0.005645059421781224
+categoria,Regresión logística,patrimonio_activo_d6,0.004457225651269972
+categoria,Regresión logística,morosidad_d12,0.0053397408477246925
+categoria,Regresión logística,alto_riesgo_u_d12,0.005441651175819614
+categoria,Regresión logística,rcg_d12,0.0011381917675216881
+categoria,Regresión logística,roe_d12,0.005937618763992106
+categoria,Regresión logística,roa_d12,0.013360306220986615
+categoria,Regresión logística,liquidez_mn_d12,0.009426288852345178
+categoria,Regresión logística,provisiones_d12,0.0034006972634242987
+categoria,Regresión logística,gastos_margen_d12,0.01038471599359187
+categoria,Regresión logística,patrimonio_activo_d12,0.00656417111453827
+categoria,Regresión logística,crec_activo_12,0.004976058044703472
+categoria,Regresión logística,morosidad_vol12,0.006969235646638364
+categoria,Regresión logística,roe_vol12,0.0075034716666886325
+categoria,Regresión logística,roa_vol12,0.01222388694035308
+categoria,Regresión logística,rcg_vol12,0.005637335275531821
+categoria,Regresión logística,liquidez_mn_vol12,0.008830215699704616
+categoria,Regresión logística,morosidad_pend12,0.009083642466799869
+categoria,Regresión logística,roe_pend12,0.014863138770937792
+categoria,Regresión logística,morosidad_rel,0.017659978107639522
+categoria,Regresión logística,alto_riesgo_u_rel,0.005738564638202424
+categoria,Regresión logística,roe_rel,0.01620673542784169
+categoria,Regresión logística,rcg_rel,0.017297054037287506
+categoria,Regresión logística,log_activo_rel,0.02573697886603749
+categoria,Regresión logística,gastos_margen_rel,0.015509383012054205
+categoria,Regresión logística,liquidez_mn_rel,0.006698531200039626
+categoria,Regresión logística,pct_tamano,0.03179793812899049
+categoria,Regresión logística,tipo_Banco,0.029368412572418057
+categoria,Regresión logística,tipo_Financiera,0.015696373656410887
+categoria,Regresión logística,tipo_Caja Municipal,0.041688585018405826
+categoria,Regresión logística,tipo_Caja Rural,0.018741155412554993
 categoria,Random Forest,nota,0.3991246061699985
 categoria,Random Forest,nota_t1,0.20790337451634813
 categoria,Random Forest,nota_t2,0.14329556286426812
@@ -125,132 +125,132 @@ categoria,Random Forest,tipo_Banco,0.015737213245527102
 categoria,Random Forest,tipo_Financiera,0.0020193480192501447
 categoria,Random Forest,tipo_Caja Municipal,0.0019985611353495036
 categoria,Random Forest,tipo_Caja Rural,0.001549683728369773
-categoria,LightGBM,nota,0.5460341408422595
-categoria,LightGBM,nota_t1,0.2542354936398895
-categoria,LightGBM,nota_t2,0.05801301747171443
-categoria,LightGBM,delta_1,0.004117740328339939
-categoria,LightGBM,delta_2,0.0022870709834495605
-categoria,LightGBM,n_clasificadoras,1.9283518615356807e-05
-categoria,LightGBM,dispersion,0.0027799718164532887
-categoria,LightGBM,subio_t,0.0011770116607000619
-categoria,LightGBM,bajo_t,0.0004539480239726305
-categoria,LightGBM,semestres_igual,0.003512361137805145
-categoria,LightGBM,rcg,0.003323452695134159
-categoria,LightGBM,pasivo_capital,0.0027254665395119444
-categoria,LightGBM,morosidad,0.0025711913913868474
-categoria,LightGBM,alto_riesgo_u,0.004423640359368905
-categoria,LightGBM,provisiones,0.0032628724075436186
-categoria,LightGBM,gastos_adm,0.0013271097444148958
-categoria,LightGBM,gastos_margen,0.0021617985931349963
-categoria,LightGBM,ing_fin_activo,0.00166251318153424
-categoria,LightGBM,roe,0.0032184487734012823
-categoria,LightGBM,roa,0.003255247266883814
-categoria,LightGBM,liquidez_mn,0.0025413043144015537
-categoria,LightGBM,liquidez_me,0.0034506658953240323
-categoria,LightGBM,log_activo,0.007800610452233341
-categoria,LightGBM,patrimonio_activo,0.006455160897821159
-categoria,LightGBM,log_creditos_personal,0.0029785678887931303
-categoria,LightGBM,morosidad_d6,0.001539646487289953
-categoria,LightGBM,alto_riesgo_u_d6,0.0051572722543412886
-categoria,LightGBM,rcg_d6,0.004819787213271662
-categoria,LightGBM,roe_d6,0.0029072098108232996
-categoria,LightGBM,roa_d6,0.0005689003064811199
-categoria,LightGBM,liquidez_mn_d6,0.0010708665736418657
-categoria,LightGBM,provisiones_d6,0.002112952391636829
-categoria,LightGBM,gastos_margen_d6,0.0012925183356547237
-categoria,LightGBM,patrimonio_activo_d6,0.001994097931760793
-categoria,LightGBM,morosidad_d12,0.0016198383044005258
-categoria,LightGBM,alto_riesgo_u_d12,0.003435848140774733
-categoria,LightGBM,rcg_d12,0.0018106879588701084
-categoria,LightGBM,roe_d12,0.0013034743071439123
-categoria,LightGBM,roa_d12,0.0010351195882493777
-categoria,LightGBM,liquidez_mn_d12,0.002237731948776187
-categoria,LightGBM,provisiones_d12,0.00206340380366602
-categoria,LightGBM,gastos_margen_d12,0.0011011196330724235
-categoria,LightGBM,patrimonio_activo_d12,0.002012268724205741
-categoria,LightGBM,crec_activo_12,0.0014807370810299846
-categoria,LightGBM,morosidad_vol12,0.0032930139632906387
-categoria,LightGBM,roe_vol12,0.0018938770080914515
-categoria,LightGBM,roa_vol12,0.0024217894157566398
-categoria,LightGBM,rcg_vol12,0.0011366417113092596
-categoria,LightGBM,liquidez_mn_vol12,0.001150041579614015
-categoria,LightGBM,morosidad_pend12,0.005842896274067734
-categoria,LightGBM,roe_pend12,0.002478107875664608
-categoria,LightGBM,morosidad_rel,0.0022236727865856645
-categoria,LightGBM,alto_riesgo_u_rel,0.0017040564173208324
-categoria,LightGBM,roe_rel,0.0024284637642985247
-categoria,LightGBM,rcg_rel,0.0006751612758383705
-categoria,LightGBM,log_activo_rel,0.0020158187784036934
-categoria,LightGBM,gastos_margen_rel,0.002126857121566945
-categoria,LightGBM,liquidez_mn_rel,0.0023913310394729805
-categoria,LightGBM,pct_tamano,0.002393214961396912
-categoria,LightGBM,tipo_Banco,0.0013587438681804062
-categoria,LightGBM,tipo_Financiera,0.0005613219636577051
-categoria,LightGBM,tipo_Caja Municipal,0.0003688091110364054
-categoria,LightGBM,tipo_Caja Rural,0.0001846104652692131
-cambio,Regresión logística,nota,0.022284271530875553
-cambio,Regresión logística,nota_t1,0.04699946962821974
-cambio,Regresión logística,nota_t2,0.009526552735170505
-cambio,Regresión logística,delta_1,0.008662103928590651
-cambio,Regresión logística,delta_2,0.004881654437624827
-cambio,Regresión logística,n_clasificadoras,0.003309608607648523
-cambio,Regresión logística,dispersion,0.009398369551580623
-cambio,Regresión logística,subio_t,0.018944710150048224
-cambio,Regresión logística,bajo_t,0.004151083872058674
-cambio,Regresión logística,semestres_igual,0.002554688953433177
-cambio,Regresión logística,rcg,0.018321824600134397
-cambio,Regresión logística,pasivo_capital,0.001588562418746801
-cambio,Regresión logística,morosidad,0.027960480247128758
-cambio,Regresión logística,alto_riesgo_u,0.049950864949820754
-cambio,Regresión logística,provisiones,0.005417589034640532
-cambio,Regresión logística,gastos_adm,0.015786909590556685
-cambio,Regresión logística,gastos_margen,0.022022279028122944
-cambio,Regresión logística,ing_fin_activo,0.014485806924459464
-cambio,Regresión logística,roe,0.018944408520570454
-cambio,Regresión logística,roa,0.01496814123057285
-cambio,Regresión logística,liquidez_mn,0.04510250926124099
-cambio,Regresión logística,liquidez_me,0.009086470852923412
-cambio,Regresión logística,log_activo,0.024393689321972712
-cambio,Regresión logística,patrimonio_activo,0.04552898638527654
-cambio,Regresión logística,log_creditos_personal,0.014497265628182982
-cambio,Regresión logística,morosidad_d6,0.0019191750530110712
-cambio,Regresión logística,alto_riesgo_u_d6,0.00722738777399623
-cambio,Regresión logística,rcg_d6,0.013755252233625037
-cambio,Regresión logística,roe_d6,0.01474635534352736
-cambio,Regresión logística,roa_d6,0.007558422620776195
-cambio,Regresión logística,liquidez_mn_d6,0.04316564895607304
-cambio,Regresión logística,provisiones_d6,0.002072382486158083
-cambio,Regresión logística,gastos_margen_d6,0.006772134030666029
-cambio,Regresión logística,patrimonio_activo_d6,0.0032002914523430997
-cambio,Regresión logística,morosidad_d12,0.025253275182128894
-cambio,Regresión logística,alto_riesgo_u_d12,0.028419756582342363
-cambio,Regresión logística,rcg_d12,0.009629189154274156
-cambio,Regresión logística,roe_d12,0.0074360249499072295
-cambio,Regresión logística,roa_d12,0.0032525291569135803
-cambio,Regresión logística,liquidez_mn_d12,0.006551941886773302
-cambio,Regresión logística,provisiones_d12,0.005644358003487117
-cambio,Regresión logística,gastos_margen_d12,0.0017940099669352602
-cambio,Regresión logística,patrimonio_activo_d12,0.013278299574432178
-cambio,Regresión logística,crec_activo_12,0.007793933307368873
-cambio,Regresión logística,morosidad_vol12,0.00742214246942154
-cambio,Regresión logística,roe_vol12,0.010886355474809511
-cambio,Regresión logística,roa_vol12,0.0064112457263952784
-cambio,Regresión logística,rcg_vol12,0.010195247436558212
-cambio,Regresión logística,liquidez_mn_vol12,0.005100418694811092
-cambio,Regresión logística,morosidad_pend12,0.008785241940065934
-cambio,Regresión logística,roe_pend12,0.03156937923515553
-cambio,Regresión logística,morosidad_rel,0.016912488402410737
-cambio,Regresión logística,alto_riesgo_u_rel,0.022065065834109818
-cambio,Regresión logística,roe_rel,0.013110133359293409
-cambio,Regresión logística,rcg_rel,0.051695203712646014
-cambio,Regresión logística,log_activo_rel,0.01841679232413565
-cambio,Regresión logística,gastos_margen_rel,0.021807010829431865
-cambio,Regresión logística,liquidez_mn_rel,0.05909275161220656
-cambio,Regresión logística,pct_tamano,0.023941329423711973
-cambio,Regresión logística,tipo_Banco,0.007961651892159232
-cambio,Regresión logística,tipo_Financiera,0.0033803347868008073
-cambio,Regresión logística,tipo_Caja Municipal,0.005469319615590566
-cambio,Regresión logística,tipo_Caja Rural,0.007539218125946523
+categoria,LightGBM,nota,0.5460790895583747
+categoria,LightGBM,nota_t1,0.25382115262043004
+categoria,LightGBM,nota_t2,0.057941174176519394
+categoria,LightGBM,delta_1,0.0040891782589963606
+categoria,LightGBM,delta_2,0.002292114744872646
+categoria,LightGBM,n_clasificadoras,2.0136091108797314e-05
+categoria,LightGBM,dispersion,0.0027512831026308177
+categoria,LightGBM,subio_t,0.001185666513713848
+categoria,LightGBM,bajo_t,0.0004489575980948524
+categoria,LightGBM,semestres_igual,0.00355396858316688
+categoria,LightGBM,rcg,0.0032773494749621986
+categoria,LightGBM,pasivo_capital,0.002574627836078435
+categoria,LightGBM,morosidad,0.002811660830629951
+categoria,LightGBM,alto_riesgo_u,0.004506120937145872
+categoria,LightGBM,provisiones,0.0036214922848231638
+categoria,LightGBM,gastos_adm,0.0012686266059396024
+categoria,LightGBM,gastos_margen,0.0022801391226034973
+categoria,LightGBM,ing_fin_activo,0.0018846820279307586
+categoria,LightGBM,roe,0.0032017993356182853
+categoria,LightGBM,roa,0.003208633695200565
+categoria,LightGBM,liquidez_mn,0.0027190694783219087
+categoria,LightGBM,liquidez_me,0.003515104078157347
+categoria,LightGBM,log_activo,0.00798807702760436
+categoria,LightGBM,patrimonio_activo,0.0064971938684188595
+categoria,LightGBM,log_creditos_personal,0.0030847113430946403
+categoria,LightGBM,morosidad_d6,0.0015958730115244503
+categoria,LightGBM,alto_riesgo_u_d6,0.005098817110972368
+categoria,LightGBM,rcg_d6,0.0048542396908247245
+categoria,LightGBM,roe_d6,0.0030036228491027443
+categoria,LightGBM,roa_d6,0.0005014523295108414
+categoria,LightGBM,liquidez_mn_d6,0.0010920371200321493
+categoria,LightGBM,provisiones_d6,0.002022579980342085
+categoria,LightGBM,gastos_margen_d6,0.0010760300187459737
+categoria,LightGBM,patrimonio_activo_d6,0.0018554030398363224
+categoria,LightGBM,morosidad_d12,0.0017177448164451675
+categoria,LightGBM,alto_riesgo_u_d12,0.00336260331425009
+categoria,LightGBM,rcg_d12,0.0017919620354907779
+categoria,LightGBM,roe_d12,0.001262771515375812
+categoria,LightGBM,roa_d12,0.0009564074790238353
+categoria,LightGBM,liquidez_mn_d12,0.0021450920665975187
+categoria,LightGBM,provisiones_d12,0.0019836776095239826
+categoria,LightGBM,gastos_margen_d12,0.001045216463179542
+categoria,LightGBM,patrimonio_activo_d12,0.002005603445166899
+categoria,LightGBM,crec_activo_12,0.00145323874558564
+categoria,LightGBM,morosidad_vol12,0.0031946692382662525
+categoria,LightGBM,roe_vol12,0.0019387689960124461
+categoria,LightGBM,roa_vol12,0.002258829370335073
+categoria,LightGBM,rcg_vol12,0.0011877916994047113
+categoria,LightGBM,liquidez_mn_vol12,0.0009365820019009533
+categoria,LightGBM,morosidad_pend12,0.005495089703209662
+categoria,LightGBM,roe_pend12,0.0027577627411778257
+categoria,LightGBM,morosidad_rel,0.002025721397589607
+categoria,LightGBM,alto_riesgo_u_rel,0.0017828710627419313
+categoria,LightGBM,roe_rel,0.0023883596926878047
+categoria,LightGBM,rcg_rel,0.0008175259316951206
+categoria,LightGBM,log_activo_rel,0.0021471491801138332
+categoria,LightGBM,gastos_margen_rel,0.002360883927753019
+categoria,LightGBM,liquidez_mn_rel,0.0022002109236366634
+categoria,LightGBM,pct_tamano,0.002528874297844038
+categoria,LightGBM,tipo_Banco,0.0013638801956992522
+categoria,LightGBM,tipo_Financiera,0.0005902573114263967
+categoria,LightGBM,tipo_Caja Municipal,0.0003942320024947187
+categoria,LightGBM,tipo_Caja Rural,0.00018415849004208663
+cambio,Regresión logística,nota,0.02227452479729359
+cambio,Regresión logística,nota_t1,0.0469818696350609
+cambio,Regresión logística,nota_t2,0.009527320032481934
+cambio,Regresión logística,delta_1,0.008662765560051184
+cambio,Regresión logística,delta_2,0.004881528742574277
+cambio,Regresión logística,n_clasificadoras,0.0033067472009151197
+cambio,Regresión logística,dispersion,0.00939804844810785
+cambio,Regresión logística,subio_t,0.018936267654557096
+cambio,Regresión logística,bajo_t,0.004153964517966813
+cambio,Regresión logística,semestres_igual,0.002553453970910951
+cambio,Regresión logística,rcg,0.01830460512048392
+cambio,Regresión logística,pasivo_capital,0.0015947911328748185
+cambio,Regresión logística,morosidad,0.02796846734505958
+cambio,Regresión logística,alto_riesgo_u,0.049961288947988895
+cambio,Regresión logística,provisiones,0.005416892755245149
+cambio,Regresión logística,gastos_adm,0.015786647654938448
+cambio,Regresión logística,gastos_margen,0.02202010908903127
+cambio,Regresión logística,ing_fin_activo,0.014485909912434845
+cambio,Regresión logística,roe,0.018947776447733006
+cambio,Regresión logística,roa,0.01497958978137808
+cambio,Regresión logística,liquidez_mn,0.04510115020299483
+cambio,Regresión logística,liquidez_me,0.009093808821447226
+cambio,Regresión logística,log_activo,0.024385586409609583
+cambio,Regresión logística,patrimonio_activo,0.045521799584742624
+cambio,Regresión logística,log_creditos_personal,0.014491725934434102
+cambio,Regresión logística,morosidad_d6,0.0019219931713207593
+cambio,Regresión logística,alto_riesgo_u_d6,0.007230883327474831
+cambio,Regresión logística,rcg_d6,0.013757162218211084
+cambio,Regresión logística,roe_d6,0.01474866872776384
+cambio,Regresión logística,roa_d6,0.007553355849547694
+cambio,Regresión logística,liquidez_mn_d6,0.04316335286891119
+cambio,Regresión logística,provisiones_d6,0.002071786562388234
+cambio,Regresión logística,gastos_margen_d6,0.006767460017224191
+cambio,Regresión logística,patrimonio_activo_d6,0.003207194898666562
+cambio,Regresión logística,morosidad_d12,0.025253919452305148
+cambio,Regresión logística,alto_riesgo_u_d12,0.02843123294131028
+cambio,Regresión logística,rcg_d12,0.009627343493235763
+cambio,Regresión logística,roe_d12,0.007437857416064026
+cambio,Regresión logística,roa_d12,0.0032576941168427393
+cambio,Regresión logística,liquidez_mn_d12,0.006546833498050938
+cambio,Regresión logística,provisiones_d12,0.005642362162859065
+cambio,Regresión logística,gastos_margen_d12,0.0017967638639534943
+cambio,Regresión logística,patrimonio_activo_d12,0.013276161485234254
+cambio,Regresión logística,crec_activo_12,0.007794951114093993
+cambio,Regresión logística,morosidad_vol12,0.007422326001328348
+cambio,Regresión logística,roe_vol12,0.0108829711038128
+cambio,Regresión logística,roa_vol12,0.006410138211584171
+cambio,Regresión logística,rcg_vol12,0.01019956135296756
+cambio,Regresión logística,liquidez_mn_vol12,0.005101292794986782
+cambio,Regresión logística,morosidad_pend12,0.008785145343379217
+cambio,Regresión logística,roe_pend12,0.031576125867861515
+cambio,Regresión logística,morosidad_rel,0.016917708903055852
+cambio,Regresión logística,alto_riesgo_u_rel,0.02206568240052322
+cambio,Regresión logística,roe_rel,0.013115117073494992
+cambio,Regresión logística,rcg_rel,0.051678627776253844
+cambio,Regresión logística,log_activo_rel,0.01841839972139909
+cambio,Regresión logística,gastos_margen_rel,0.021814460526792107
+cambio,Regresión logística,liquidez_mn_rel,0.05909624368529306
+cambio,Regresión logística,pct_tamano,0.023945505411293887
+cambio,Regresión logística,tipo_Banco,0.007961857166465266
+cambio,Regresión logística,tipo_Financiera,0.003377369187800788
+cambio,Regresión logística,tipo_Caja Municipal,0.005468151871681778
+cambio,Regresión logística,tipo_Caja Rural,0.007539698714251526
 cambio,Random Forest,nota,0.019528149749726043
 cambio,Random Forest,nota_t1,0.015979776279552643
 cambio,Random Forest,nota_t2,0.014054644769393112
@@ -314,66 +314,66 @@ cambio,Random Forest,tipo_Banco,0.0007121648199477544
 cambio,Random Forest,tipo_Financiera,0.0010772176990097408
 cambio,Random Forest,tipo_Caja Municipal,0.002606706338969448
 cambio,Random Forest,tipo_Caja Rural,0.0009901881287023222
-cambio,LightGBM,nota,0.007322780317247781
-cambio,LightGBM,nota_t1,0.028336915078991703
-cambio,LightGBM,nota_t2,0.0239985663363604
-cambio,LightGBM,delta_1,0.0016325519999256504
-cambio,LightGBM,delta_2,0.0022106415006843314
-cambio,LightGBM,n_clasificadoras,0.0005907123789198443
-cambio,LightGBM,dispersion,0.011262496974581027
-cambio,LightGBM,subio_t,0.0018600093017231403
-cambio,LightGBM,bajo_t,0.00034071570489229325
-cambio,LightGBM,semestres_igual,0.007300767455297292
-cambio,LightGBM,rcg,0.023298738366113167
-cambio,LightGBM,pasivo_capital,0.017045655181707354
-cambio,LightGBM,morosidad,0.010227551508239853
-cambio,LightGBM,alto_riesgo_u,0.03930675384551992
-cambio,LightGBM,provisiones,0.012117598644462735
-cambio,LightGBM,gastos_adm,0.009348136984200655
-cambio,LightGBM,gastos_margen,0.01380566361144578
-cambio,LightGBM,ing_fin_activo,0.012309731776024473
-cambio,LightGBM,roe,0.02311027978476198
-cambio,LightGBM,roa,0.05732739075651285
-cambio,LightGBM,liquidez_mn,0.016919695580886268
-cambio,LightGBM,liquidez_me,0.026496760512395582
-cambio,LightGBM,log_activo,0.020353035686052155
-cambio,LightGBM,patrimonio_activo,0.02804574346703792
-cambio,LightGBM,log_creditos_personal,0.014866640292034466
-cambio,LightGBM,morosidad_d6,0.013470503650454144
-cambio,LightGBM,alto_riesgo_u_d6,0.01251294612088673
-cambio,LightGBM,rcg_d6,0.022741485984688756
-cambio,LightGBM,roe_d6,0.014557833941121107
-cambio,LightGBM,roa_d6,0.025110357141986867
-cambio,LightGBM,liquidez_mn_d6,0.02298138091241991
-cambio,LightGBM,provisiones_d6,0.0167113533246653
-cambio,LightGBM,gastos_margen_d6,0.02008063359852229
-cambio,LightGBM,patrimonio_activo_d6,0.020262058744158006
-cambio,LightGBM,morosidad_d12,0.01011994893198147
-cambio,LightGBM,alto_riesgo_u_d12,0.04531544073228592
-cambio,LightGBM,rcg_d12,0.011357344627300259
-cambio,LightGBM,roe_d12,0.010190531034184502
-cambio,LightGBM,roa_d12,0.012273740459059683
-cambio,LightGBM,liquidez_mn_d12,0.01826475775015474
-cambio,LightGBM,provisiones_d12,0.019154794329419862
-cambio,LightGBM,gastos_margen_d12,0.013847115601434479
-cambio,LightGBM,patrimonio_activo_d12,0.0150119889438782
-cambio,LightGBM,crec_activo_12,0.03246233164474909
-cambio,LightGBM,morosidad_vol12,0.007801254760148135
-cambio,LightGBM,roe_vol12,0.016737062743952497
-cambio,LightGBM,roa_vol12,0.01117633114541813
-cambio,LightGBM,rcg_vol12,0.018190108998971763
-cambio,LightGBM,liquidez_mn_vol12,0.01953804753707732
-cambio,LightGBM,morosidad_pend12,0.01822791297042405
-cambio,LightGBM,roe_pend12,0.018885624428912156
-cambio,LightGBM,morosidad_rel,0.016025773416139814
-cambio,LightGBM,alto_riesgo_u_rel,0.012681310205383437
-cambio,LightGBM,roe_rel,0.013696554704720304
-cambio,LightGBM,rcg_rel,0.0115998332719817
-cambio,LightGBM,log_activo_rel,0.01618802225722671
-cambio,LightGBM,gastos_margen_rel,0.010543558575696456
-cambio,LightGBM,liquidez_mn_rel,0.030052747523565303
-cambio,LightGBM,pct_tamano,0.011095740880690215
-cambio,LightGBM,tipo_Banco,0.00014724561035640794
-cambio,LightGBM,tipo_Financiera,0.000627692217226768
-cambio,LightGBM,tipo_Caja Municipal,0.0004264672607415317
-cambio,LightGBM,tipo_Caja Rural,0.0004966309719973774
+cambio,LightGBM,nota,0.007638998025814905
+cambio,LightGBM,nota_t1,0.02797964917279186
+cambio,LightGBM,nota_t2,0.02303093105142751
+cambio,LightGBM,delta_1,0.0022775891302268935
+cambio,LightGBM,delta_2,0.0024162718471250006
+cambio,LightGBM,n_clasificadoras,0.0006108723446374048
+cambio,LightGBM,dispersion,0.0112330193232611
+cambio,LightGBM,subio_t,0.0020868670013467904
+cambio,LightGBM,bajo_t,0.00023210281681182606
+cambio,LightGBM,semestres_igual,0.006887443782346559
+cambio,LightGBM,rcg,0.023720982765964207
+cambio,LightGBM,pasivo_capital,0.01622777839023934
+cambio,LightGBM,morosidad,0.010471274441576667
+cambio,LightGBM,alto_riesgo_u,0.03964629696682917
+cambio,LightGBM,provisiones,0.011969779817907212
+cambio,LightGBM,gastos_adm,0.008630709091778986
+cambio,LightGBM,gastos_margen,0.01385575003371254
+cambio,LightGBM,ing_fin_activo,0.012879336348773232
+cambio,LightGBM,roe,0.024766316625932244
+cambio,LightGBM,roa,0.05766691598820822
+cambio,LightGBM,liquidez_mn,0.015392975648363883
+cambio,LightGBM,liquidez_me,0.027395093285160634
+cambio,LightGBM,log_activo,0.020288067518087167
+cambio,LightGBM,patrimonio_activo,0.027509048444580547
+cambio,LightGBM,log_creditos_personal,0.014654806884692752
+cambio,LightGBM,morosidad_d6,0.013301411943908673
+cambio,LightGBM,alto_riesgo_u_d6,0.013170852132222537
+cambio,LightGBM,rcg_d6,0.022385359601735804
+cambio,LightGBM,roe_d6,0.01367841218982686
+cambio,LightGBM,roa_d6,0.025676401452581158
+cambio,LightGBM,liquidez_mn_d6,0.022943796659573974
+cambio,LightGBM,provisiones_d6,0.016383524496020947
+cambio,LightGBM,gastos_margen_d6,0.019584066579472058
+cambio,LightGBM,patrimonio_activo_d6,0.020638143023635862
+cambio,LightGBM,morosidad_d12,0.008907068784724316
+cambio,LightGBM,alto_riesgo_u_d12,0.04560049487401168
+cambio,LightGBM,rcg_d12,0.011629092931974668
+cambio,LightGBM,roe_d12,0.010662627090354634
+cambio,LightGBM,roa_d12,0.011519840465441439
+cambio,LightGBM,liquidez_mn_d12,0.01846277234078425
+cambio,LightGBM,provisiones_d12,0.020250234587514643
+cambio,LightGBM,gastos_margen_d12,0.013885074092120243
+cambio,LightGBM,patrimonio_activo_d12,0.014574302926793672
+cambio,LightGBM,crec_activo_12,0.032973397461567584
+cambio,LightGBM,morosidad_vol12,0.0073395907140972015
+cambio,LightGBM,roe_vol12,0.01653790827241944
+cambio,LightGBM,roa_vol12,0.010297515218271089
+cambio,LightGBM,rcg_vol12,0.018145148580607607
+cambio,LightGBM,liquidez_mn_vol12,0.020797760611992063
+cambio,LightGBM,morosidad_pend12,0.018473514997595968
+cambio,LightGBM,roe_pend12,0.01866196372942015
+cambio,LightGBM,morosidad_rel,0.016025378480220023
+cambio,LightGBM,alto_riesgo_u_rel,0.012108159525033454
+cambio,LightGBM,roe_rel,0.012471826384621873
+cambio,LightGBM,rcg_rel,0.013478812392767625
+cambio,LightGBM,log_activo_rel,0.016068643486775527
+cambio,LightGBM,gastos_margen_rel,0.010336734094794629
+cambio,LightGBM,liquidez_mn_rel,0.029657778249774933
+cambio,LightGBM,pct_tamano,0.011819673974613065
+cambio,LightGBM,tipo_Banco,0.00014750398664139865
+cambio,LightGBM,tipo_Financiera,0.0008099141753608862
+cambio,LightGBM,tipo_Caja Municipal,0.0005130113886980583
+cambio,LightGBM,tipo_Caja Rural,0.000613411354433358
