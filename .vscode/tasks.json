@@ -3,7 +3,7 @@
   "version": "2.0.0",
   "tasks": [
     {
-      "label": "1. Descargar datos de la SBS",
+      "label": "1. Descargar clasificaciones de la SBS",
       "type": "process",
       "command": "${workspaceFolder}/.venv/Scripts/python.exe",
       "args": ["scraper_sbs.py"],
@@ -12,7 +12,33 @@
       "problemMatcher": []
     },
     {
-      "label": "2. Abrir dashboard",
+      "label": "2. Descargar indicadores financieros de la SBS",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": ["descargar_financieros.py"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "presentation": { "reveal": "always", "panel": "dedicated" },
+      "problemMatcher": []
+    },
+    {
+      "label": "3. Preparar dataset y entrenar modelos",
+      "type": "shell",
+      "command": "& '${workspaceFolder}/.venv/Scripts/python.exe' preparar_dataset.py; if ($?) { & '${workspaceFolder}/.venv/Scripts/python.exe' entrenar_modelos.py }",
+      "options": { "cwd": "${workspaceFolder}", "shell": { "executable": "powershell.exe", "args": ["-NoProfile", "-Command"] } },
+      "presentation": { "reveal": "always", "panel": "dedicated" },
+      "problemMatcher": []
+    },
+    {
+      "label": "4. Generar informe técnico (PDF)",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": ["generar_informe.py"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "presentation": { "reveal": "always", "panel": "dedicated" },
+      "problemMatcher": []
+    },
+    {
+      "label": "5. Abrir dashboard",
       "type": "process",
       "command": "${workspaceFolder}/.venv/Scripts/python.exe",
       "args": ["-m", "streamlit", "run", "dashboard.py"],

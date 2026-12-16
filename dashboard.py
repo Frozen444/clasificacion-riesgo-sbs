@@ -4,7 +4,9 @@ Dashboard: clasificación de riesgo de las empresas supervisadas por la SBS
 
 Lee data/clasificaciones_sbs.csv (generado por scraper_sbs.py) y muestra la
 serie de tiempo de las notas que cada empresa clasificadora de riesgo le asigna
-a cada entidad.
+a cada entidad. Además muestra los indicadores financieros mensuales de la SBS
+(descargar_financieros.py), la comparación de los modelos predictivos y el
+pronóstico de la nota del semestre siguiente (entrenar_modelos.py).
 
 Uso:
     streamlit run dashboard.py
@@ -23,7 +25,11 @@ import streamlit as st
 
 BASE = Path(__file__).resolve().parent
 ARCHIVO = BASE / "data" / "clasificaciones_sbs.csv"
+ARCHIVO_FIN = BASE / "data" / "financieros_sbs.csv"
+ARCHIVO_MAPEO = BASE / "data" / "mapeo_entidades.csv"
+DIR_RES = BASE / "resultados"
 FUENTE = "https://www.sbs.gob.pe/app/iece/paginas/MostrarResumenClasificaciones.aspx"
+FUENTE_FIN = "https://www.sbs.gob.pe/app/stats_net/stats/EstadisticaBoletinEstadistico.aspx?p=1"
 
 INTEGRANTES = [
     "Arturo Moisés Becerra Delgado",
@@ -257,8 +263,9 @@ with st.sidebar:
     st.divider()
     st.caption("**Curso:** Formulación, Evaluación y Gestión de Proyectos")
     st.caption("**Integrantes:**  \n" + "  \n".join(INTEGRANTES))
-    st.caption(f"**Fuente:** [SBS – Clasificaciones e informes semestrales]({FUENTE})  \n"
-               f"Datos descargados el {actualizado}.")
+    st.caption(f"**Fuentes:** [SBS – Clasificaciones e informes semestrales]({FUENTE}) · "
+               f"[SBS – Boletín estadístico, indicadores financieros por empresa]({FUENTE_FIN})  \n"
+               f"Clasificaciones descargadas el {actualizado}.")
 
 sel_tipos = sel_tipos or tipos
 sel_clasif = sel_clasif or todas_clasif
@@ -275,8 +282,10 @@ st.title("Clasificación de riesgo de las empresas supervisadas por la SBS")
 st.caption(
     "Serie de tiempo de las notas que asignan las empresas clasificadoras de riesgo a "
     "bancos, cajas, financieras, aseguradoras y demás entidades (informes semestrales, "
-    f"marzo y septiembre, {anio_min}–{anio_max}). Las clasificaciones reflejan la opinión "
-    "de cada clasificadora, no la de la SBS.")
+    f"marzo y septiembre, {anio_min}–{anio_max}), y modelos que predicen la nota del semestre "
+    "siguiente de bancos, financieras, cajas municipales y cajas rurales a partir de sus "
+    "indicadores financieros. Las clasificaciones reflejan la opinión de cada clasificadora, "
+    "no la de la SBS.")
 
 if dff.empty:
     st.warning("No hay datos para los filtros elegidos.")
@@ -290,9 +299,10 @@ k3.metric("Clasificadoras", dff["clasificadora"].nunique(), border=True)
 k4.metric("Notas registradas", f"{len(dff):,}".replace(",", " "), border=True)
 k5.metric("Último periodo", ultimo, border=True)
 
-tab_ent, tab_comp, tab_sis, tab_coin, tab_datos = st.tabs([
+(tab_ent, tab_comp, tab_sis, tab_coin, tab_fin, tab_mod, tab_pron, tab_datos) = st.tabs([
     "📈 Evolución por entidad", "⚖️ Comparar entidades", "🏦 Panorama del sistema",
-    "🤝 Coincidencia entre clasificadoras", "📄 Datos e informes"])
+    "🤝 Coincidencia entre clasificadoras", "💹 Indicadores financieros",
+    "🧮 Modelos predictivos", "🔮 Pronóstico", "📄 Datos e informes"])
 
 # --------------------------------------------------------------------------- #
 # 1. Evolución por entidad
@@ -537,7 +547,410 @@ with tab_coin:
                          .fillna("—"), width="stretch")
 
 # --------------------------------------------------------------------------- #
-# 5. Datos e informes
+# Datos de los modelos (salidas de descargar_financieros.py y entrenar_modelos.py)
+# --------------------------------------------------------------------------- #
+INDICADORES_FIN = {
+    "morosidad": ("Morosidad (créditos atrasados / créditos directos)", "%"),
+    "alto_riesgo": ("Cartera de alto riesgo / créditos directos", "%"),
+    "rcg": ("Ratio de capital global", "%"),
+    "roe": ("ROE (utilidad anualizada / patrimonio promedio)", "%"),
+    "roa": ("ROA (utilidad anualizada / activo promedio)", "%"),
+    "liquidez_mn": ("Ratio de liquidez en moneda nacional", "%"),
+    "liquidez_me": ("Ratio de liquidez en moneda extranjera", "%"),
+    "provisiones": ("Provisiones / créditos atrasados", "%"),
+    "gastos_margen": ("Gastos de operación / margen financiero total", "%"),
+    "pasivo_capital": ("Pasivo total / capital social y reservas", "veces"),
+    "activo_total": ("Activo total", "millones de S/"),
+}
+NOMBRES_VARIABLES = {
+    "nota": "Nota actual", "nota_t1": "Nota hace 1 semestre", "nota_t2": "Nota hace 2 semestres",
+    "delta_1": "Cambio de nota en el último semestre", "delta_2": "Cambio de nota en el último año",
+    "n_clasificadoras": "N.° de clasificadoras", "dispersion": "Discrepancia entre clasificadoras",
+    "subio_t": "Alguna clasificadora subió la nota", "bajo_t": "Alguna clasificadora bajó la nota",
+    "semestres_igual": "Semestres seguidos con la misma nota",
+    "rcg": "Ratio de capital global", "pasivo_capital": "Pasivo / capital y reservas",
+    "morosidad": "Morosidad", "alto_riesgo_u": "Cartera de alto riesgo", "provisiones": "Cobertura de provisiones",
+    "gastos_adm": "Gastos administrativos / activo o cartera", "gastos_margen": "Gastos operativos / margen",
+    "ing_fin_activo": "Ingresos financieros / activo productivo", "roe": "ROE", "roa": "ROA",
+    "liquidez_mn": "Liquidez MN", "liquidez_me": "Liquidez ME", "log_activo": "Tamaño (log del activo)",
+    "patrimonio_activo": "Patrimonio / activo", "log_creditos_personal": "Créditos por empleado (log)",
+    "crec_activo_12": "Crecimiento del activo (12 meses)", "pct_tamano": "Percentil de tamaño en su tipo",
+    "tipo_Banco": "Es banco", "tipo_Financiera": "Es financiera", "tipo_Caja Municipal": "Es caja municipal",
+    "tipo_Caja Rural": "Es caja rural",
+}
+SUFIJOS = {"_d6": " · variación 6 meses", "_d12": " · variación 12 meses", "_vol12": " · volatilidad 12 meses",
+           "_pend12": " · tendencia 12 meses", "_rel": " · frente a la mediana de su tipo"}
+COLORES_CLASE = {
+    "A": PALETA[MODO][0], "B": PALETA[MODO][3], "C o menor": PALETA[MODO][7],
+    "Sube": SUBIO_BAJO[MODO][0], "Mantiene": T["tenue"], "Baja": SUBIO_BAJO[MODO][1],
+}
+ORDEN_MODELOS = ["Persistencia", "Regresión logística", "Random Forest", "LightGBM", "Red neuronal (MLP)"]
+
+
+def nombre_variable(v: str) -> str:
+    for suf, txt in SUFIJOS.items():
+        if v.endswith(suf):
+            base = v[: -len(suf)]
+            return NOMBRES_VARIABLES.get(base, base) + txt
+    return NOMBRES_VARIABLES.get(v, v)
+
+
+def siguiente_periodo(etiqueta: str) -> str:
+    anio, mes = int(etiqueta[:4]), int(etiqueta[5:7])
+    return f"{anio + 1}-03" if mes == 9 else f"{anio}-09"
+
+
+@st.cache_data(show_spinner="Cargando resultados de los modelos...")
+def cargar_resultados(carpeta: str, modificado: float) -> dict:
+    c = Path(carpeta)
+    r = {n: pd.read_csv(c / f"{n}.csv", encoding="utf-8-sig") for n in
+         ("metricas", "metricas_por_tipo", "metricas_por_semestre", "matrices_confusion",
+          "importancia_variables", "pronostico", "predicciones_validacion")}
+    import json
+    r["resumen"] = json.loads((c / "resumen.json").read_text(encoding="utf-8"))
+    return r
+
+
+@st.cache_data(show_spinner="Cargando indicadores financieros...")
+def cargar_financieros(ruta: str, ruta_mapeo: str, modificado: float) -> pd.DataFrame:
+    f = pd.read_csv(ruta, encoding="utf-8-sig", parse_dates=["fecha"])
+    m = pd.read_csv(ruta_mapeo, encoding="utf-8-sig")[["entidad", "tipo_sbs", "entidad_sbs"]]
+    f = f.merge(m.dropna(subset=["entidad"]), on=["tipo_sbs", "entidad_sbs"], how="inner")
+    f["activo_total"] = f["activo_total"] / 1000          # miles -> millones de soles
+    f["alto_riesgo"] = f["alto_riesgo"].fillna(f["morosidad"] + f["refinanciados"])
+    return f
+
+
+hay_modelos = (DIR_RES / "resumen.json").exists()
+RES = cargar_resultados(str(DIR_RES), (DIR_RES / "resumen.json").stat().st_mtime) if hay_modelos else None
+hay_fin = ARCHIVO_FIN.exists() and ARCHIVO_MAPEO.exists()
+FIN = cargar_financieros(str(ARCHIVO_FIN), str(ARCHIVO_MAPEO), ARCHIVO_FIN.stat().st_mtime) if hay_fin else None
+
+
+def aviso_sin_modelos() -> None:
+    st.info("Todavía no hay resultados de los modelos. Ejecute:")
+    st.code("python descargar_financieros.py\npython preparar_dataset.py\npython entrenar_modelos.py",
+            language="bash")
+
+
+# --------------------------------------------------------------------------- #
+# 5. Indicadores financieros
+# --------------------------------------------------------------------------- #
+with tab_fin:
+    if FIN is None:
+        aviso_sin_modelos()
+    else:
+        st.markdown("Indicadores financieros mensuales que publica la SBS para cada entidad "
+                    "(base complementaria de los modelos). La nota de consenso de las "
+                    "clasificadoras se muestra arriba para comparar.")
+        ents_fin = sorted(FIN["entidad"].unique())
+        c1, c2 = st.columns([1, 2])
+        pref = entidad if entidad in ents_fin else ents_fin[0]
+        ent_fin = c1.selectbox("Entidad", ents_fin, index=ents_fin.index(pref), key="entidad_fin")
+        inds = c2.multiselect("Indicadores", list(INDICADORES_FIN),
+                              default=["morosidad", "rcg", "roe", "liquidez_mn"],
+                              format_func=lambda k: INDICADORES_FIN[k][0], key="indicadores_fin")
+        fe = FIN[FIN["entidad"] == ent_fin].sort_values("fecha")
+        limpio = fe["entidad_sbs"].str.replace(r"\*+|\d+/|\(\*\)", "", regex=True).str.strip()
+        nombres = fe.assign(nombre=limpio).groupby("nombre")["fecha"].agg(["min", "max"]).sort_values("min")
+        st.caption("Nombre en los cuadros de la SBS: " + " → ".join(
+            f"{n} ({r['min']:%Y-%m} a {r['max']:%Y-%m})" for n, r in nombres.iterrows())
+            + f" · Tipo: {', '.join(fe['tipo_sbs'].unique())}")
+
+        notas_ent = (df[df["entidad"] == ent_fin].dropna(subset=["nota_num"])
+                     .groupby("fecha")["nota_num"].median())
+        if len(notas_ent):
+            fig = go.Figure(go.Scatter(
+                x=notas_ent.index, y=notas_ent.values, mode="lines+markers", name="Nota de consenso",
+                line=dict(color=PALETA[MODO][0], width=2, shape="hv"),
+                marker=dict(size=7, line=dict(width=2, color=T["fondo"])),
+                text=[nota_de(v) for v in notas_ent.values],
+                hovertemplate="Mediana de las clasificadoras: <b>%{text}</b><extra></extra>"))
+            estilo(fig, 220)
+            fig.update_layout(margin=dict(t=8), showlegend=False)
+            eje_de_notas(fig, notas_ent)
+            st.markdown("**Nota de consenso (mediana de las clasificadoras)**")
+            mostrar(fig)
+
+        columnas_graf = st.columns(2)
+        for i, ind in enumerate(inds):
+            titulo, unidad = INDICADORES_FIN[ind]
+            serie = fe.set_index("fecha")[ind].dropna()
+            if serie.empty:
+                columnas_graf[i % 2].caption(f"{titulo}: sin datos para esta entidad.")
+                continue
+            tipo_e = fe["tipo_sbs"].iloc[-1]
+            med = (FIN[FIN["tipo_sbs"] == tipo_e].groupby("fecha")[ind].median()
+                   .loc[serie.index.min():serie.index.max()])
+            fig = go.Figure([
+                go.Scatter(x=med.index, y=med.values, name=f"Mediana {tipo_e.lower()}s",
+                           line=dict(color=T["tenue"], width=1.5, dash="dot"),
+                           hovertemplate="%{y:,.2f}<extra>Mediana del tipo</extra>"),
+                go.Scatter(x=serie.index, y=serie.values, name=ent_fin,
+                           line=dict(color=PALETA[MODO][1], width=2),
+                           hovertemplate="%{y:,.2f}<extra>" + ent_fin + "</extra>"),
+            ])
+            estilo(fig, 300)
+            fig.update_layout(margin=dict(t=30))
+            fig.update_yaxes(title=dict(text=unidad, font=dict(color=T["tenue"], size=12)))
+            with columnas_graf[i % 2]:
+                st.markdown(f"**{titulo}**")
+                mostrar(fig)
+        st.caption(f"Fuente: [SBS – Boletín estadístico]({FUENTE_FIN}), cuadros de indicadores "
+                   "financieros y balance general por empresa. Datos hasta "
+                   f"{FIN['fecha'].max():%m/%Y}. La línea punteada es la mediana de las entidades del mismo tipo.")
+
+# --------------------------------------------------------------------------- #
+# 6. Modelos predictivos
+# --------------------------------------------------------------------------- #
+with tab_mod:
+    if RES is None:
+        aviso_sin_modelos()
+    else:
+        resumen = RES["resumen"]
+        obj = st.radio("Variable objetivo", list(resumen["objetivos"]), horizontal=True,
+                       format_func=lambda k: resumen["objetivos"][k]["titulo"], key="objetivo_modelos")
+        info = resumen["objetivos"][obj]
+        clases = info["clases"]
+        st.caption(
+            f"Validación con ventana expansiva: para cada semestre de origen desde {resumen['inicio_prueba']} "
+            f"hasta {resumen['ultimo_origen_prueba']} ({resumen['semestres_prueba']} semestres), cada modelo se "
+            "entrena solo con los semestres anteriores y predice la nota del semestre siguiente. Los "
+            f"hiperparámetros se eligieron con los semestres {resumen['inicio_validacion']} a "
+            f"{resumen['inicio_prueba']}, que no se usan para medir. Base: {resumen['filas_modelo']} "
+            f"observaciones entidad-semestre de {resumen['entidades']} entidades y {resumen['variables']} variables. "
+            f"Resultados generados el {resumen['generado']}.")
+
+        met = RES["metricas"][RES["metricas"]["objetivo"] == obj].set_index("modelo").reindex(ORDEN_MODELOS)
+        mejor = info["mejor_modelo"]
+        k = st.columns(4)
+        k[0].metric("Modelo elegido", mejor, border=True,
+                    help="Elegido con los semestres de validación (promedio de macro-F1 y balanced accuracy).")
+        k[1].metric("Macro-F1", f"{met.at[mejor, 'macro_f1']:.3f}",
+                    f"{met.at[mejor, 'macro_f1'] - met.at['Persistencia', 'macro_f1']:+.3f} vs. persistencia",
+                    border=True)
+        k[2].metric("Balanced accuracy", f"{met.at[mejor, 'balanced_accuracy']:.3f}", border=True)
+        k[3].metric("Aciertos cuando la nota cambia", f"{met.at[mejor, 'aciertos_en_cambios'] * 100:.0f}%",
+                    f"{int(met.at[mejor, 'n_cambios'])} casos", delta_color="off", delta_arrow="off",
+                    border=True)
+
+        tabla = met[["macro_f1", "macro_f1_ic_inf", "macro_f1_ic_sup", "balanced_accuracy", "accuracy",
+                     "roc_auc", "pr_auc", "log_loss", "aciertos_en_cambios", "falsas_alarmas",
+                     "prob_supera_persistencia"]].copy()
+        tabla["ic"] = [f"[{a:.3f} – {b:.3f}]" for a, b in zip(tabla["macro_f1_ic_inf"], tabla["macro_f1_ic_sup"])]
+        tabla = tabla.drop(columns=["macro_f1_ic_inf", "macro_f1_ic_sup"])
+        tabla.index.name = "Modelo"
+        st.markdown("**Comparación de modelos (semestres de prueba)**")
+        st.dataframe(
+            tabla[["macro_f1", "ic", "balanced_accuracy", "accuracy", "roc_auc", "pr_auc", "log_loss",
+                   "aciertos_en_cambios", "falsas_alarmas", "prob_supera_persistencia"]],
+            width="stretch",
+            column_config={
+                "macro_f1": st.column_config.NumberColumn("Macro-F1", format="%.3f"),
+                "ic": "IC 95 % macro-F1",
+                "balanced_accuracy": st.column_config.NumberColumn("Balanced acc.", format="%.3f"),
+                "accuracy": st.column_config.NumberColumn("Accuracy", format="%.3f"),
+                "roc_auc": st.column_config.NumberColumn("ROC-AUC", format="%.3f"),
+                "pr_auc": st.column_config.NumberColumn("PR-AUC", format="%.3f"),
+                "log_loss": st.column_config.NumberColumn("Log-loss", format="%.3f"),
+                "aciertos_en_cambios": st.column_config.NumberColumn("Acierto en cambios", format="percent"),
+                "falsas_alarmas": st.column_config.NumberColumn("Falsas alarmas", format="percent"),
+                "prob_supera_persistencia": st.column_config.NumberColumn("P(supera a persistencia)",
+                                                                          format="percent"),
+            })
+        st.caption("Macro-F1 y balanced accuracy dan el mismo peso a cada clase, por eso son las métricas "
+                   "principales con clases desbalanceadas. El intervalo de confianza sale de un bootstrap de "
+                   "semestres completos. *Acierto en cambios*: % de casos en que la categoría (o la nota) "
+                   "realmente cambió y el modelo lo anticipó. *Falsas alarmas*: % de casos sin cambio en que "
+                   "el modelo predijo uno. La persistencia (repetir la nota actual) es la línea base.")
+
+        c1, c2 = st.columns(2)
+        with c1:
+            pt = RES["metricas_por_tipo"]
+            pt = pt[pt["objetivo"] == obj]
+            fig = go.Figure()
+            for i, modelo in enumerate(ORDEN_MODELOS):
+                g = pt[pt["modelo"] == modelo].set_index("tipo").reindex(
+                    ["Banco", "Financiera", "Caja Municipal", "Caja Rural"])
+                fig.add_trace(go.Bar(
+                    x=g.index, y=g["macro_f1"], name=modelo,
+                    marker_color=T["tenue"] if modelo == "Persistencia" else PALETA[MODO][i - 1],
+                    customdata=g["n"], hovertemplate="%{y:.3f} (n = %{customdata})<extra>" + modelo + "</extra>"))
+            estilo(fig, 380, unificado=False)
+            fig.update_layout(barmode="group", bargap=0.2, margin=dict(t=60))
+            fig.update_yaxes(range=[0, 1])
+            st.markdown("**Macro-F1 por tipo de entidad**")
+            mostrar(fig)
+        with c2:
+            pf = RES["metricas_por_semestre"]
+            pf = pf[pf["objetivo"] == obj]
+            fig = go.Figure()
+            for i, modelo in enumerate(ORDEN_MODELOS):
+                g = pf[pf["modelo"] == modelo]
+                if modelo not in (mejor, "Persistencia"):
+                    continue
+                fig.add_trace(go.Scatter(
+                    x=g["etiqueta"], y=g["macro_f1"], name=modelo, mode="lines+markers",
+                    line=dict(color=T["tenue"] if modelo == "Persistencia" else PALETA[MODO][0], width=2,
+                              dash="dot" if modelo == "Persistencia" else "solid"),
+                    marker=dict(size=6), hovertemplate="%{y:.3f}<extra>" + modelo + "</extra>"))
+            estilo(fig, 380)
+            fig.update_layout(margin=dict(t=60))
+            fig.update_xaxes(type="category", tickangle=-45, hoverformat=None)
+            fig.update_yaxes(range=[0, 1.02])
+            st.markdown(f"**Macro-F1 por semestre de origen · {mejor} frente a persistencia**")
+            mostrar(fig)
+
+        c3, c4 = st.columns(2)
+        with c3:
+            modelo_cm = st.selectbox("Matriz de confusión del modelo", ORDEN_MODELOS,
+                                     index=ORDEN_MODELOS.index(mejor), key="modelo_cm")
+            cm = RES["matrices_confusion"]
+            cm = cm[(cm["objetivo"] == obj) & (cm["modelo"] == modelo_cm)]
+            mat = cm.pivot(index="real", columns="prediccion", values="n").reindex(index=clases, columns=clases)
+            fila_pct = mat.div(mat.sum(axis=1), axis=0) * 100
+            escala = AZUL if MODO == "light" else AZUL[::-1]
+            fig = go.Figure(go.Heatmap(
+                z=fila_pct.values, x=[f"Pred. {c}" for c in clases], y=[f"Real {c}" for c in clases],
+                zmin=0, zmax=100, xgap=3, ygap=3, showscale=False,
+                colorscale=[[i / (len(escala) - 1), c] for i, c in enumerate(escala)],
+                text=[[f"{int(n)}<br>({p:.0f}%)" for n, p in zip(fn, fp)] for fn, fp in zip(mat.values, fila_pct.values)],
+                texttemplate="%{text}", textfont=dict(size=13),
+                hovertemplate="%{y} → %{x}: %{text}<extra></extra>"))
+            estilo(fig, 340, unificado=False)
+            fig.update_layout(margin=dict(t=8))
+            fig.update_yaxes(autorange="reversed", showgrid=False)
+            fig.update_xaxes(showspikes=False)
+            mostrar(fig)
+            st.caption("Cada fila suma 100 %: muestra cómo se reparten las predicciones para cada clase real.")
+        with c4:
+            imp = RES["importancia_variables"]
+            opciones = [m for m in ORDEN_MODELOS if m in set(imp["modelo"])]
+            modelo_imp = st.selectbox("Importancia de variables del modelo", opciones,
+                                      index=opciones.index(mejor) if mejor in opciones else 0, key="modelo_imp")
+            g = (imp[(imp["objetivo"] == obj) & (imp["modelo"] == modelo_imp)]
+                 .sort_values("importancia", ascending=False).head(15).iloc[::-1])
+            fig = go.Figure(go.Bar(
+                x=g["importancia"] * 100, y=[nombre_variable(v) for v in g["variable"]], orientation="h",
+                marker_color=PALETA[MODO][0], hovertemplate="%{x:.1f}%<extra></extra>"))
+            estilo(fig, 420, unificado=False)
+            fig.update_layout(margin=dict(t=8))
+            fig.update_xaxes(ticksuffix="%", showspikes=False)
+            fig.update_yaxes(showgrid=False, tickfont=dict(color=T["secundaria"], size=12))
+            mostrar(fig)
+            st.caption("Participación de cada variable en el modelo final (ganancia en LightGBM, impureza "
+                       "en Random Forest y coeficientes estandarizados en la regresión logística).")
+
+# --------------------------------------------------------------------------- #
+# 7. Pronóstico
+# --------------------------------------------------------------------------- #
+with tab_pron:
+    if RES is None:
+        aviso_sin_modelos()
+    else:
+        resumen = RES["resumen"]
+        pr = RES["pronostico"]
+        info_p = resumen["pronostico"]
+        destino = siguiente_periodo(info_p["origen"])
+        st.markdown(f"Pronóstico de la clasificación de **{destino}** a partir de la nota de "
+                    f"**{info_p['origen']}** y de los indicadores financieros. Se usa el mejor modelo de cada "
+                    "objetivo, elegido en los semestres de validación.")
+        base_info = st.radio(
+            "Información financiera", ["pronostico_actual", "pronostico"], horizontal=True,
+            format_func=lambda k: (f"Último mes publicado ({info_p['corte_actual']})" if k == "pronostico_actual"
+                                   else f"Corte del último informe ({info_p['corte_estricto']})"),
+            help="Las clasificaciones de marzo usan estados financieros a diciembre y las de septiembre a junio. "
+                 "El modelo se validó con ese corte; con el último mes publicado el pronóstico incorpora "
+                 "información más reciente (se actualiza solo cada mes).")
+        pc = pr[(pr["conjunto"] == base_info) & pr["es_mejor"]]
+        cat = pc[pc["objetivo"] == "categoria"].set_index("entidad")
+        cam = pc[pc["objetivo"] == "cambio"].set_index("entidad")
+        tabla = pd.DataFrame({
+            "Tipo": cat["tipo"],
+            "Nota actual": cat["nota"].map(nota_de),
+            "Categoría actual": cat["categoria_t"],
+            "Categoría pronosticada": cat["prediccion"],
+            "P(A)": cat["p_A"], "P(B)": cat["p_B"], "P(C o menor)": cat["p_C o menor"],
+            "Cambio pronosticado": cam["prediccion"],
+            "P(baja)": cam["p_Baja"], "P(sube)": cam["p_Sube"],
+        })
+        # Alerta: probabilidad de rebaja frente a la frecuencia histórica de rebajas.
+        tasa_baja = resumen["objetivos"]["cambio"]["distribucion"]["Baja"] / resumen["filas_modelo"]
+        riesgo = tabla["P(baja)"] / tasa_baja
+        tabla.insert(len(tabla.columns) - 1, "Riesgo relativo de rebaja", riesgo)
+        tabla.insert(0, "Alerta", pd.cut(riesgo, [-1, 1.5, 3, float("inf")], labels=["Baja", "Media", "Alta"]))
+        tabla = tabla[["Tipo", "Nota actual", "Categoría actual", "Categoría pronosticada", "Alerta",
+                       "P(baja)", "Riesgo relativo de rebaja", "P(sube)", "Cambio pronosticado",
+                       "P(A)", "P(B)", "P(C o menor)"]]
+        tabla.index.name = "Entidad"
+        tipos_p = st.multiselect("Tipo de entidad", ["Banco", "Financiera", "Caja Municipal", "Caja Rural"],
+                                 placeholder="Todos", key="tipos_pron")
+        if tipos_p:
+            tabla = tabla[tabla["Tipo"].isin(tipos_p)]
+        tabla = tabla.sort_values(["P(baja)"], ascending=False)
+
+        alertas_baja = tabla[(tabla["Cambio pronosticado"] == "Baja") |
+                             (tabla["Categoría pronosticada"] != tabla["Categoría actual"])]
+        k = st.columns(4)
+        k[0].metric("Entidades", len(tabla), border=True)
+        k[1].metric("Con rebaja pronosticada", int((tabla["Cambio pronosticado"] == "Baja").sum()), border=True)
+        k[2].metric("Cambio de categoría pronosticado",
+                    int((tabla["Categoría pronosticada"] != tabla["Categoría actual"]).sum()), border=True)
+        k[3].metric("Alerta alta de rebaja", int((tabla["Alerta"] == "Alta").sum()), border=True,
+                    help=f"Probabilidad de rebaja de al menos 3 veces la frecuencia histórica ({tasa_baja:.1%}).")
+
+        st.dataframe(
+            tabla, width="stretch", height=min(36 * (len(tabla) + 1), 620),
+            column_config={
+                "P(A)": st.column_config.ProgressColumn("P(A)", format="percent", min_value=0, max_value=1),
+                "P(B)": st.column_config.ProgressColumn("P(B)", format="percent", min_value=0, max_value=1),
+                "P(C o menor)": st.column_config.ProgressColumn("P(C o menor)", format="percent",
+                                                                min_value=0, max_value=1),
+                "P(baja)": st.column_config.ProgressColumn("P(baja)", format="percent", min_value=0, max_value=1),
+                "P(sube)": st.column_config.ProgressColumn("P(sube)", format="percent", min_value=0, max_value=1),
+                "Riesgo relativo de rebaja": st.column_config.NumberColumn(
+                    "Riesgo relativo", format="%.1f×",
+                    help="Probabilidad de rebaja dividida entre la frecuencia histórica de rebajas."),
+            })
+        mod_cat = resumen["objetivos"]["categoria"]["mejor_modelo"]
+        mod_cam = resumen["objetivos"]["cambio"]["mejor_modelo"]
+        st.caption(f"Categoría: {mod_cat}. Cambio de nota: {mod_cam}. Ordenado por probabilidad de rebaja. "
+                   f"Alerta alta: probabilidad de rebaja ≥ 3 veces la frecuencia histórica ({tasa_baja:.1%}); media: entre 1.5 y 3 "
+                   "veces. Las probabilidades son estimaciones del modelo, no una opinión de las clasificadoras ni de la SBS.")
+
+        with st.expander("Pronóstico de cada modelo para una entidad"):
+            ent_p = st.selectbox("Entidad", sorted(tabla.index), key="entidad_pron")
+            todos = pr[(pr["conjunto"] == base_info) & (pr["entidad"] == ent_p)]
+            filas = []
+            for modelo in ORDEN_MODELOS:
+                a = todos[(todos["modelo"] == modelo) & (todos["objetivo"] == "categoria")]
+                b = todos[(todos["modelo"] == modelo) & (todos["objetivo"] == "cambio")]
+                if a.empty:
+                    continue
+                filas.append({"Modelo": modelo, "Categoría": a["prediccion"].iloc[0],
+                              "P(categoría)": float(a[[f"p_{c}" for c in resumen["objetivos"]["categoria"]["clases"]]].max(axis=1).iloc[0]),
+                              "Cambio": b["prediccion"].iloc[0],
+                              "P(baja)": float(b["p_Baja"].iloc[0]), "P(sube)": float(b["p_Sube"].iloc[0])})
+            st.dataframe(pd.DataFrame(filas), hide_index=True, width="stretch",
+                         column_config={k: st.column_config.NumberColumn(k, format="percent")
+                                        for k in ("P(categoría)", "P(baja)", "P(sube)")})
+
+        with st.expander("¿Qué tan bien le fue al modelo con esta entidad en el pasado?"):
+            pv = RES["predicciones_validacion"]
+            ent_h = st.selectbox("Entidad", sorted(pv["entidad"].unique()), key="entidad_hist")
+            h = pv[(pv["entidad"] == ent_h) & (pv["objetivo"] == "categoria") & (pv["modelo"] == mod_cat)]
+            h2 = pv[(pv["entidad"] == ent_h) & (pv["objetivo"] == "cambio") & (pv["modelo"] == mod_cam)]
+            hist = pd.DataFrame({
+                "Origen": h["etiqueta"].values, "Destino": [siguiente_periodo(e) for e in h["etiqueta"]],
+                "Nota en origen": h["nota"].map(nota_de).values,
+                "Categoría real": h["real"].values, "Categoría pronosticada": h["prediccion"].values,
+            })
+            hist = hist.merge(pd.DataFrame({"Origen": h2["etiqueta"].values, "Cambio real": h2["real"].values,
+                                            "Cambio pronosticado": h2["prediccion"].values}), on="Origen", how="left")
+            st.dataframe(hist.sort_values("Origen", ascending=False), hide_index=True, width="stretch")
+
+# --------------------------------------------------------------------------- #
+# 8. Datos e informes
 # --------------------------------------------------------------------------- #
 with tab_datos:
     buscar = st.text_input("Buscar entidad", placeholder="Ej.: INTERBANK, CMAC, Rímac...")

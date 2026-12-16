@@ -1,0 +1,91 @@
+﻿objetivo,modelo,real,prediccion,n
+categoria,Persistencia,C o menor,C o menor,171
+categoria,Persistencia,C o menor,B,9
+categoria,Persistencia,C o menor,A,0
+categoria,Persistencia,B,C o menor,6
+categoria,Persistencia,B,B,210
+categoria,Persistencia,B,A,1
+categoria,Persistencia,A,C o menor,0
+categoria,Persistencia,A,B,8
+categoria,Persistencia,A,A,321
+categoria,Regresión logística,C o menor,C o menor,163
+categoria,Regresión logística,C o menor,B,17
+categoria,Regresión logística,C o menor,A,0
+categoria,Regresión logística,B,C o menor,15
+categoria,Regresión logística,B,B,199
+categoria,Regresión logística,B,A,3
+categoria,Regresión logística,A,C o menor,1
+categoria,Regresión logística,A,B,24
+categoria,Regresión logística,A,A,304
+categoria,Random Forest,C o menor,C o menor,171
+categoria,Random Forest,C o menor,B,9
+categoria,Random Forest,C o menor,A,0
+categoria,Random Forest,B,C o menor,6
+categoria,Random Forest,B,B,209
+categoria,Random Forest,B,A,2
+categoria,Random Forest,A,C o menor,0
+categoria,Random Forest,A,B,8
+categoria,Random Forest,A,A,321
+categoria,LightGBM,C o menor,C o menor,171
+categoria,LightGBM,C o menor,B,9
+categoria,LightGBM,C o menor,A,0
+categoria,LightGBM,B,C o menor,7
+categoria,LightGBM,B,B,209
+categoria,LightGBM,B,A,1
+categoria,LightGBM,A,C o menor,0
+categoria,LightGBM,A,B,8
+categoria,LightGBM,A,A,321
+categoria,Red neuronal (MLP),C o menor,C o menor,160
+categoria,Red neuronal (MLP),C o menor,B,20
+categoria,Red neuronal (MLP),C o menor,A,0
+categoria,Red neuronal (MLP),B,C o menor,15
+categoria,Red neuronal (MLP),B,B,191
+categoria,Red neuronal (MLP),B,A,11
+categoria,Red neuronal (MLP),A,C o menor,2
+categoria,Red neuronal (MLP),A,B,21
+categoria,Red neuronal (MLP),A,A,306
+cambio,Persistencia,Baja,Baja,0
+cambio,Persistencia,Baja,Mantiene,51
+cambio,Persistencia,Baja,Sube,0
+cambio,Persistencia,Mantiene,Baja,0
+cambio,Persistencia,Mantiene,Mantiene,632
+cambio,Persistencia,Mantiene,Sube,0
+cambio,Persistencia,Sube,Baja,0
+cambio,Persistencia,Sube,Mantiene,43
+cambio,Persistencia,Sube,Sube,0
+cambio,Regresión logística,Baja,Baja,31
+cambio,Regresión logística,Baja,Mantiene,17
+cambio,Regresión logística,Baja,Sube,3
+cambio,Regresión logística,Mantiene,Baja,108
+cambio,Regresión logística,Mantiene,Mantiene,389
+cambio,Regresión logística,Mantiene,Sube,135
+cambio,Regresión logística,Sube,Baja,4
+cambio,Regresión logística,Sube,Mantiene,20
+cambio,Regresión logística,Sube,Sube,19
+cambio,Random Forest,Baja,Baja,14
+cambio,Random Forest,Baja,Mantiene,37
+cambio,Random Forest,Baja,Sube,0
+cambio,Random Forest,Mantiene,Baja,36
+cambio,Random Forest,Mantiene,Mantiene,593
+cambio,Random Forest,Mantiene,Sube,3
+cambio,Random Forest,Sube,Baja,2
+cambio,Random Forest,Sube,Mantiene,39
+cambio,Random Forest,Sube,Sube,2
+cambio,LightGBM,Baja,Baja,11
+cambio,LightGBM,Baja,Mantiene,40
+cambio,LightGBM,Baja,Sube,0
+cambio,LightGBM,Mantiene,Baja,17
+cambio,LightGBM,Mantiene,Mantiene,609
+cambio,LightGBM,Mantiene,Sube,6
+cambio,LightGBM,Sube,Baja,2
+cambio,LightGBM,Sube,Mantiene,39
+cambio,LightGBM,Sube,Sube,2
+cambio,Red neuronal (MLP),Baja,Baja,36
+cambio,Red neuronal (MLP),Baja,Mantiene,14
+cambio,Red neuronal (MLP),Baja,Sube,1
+cambio,Red neuronal (MLP),Mantiene,Baja,176
+cambio,Red neuronal (MLP),Mantiene,Mantiene,354
+cambio,Red neuronal (MLP),Mantiene,Sube,102
+cambio,Red neuronal (MLP),Sube,Baja,7
+cambio,Red neuronal (MLP),Sube,Mantiene,17
+cambio,Red neuronal (MLP),Sube,Sube,19

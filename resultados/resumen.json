@@ -1,0 +1,47 @@
+{
+  "generado": "2026-12-16 12:49",
+  "filas_modelo": 1278,
+  "entidades": 57,
+  "variables": 63,
+  "inicio_validacion": "2015-03",
+  "inicio_prueba": "2018-03",
+  "ultimo_origen_prueba": "2026-03",
+  "semestres_prueba": 17,
+  "objetivos": {
+    "categoria": {
+      "titulo": "Categoría de la nota en t+1 (A / B / C o menor)",
+      "clases": [
+        "C o menor",
+        "B",
+        "A"
+      ],
+      "mejor_modelo": "Random Forest",
+      "distribucion": {
+        "C o menor": 325,
+        "B": 455,
+        "A": 498
+      }
+    },
+    "cambio": {
+      "titulo": "Dirección del cambio de nota en t+1 (baja / se mantiene / sube)",
+      "clases": [
+        "Baja",
+        "Mantiene",
+        "Sube"
+      ],
+      "mejor_modelo": "Random Forest",
+      "distribucion": {
+        "Baja": 93,
+        "Mantiene": 1116,
+        "Sube": 69
+      }
+    }
+  },
+  "pronostico": {
+    "origen": "2026-09",
+    "corte_estricto": "2026-06",
+    "corte_actual": "2026-10",
+    "entidades": 41
+  },
+  "segundos": 328.6
+}

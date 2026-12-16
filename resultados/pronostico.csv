@@ -1,0 +1,821 @@
+﻿conjunto,entidad,tipo,tipo_actual,etiqueta,fecha_corte,nota,categoria_t,objetivo,modelo,p_C o menor,p_B,p_A,prediccion,es_mejor,p_Baja,p_Mantiene,p_Sube
+pronostico,ALFIN BANCO,Banco,Banco,2026-09,2026-06-30,12.0,B,categoria,Persistencia,0.0,1.0,0.0,B,False,,,
+pronostico,BANBIF,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico,BANCO BCI,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico,BANCO DE CREDITO,Banco,Banco,2026-09,2026-06-30,15.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico,BANCO EFECTIVA,Banco,Banco,2026-09,2026-06-30,13.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico,BANCO FALABELLA,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico,BANCO GNB,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico,BANCO PICHINCHA,Banco,Banco,2026-09,2026-06-30,13.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico,BANCO RIPLEY,Banco,Banco,2026-09,2026-06-30,12.0,B,categoria,Persistencia,0.0,1.0,0.0,B,False,,,
+pronostico,BANCOM,Banco,Banco,2026-09,2026-06-30,12.0,B,categoria,Persistencia,0.0,1.0,0.0,B,False,,,
+pronostico,BANK OF CHINA (PERU),Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico,BBVA,Banco,Banco,2026-09,2026-06-30,15.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico,BN. SANTANDER CONS.,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico,CITIBANK DEL PERU,Banco,Banco,2026-09,2026-06-30,15.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico,COMPARTAMOS BANCO,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico,ICBC PERU BANK S.A.,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico,INTERBANK,Banco,Banco,2026-09,2026-06-30,15.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico,MIBANCO,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico,SANTANDER PERU,Banco,Banco,2026-09,2026-06-30,15.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico,SCOTIABANK PERU,Banco,Banco,2026-09,2026-06-30,15.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico,CMAC AREQUIPA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,13.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico,CMAC CUSCO,Caja Municipal,Caja Municipal,2026-09,2026-06-30,13.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico,CMAC DEL SANTA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,6.0,C o menor,categoria,Persistencia,1.0,0.0,0.0,C o menor,False,,,
+pronostico,CMAC HUANCAYO,Caja Municipal,Caja Municipal,2026-09,2026-06-30,13.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico,CMAC ICA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,12.0,B,categoria,Persistencia,0.0,1.0,0.0,B,False,,,
+pronostico,CMAC MAYNAS,Caja Municipal,Caja Municipal,2026-09,2026-06-30,10.0,B,categoria,Persistencia,0.0,1.0,0.0,B,False,,,
+pronostico,CMAC PAITA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,8.0,C o menor,categoria,Persistencia,1.0,0.0,0.0,C o menor,False,,,
+pronostico,CMAC PIURA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,11.0,B,categoria,Persistencia,0.0,1.0,0.0,B,False,,,
+pronostico,CMAC TACNA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,9.0,C o menor,categoria,Persistencia,1.0,0.0,0.0,C o menor,False,,,
+pronostico,CMAC TRUJILLO,Caja Municipal,Caja Municipal,2026-09,2026-06-30,12.0,B,categoria,Persistencia,0.0,1.0,0.0,B,False,,,
+pronostico,CMCP LIMA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,10.0,B,categoria,Persistencia,0.0,1.0,0.0,B,False,,,
+pronostico,CRAC CENCOSUD SCOTIA,Caja Rural,Caja Rural,2026-09,2026-06-30,13.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico,CRAC INCASUR,Caja Rural,Caja Rural,2026-09,2026-06-30,7.0,C o menor,categoria,Persistencia,1.0,0.0,0.0,C o menor,False,,,
+pronostico,CRAC LOS ANDES,Caja Rural,Caja Rural,2026-09,2026-06-30,9.0,C o menor,categoria,Persistencia,1.0,0.0,0.0,C o menor,False,,,
+pronostico,CRAC PRYMERA,Caja Rural,Caja Rural,2026-09,2026-06-30,8.0,C o menor,categoria,Persistencia,1.0,0.0,0.0,C o menor,False,,,
+pronostico,FINANC. PROEMPRESA,Financiera,Financiera,2026-09,2026-06-30,8.0,C o menor,categoria,Persistencia,1.0,0.0,0.0,C o menor,False,,,
+pronostico,FINANCIERA CONFIANZA,Financiera,Financiera,2026-09,2026-06-30,13.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico,FINANCIERA QAPAQ,Financiera,Financiera,2026-09,2026-06-30,8.0,C o menor,categoria,Persistencia,1.0,0.0,0.0,C o menor,False,,,
+pronostico,FINANCIERA SURGIR,Financiera,Financiera,2026-09,2026-06-30,13.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico,INFINANCE XP S.A.,Financiera,Financiera,2026-09,2026-06-30,13.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico,MITSUI AUTO FINANCE,Financiera,Financiera,2026-09,2026-06-30,13.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico_actual,ALFIN BANCO,Banco,Banco,2026-09,2026-10-31,12.0,B,categoria,Persistencia,0.0,1.0,0.0,B,False,,,
+pronostico_actual,BANBIF,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico_actual,BANCO BCI,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico_actual,BANCO DE CREDITO,Banco,Banco,2026-09,2026-10-31,15.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico_actual,BANCO EFECTIVA,Banco,Banco,2026-09,2026-10-31,13.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico_actual,BANCO FALABELLA,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico_actual,BANCO GNB,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico_actual,BANCO PICHINCHA,Banco,Banco,2026-09,2026-10-31,13.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico_actual,BANCO RIPLEY,Banco,Banco,2026-09,2026-10-31,12.0,B,categoria,Persistencia,0.0,1.0,0.0,B,False,,,
+pronostico_actual,BANCOM,Banco,Banco,2026-09,2026-10-31,12.0,B,categoria,Persistencia,0.0,1.0,0.0,B,False,,,
+pronostico_actual,BANK OF CHINA (PERU),Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico_actual,BBVA,Banco,Banco,2026-09,2026-10-31,15.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico_actual,BN. SANTANDER CONS.,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico_actual,CITIBANK DEL PERU,Banco,Banco,2026-09,2026-10-31,15.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico_actual,COMPARTAMOS BANCO,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico_actual,ICBC PERU BANK S.A.,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico_actual,INTERBANK,Banco,Banco,2026-09,2026-10-31,15.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico_actual,MIBANCO,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico_actual,SANTANDER PERU,Banco,Banco,2026-09,2026-10-31,15.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico_actual,SCOTIABANK PERU,Banco,Banco,2026-09,2026-10-31,15.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico_actual,CMAC AREQUIPA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,13.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico_actual,CMAC CUSCO,Caja Municipal,Caja Municipal,2026-09,2026-10-31,13.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico_actual,CMAC DEL SANTA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,6.0,C o menor,categoria,Persistencia,1.0,0.0,0.0,C o menor,False,,,
+pronostico_actual,CMAC HUANCAYO,Caja Municipal,Caja Municipal,2026-09,2026-10-31,13.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico_actual,CMAC ICA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,12.0,B,categoria,Persistencia,0.0,1.0,0.0,B,False,,,
+pronostico_actual,CMAC MAYNAS,Caja Municipal,Caja Municipal,2026-09,2026-10-31,10.0,B,categoria,Persistencia,0.0,1.0,0.0,B,False,,,
+pronostico_actual,CMAC PAITA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,8.0,C o menor,categoria,Persistencia,1.0,0.0,0.0,C o menor,False,,,
+pronostico_actual,CMAC PIURA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,11.0,B,categoria,Persistencia,0.0,1.0,0.0,B,False,,,
+pronostico_actual,CMAC TACNA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,9.0,C o menor,categoria,Persistencia,1.0,0.0,0.0,C o menor,False,,,
+pronostico_actual,CMAC TRUJILLO,Caja Municipal,Caja Municipal,2026-09,2026-10-31,12.0,B,categoria,Persistencia,0.0,1.0,0.0,B,False,,,
+pronostico_actual,CMCP LIMA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,10.0,B,categoria,Persistencia,0.0,1.0,0.0,B,False,,,
+pronostico_actual,CRAC CENCOSUD SCOTIA,Caja Rural,Caja Rural,2026-09,2026-10-31,13.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico_actual,CRAC INCASUR,Caja Rural,Caja Rural,2026-09,2026-10-31,7.0,C o menor,categoria,Persistencia,1.0,0.0,0.0,C o menor,False,,,
+pronostico_actual,CRAC LOS ANDES,Caja Rural,Caja Rural,2026-09,2026-10-31,9.0,C o menor,categoria,Persistencia,1.0,0.0,0.0,C o menor,False,,,
+pronostico_actual,CRAC PRYMERA,Caja Rural,Caja Rural,2026-09,2026-10-31,8.0,C o menor,categoria,Persistencia,1.0,0.0,0.0,C o menor,False,,,
+pronostico_actual,FINANC. PROEMPRESA,Financiera,Financiera,2026-09,2026-10-31,8.0,C o menor,categoria,Persistencia,1.0,0.0,0.0,C o menor,False,,,
+pronostico_actual,FINANCIERA CONFIANZA,Financiera,Financiera,2026-09,2026-10-31,13.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico_actual,FINANCIERA QAPAQ,Financiera,Financiera,2026-09,2026-10-31,8.0,C o menor,categoria,Persistencia,1.0,0.0,0.0,C o menor,False,,,
+pronostico_actual,FINANCIERA SURGIR,Financiera,Financiera,2026-09,2026-10-31,13.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico_actual,INFINANCE XP S.A.,Financiera,Financiera,2026-09,2026-10-31,13.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico_actual,MITSUI AUTO FINANCE,Financiera,Financiera,2026-09,2026-10-31,13.0,A,categoria,Persistencia,0.0,0.0,1.0,A,False,,,
+pronostico,ALFIN BANCO,Banco,Banco,2026-09,2026-06-30,12.0,B,categoria,Regresión logística,0.007578366448538186,0.7493423720327029,0.24307926151875892,B,False,,,
+pronostico,BANBIF,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,Regresión logística,3.29137355890819e-09,0.00020259328556401847,0.9997974034230624,A,False,,,
+pronostico,BANCO BCI,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,Regresión logística,2.153364028054878e-06,0.0020209954778816503,0.9979768511580904,A,False,,,
+pronostico,BANCO DE CREDITO,Banco,Banco,2026-09,2026-06-30,15.0,A,categoria,Regresión logística,2.7873020956569315e-12,4.567023438528693e-06,0.9999954329737742,A,False,,,
+pronostico,BANCO EFECTIVA,Banco,Banco,2026-09,2026-06-30,13.0,A,categoria,Regresión logística,2.9573426484266333e-06,0.0063737481766546105,0.9936232944806969,A,False,,,
+pronostico,BANCO FALABELLA,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,Regresión logística,9.061962264671088e-09,0.002533368390520513,0.9974666225475172,A,False,,,
+pronostico,BANCO GNB,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,Regresión logística,7.037718620233162e-07,0.007749725854728071,0.9922495703734099,A,False,,,
+pronostico,BANCO PICHINCHA,Banco,Banco,2026-09,2026-06-30,13.0,A,categoria,Regresión logística,3.3254950959680085e-05,0.025112209416102815,0.9748545356329377,A,False,,,
+pronostico,BANCO RIPLEY,Banco,Banco,2026-09,2026-06-30,12.0,B,categoria,Regresión logística,0.0012321404456654833,0.8864629043431097,0.11230495521122491,B,False,,,
+pronostico,BANCOM,Banco,Banco,2026-09,2026-06-30,12.0,B,categoria,Regresión logística,0.0066954762198412066,0.8830687626259841,0.1102357611541746,B,False,,,
+pronostico,BANK OF CHINA (PERU),Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,Regresión logística,1.7045031138967859e-06,1.569851513034394e-05,0.9999825969817558,A,False,,,
+pronostico,BBVA,Banco,Banco,2026-09,2026-06-30,15.0,A,categoria,Regresión logística,1.6775119382683733e-11,5.090240030877425e-06,0.9999949097431939,A,False,,,
+pronostico,BN. SANTANDER CONS.,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,Regresión logística,2.708649370182665e-07,0.03157596337853416,0.9684237657565289,A,False,,,
+pronostico,CITIBANK DEL PERU,Banco,Banco,2026-09,2026-06-30,15.0,A,categoria,Regresión logística,1.578405912508533e-09,2.512552098947071e-05,0.9999748729006046,A,False,,,
+pronostico,COMPARTAMOS BANCO,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,Regresión logística,5.297269553095708e-09,0.0051127268767998495,0.9948872678259307,A,False,,,
+pronostico,ICBC PERU BANK S.A.,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,Regresión logística,2.061882265787888e-07,0.0011740318500277269,0.9988257619617457,A,False,,,
+pronostico,INTERBANK,Banco,Banco,2026-09,2026-06-30,15.0,A,categoria,Regresión logística,7.954198436235042e-12,6.322277034172838e-06,0.9999936777150116,A,False,,,
+pronostico,MIBANCO,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,Regresión logística,1.6183964868844786e-08,0.0006567451049849432,0.9993432387110502,A,False,,,
+pronostico,SANTANDER PERU,Banco,Banco,2026-09,2026-06-30,15.0,A,categoria,Regresión logística,1.2895122254074678e-09,0.0001379166303483599,0.9998620820801394,A,False,,,
+pronostico,SCOTIABANK PERU,Banco,Banco,2026-09,2026-06-30,15.0,A,categoria,Regresión logística,5.716516909816725e-11,1.1541685478083707e-05,0.9999884582573567,A,False,,,
+pronostico,CMAC AREQUIPA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,13.0,A,categoria,Regresión logística,6.994592429824696e-05,0.17151378846858653,0.8284162656071152,A,False,,,
+pronostico,CMAC CUSCO,Caja Municipal,Caja Municipal,2026-09,2026-06-30,13.0,A,categoria,Regresión logística,2.257059790980371e-05,0.6376241959154061,0.36235323348668425,B,False,,,
+pronostico,CMAC DEL SANTA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,6.0,C o menor,categoria,Regresión logística,0.9993600875826214,0.000639912417336369,4.220975557586676e-14,C o menor,False,,,
+pronostico,CMAC HUANCAYO,Caja Municipal,Caja Municipal,2026-09,2026-06-30,13.0,A,categoria,Regresión logística,4.9310635093039235e-05,0.27035207965535896,0.7295986097095479,A,False,,,
+pronostico,CMAC ICA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,12.0,B,categoria,Regresión logística,0.003243047437923572,0.9857978119773471,0.010959140584729344,B,False,,,
+pronostico,CMAC MAYNAS,Caja Municipal,Caja Municipal,2026-09,2026-06-30,10.0,B,categoria,Regresión logística,0.6092054838987605,0.3907911625013612,3.3535998782651782e-06,C o menor,False,,,
+pronostico,CMAC PAITA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,8.0,C o menor,categoria,Regresión logística,0.9913645036021019,0.00863549626701902,1.3087910525547198e-10,C o menor,False,,,
+pronostico,CMAC PIURA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,11.0,B,categoria,Regresión logística,0.006349216099187484,0.8381064035569372,0.15554438034387516,B,False,,,
+pronostico,CMAC TACNA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,9.0,C o menor,categoria,Regresión logística,0.4664010643929557,0.5335964114400987,2.524166945588972e-06,B,False,,,
+pronostico,CMAC TRUJILLO,Caja Municipal,Caja Municipal,2026-09,2026-06-30,12.0,B,categoria,Regresión logística,0.0035282039852964305,0.9820871519941582,0.014384644020545604,B,False,,,
+pronostico,CMCP LIMA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,10.0,B,categoria,Regresión logística,0.13288006042853012,0.8670820297082306,3.790986323950866e-05,B,False,,,
+pronostico,CRAC CENCOSUD SCOTIA,Caja Rural,Caja Rural,2026-09,2026-06-30,13.0,A,categoria,Regresión logística,4.074198373124039e-05,0.14978088888670607,0.8501783691295628,A,False,,,
+pronostico,CRAC INCASUR,Caja Rural,Caja Rural,2026-09,2026-06-30,7.0,C o menor,categoria,Regresión logística,0.9997336872762268,0.0002663126140016483,1.0977157917753805e-10,C o menor,False,,,
+pronostico,CRAC LOS ANDES,Caja Rural,Caja Rural,2026-09,2026-06-30,9.0,C o menor,categoria,Regresión logística,0.6044874216261248,0.39533619511750456,0.00017638325637070327,C o menor,False,,,
+pronostico,CRAC PRYMERA,Caja Rural,Caja Rural,2026-09,2026-06-30,8.0,C o menor,categoria,Regresión logística,0.962480590552143,0.03751935781565539,5.163220165178574e-08,C o menor,False,,,
+pronostico,FINANC. PROEMPRESA,Financiera,Financiera,2026-09,2026-06-30,8.0,C o menor,categoria,Regresión logística,0.9512907855986747,0.048707241189521557,1.9732118037217624e-06,C o menor,False,,,
+pronostico,FINANCIERA CONFIANZA,Financiera,Financiera,2026-09,2026-06-30,13.0,A,categoria,Regresión logística,6.573904984174178e-06,0.11539298236731885,0.884600443727697,A,False,,,
+pronostico,FINANCIERA QAPAQ,Financiera,Financiera,2026-09,2026-06-30,8.0,C o menor,categoria,Regresión logística,0.3709474957794081,0.6290423916919217,1.0112528670217262e-05,B,False,,,
+pronostico,FINANCIERA SURGIR,Financiera,Financiera,2026-09,2026-06-30,13.0,A,categoria,Regresión logística,5.2579920910058794e-05,0.9268367227940153,0.07311069728507474,B,False,,,
+pronostico,INFINANCE XP S.A.,Financiera,Financiera,2026-09,2026-06-30,13.0,A,categoria,Regresión logística,2.9857154039667414e-05,0.47027651662293013,0.5296936262230303,A,False,,,
+pronostico,MITSUI AUTO FINANCE,Financiera,Financiera,2026-09,2026-06-30,13.0,A,categoria,Regresión logística,3.5558916361169137e-06,0.20304607877317757,0.7969503653351863,A,False,,,
+pronostico_actual,ALFIN BANCO,Banco,Banco,2026-09,2026-10-31,12.0,B,categoria,Regresión logística,0.002361791384456212,0.7081815978904298,0.28945661072511414,B,False,,,
+pronostico_actual,BANBIF,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,Regresión logística,2.5031763490428533e-09,0.0001516080346381653,0.9998483894621856,A,False,,,
+pronostico_actual,BANCO BCI,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,Regresión logística,1.9936227533438133e-06,0.0024803879144064257,0.9975176184628403,A,False,,,
+pronostico_actual,BANCO DE CREDITO,Banco,Banco,2026-09,2026-10-31,15.0,A,categoria,Regresión logística,2.1513038154906236e-12,5.450064835114529e-06,0.9999945499330134,A,False,,,
+pronostico_actual,BANCO EFECTIVA,Banco,Banco,2026-09,2026-10-31,13.0,A,categoria,Regresión logística,1.1353716768921922e-06,0.003468774499132201,0.9965300901291908,A,False,,,
+pronostico_actual,BANCO FALABELLA,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,Regresión logística,4.78136026065819e-09,0.002995898629386988,0.9970040965892527,A,False,,,
+pronostico_actual,BANCO GNB,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,Regresión logística,9.352813234699092e-07,0.008906356708063735,0.991092708010613,A,False,,,
+pronostico_actual,BANCO PICHINCHA,Banco,Banco,2026-09,2026-10-31,13.0,A,categoria,Regresión logística,2.3999973606684194e-05,0.03473163852434835,0.9652443615020448,A,False,,,
+pronostico_actual,BANCO RIPLEY,Banco,Banco,2026-09,2026-10-31,12.0,B,categoria,Regresión logística,0.0013223702552580807,0.9230250805498741,0.07565254919486775,B,False,,,
+pronostico_actual,BANCOM,Banco,Banco,2026-09,2026-10-31,12.0,B,categoria,Regresión logística,0.006306840746824632,0.8926367411191981,0.10105641813397741,B,False,,,
+pronostico_actual,BANK OF CHINA (PERU),Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,Regresión logística,1.0436480615896919e-06,0.000230050273962758,0.9997689060779755,A,False,,,
+pronostico_actual,BBVA,Banco,Banco,2026-09,2026-10-31,15.0,A,categoria,Regresión logística,1.6273630057889082e-11,5.189860216481169e-06,0.99999481012351,A,False,,,
+pronostico_actual,BN. SANTANDER CONS.,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,Regresión logística,1.8126621703143895e-07,0.029136467896546062,0.9708633508372371,A,False,,,
+pronostico_actual,CITIBANK DEL PERU,Banco,Banco,2026-09,2026-10-31,15.0,A,categoria,Regresión logística,2.71940417337313e-09,5.4424798281629926e-05,0.9999455724823142,A,False,,,
+pronostico_actual,COMPARTAMOS BANCO,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,Regresión logística,5.942635167526113e-09,0.0052598366393827286,0.9947401574179822,A,False,,,
+pronostico_actual,ICBC PERU BANK S.A.,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,Regresión logística,2.1041271643401325e-07,0.0021112634583212117,0.9978885261289624,A,False,,,
+pronostico_actual,INTERBANK,Banco,Banco,2026-09,2026-10-31,15.0,A,categoria,Regresión logística,7.714294300134014e-12,6.929065578211102e-06,0.9999930709267076,A,False,,,
+pronostico_actual,MIBANCO,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,Regresión logística,1.725502463747778e-08,0.0008274961577998449,0.9991724865871755,A,False,,,
+pronostico_actual,SANTANDER PERU,Banco,Banco,2026-09,2026-10-31,15.0,A,categoria,Regresión logística,7.647147895880394e-10,0.00010236133737883919,0.9998976378979064,A,False,,,
+pronostico_actual,SCOTIABANK PERU,Banco,Banco,2026-09,2026-10-31,15.0,A,categoria,Regresión logística,4.908998843323891e-11,1.3520912875261334e-05,0.9999864790380346,A,False,,,
+pronostico_actual,CMAC AREQUIPA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,13.0,A,categoria,Regresión logística,4.9281908453105796e-05,0.15254130751920686,0.8474094105723401,A,False,,,
+pronostico_actual,CMAC CUSCO,Caja Municipal,Caja Municipal,2026-09,2026-10-31,13.0,A,categoria,Regresión logística,2.0409561471838275e-05,0.6373242427118384,0.36265534772668995,B,False,,,
+pronostico_actual,CMAC DEL SANTA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,6.0,C o menor,categoria,Regresión logística,0.9995154788795657,0.00048452112040778657,2.6439280243230287e-14,C o menor,False,,,
+pronostico_actual,CMAC HUANCAYO,Caja Municipal,Caja Municipal,2026-09,2026-10-31,13.0,A,categoria,Regresión logística,7.031163394633978e-05,0.3338383155532255,0.6660913728128283,A,False,,,
+pronostico_actual,CMAC ICA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,12.0,B,categoria,Regresión logística,0.0034820020613625722,0.9869888304488671,0.009529167489770366,B,False,,,
+pronostico_actual,CMAC MAYNAS,Caja Municipal,Caja Municipal,2026-09,2026-10-31,10.0,B,categoria,Regresión logística,0.570981938036352,0.4290158322569528,2.2297066952431974e-06,C o menor,False,,,
+pronostico_actual,CMAC PAITA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,8.0,C o menor,categoria,Regresión logística,0.9889271015628645,0.011072898368051252,6.908440154003092e-11,C o menor,False,,,
+pronostico_actual,CMAC PIURA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,11.0,B,categoria,Regresión logística,0.003708387158435964,0.9296247131374394,0.06666689970412461,B,False,,,
+pronostico_actual,CMAC TACNA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,9.0,C o menor,categoria,Regresión logística,0.45198159700721297,0.5480158649553701,2.538037416960078e-06,B,False,,,
+pronostico_actual,CMAC TRUJILLO,Caja Municipal,Caja Municipal,2026-09,2026-10-31,12.0,B,categoria,Regresión logística,0.003340750887917467,0.9833438449361905,0.013315404175892167,B,False,,,
+pronostico_actual,CMCP LIMA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,10.0,B,categoria,Regresión logística,0.10482840113591552,0.8951530195090682,1.8579355016267922e-05,B,False,,,
+pronostico_actual,CRAC CENCOSUD SCOTIA,Caja Rural,Caja Rural,2026-09,2026-10-31,13.0,A,categoria,Regresión logística,6.576340288819741e-05,0.11645069772908444,0.8834835388680273,A,False,,,
+pronostico_actual,CRAC INCASUR,Caja Rural,Caja Rural,2026-09,2026-10-31,7.0,C o menor,categoria,Regresión logística,0.9995328009283917,0.0004671988880585353,1.8354968107244419e-10,C o menor,False,,,
+pronostico_actual,CRAC LOS ANDES,Caja Rural,Caja Rural,2026-09,2026-10-31,9.0,C o menor,categoria,Regresión logística,0.6260034190769158,0.37385688923276855,0.00013969169031552447,C o menor,False,,,
+pronostico_actual,CRAC PRYMERA,Caja Rural,Caja Rural,2026-09,2026-10-31,8.0,C o menor,categoria,Regresión logística,0.9579134079528205,0.042086544165399545,4.7881779905628216e-08,C o menor,False,,,
+pronostico_actual,FINANC. PROEMPRESA,Financiera,Financiera,2026-09,2026-10-31,8.0,C o menor,categoria,Regresión logística,0.9151761088043492,0.08482243235766528,1.4588379856151744e-06,C o menor,False,,,
+pronostico_actual,FINANCIERA CONFIANZA,Financiera,Financiera,2026-09,2026-10-31,13.0,A,categoria,Regresión logística,6.184074087572033e-06,0.08259208077702512,0.9174017351488873,A,False,,,
+pronostico_actual,FINANCIERA QAPAQ,Financiera,Financiera,2026-09,2026-10-31,8.0,C o menor,categoria,Regresión logística,0.27447355436505366,0.725523321308891,3.1243260553612202e-06,B,False,,,
+pronostico_actual,FINANCIERA SURGIR,Financiera,Financiera,2026-09,2026-10-31,13.0,A,categoria,Regresión logística,5.740365138742054e-05,0.9372558892148927,0.06268670713371989,B,False,,,
+pronostico_actual,INFINANCE XP S.A.,Financiera,Financiera,2026-09,2026-10-31,13.0,A,categoria,Regresión logística,2.6709527143376474e-05,0.3852576099520549,0.6147156805208017,A,False,,,
+pronostico_actual,MITSUI AUTO FINANCE,Financiera,Financiera,2026-09,2026-10-31,13.0,A,categoria,Regresión logística,2.4583111673906382e-06,0.1684322481904328,0.8315652934983998,A,False,,,
+pronostico,ALFIN BANCO,Banco,Banco,2026-09,2026-06-30,12.0,B,categoria,Random Forest,0.022846961649293875,0.9151585888325464,0.061994449518159654,B,True,,,
+pronostico,BANBIF,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,Random Forest,0.0,0.0,1.0,A,True,,,
+pronostico,BANCO BCI,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,Random Forest,0.0,0.0017167832167832167,0.9982832167832169,A,True,,,
+pronostico,BANCO DE CREDITO,Banco,Banco,2026-09,2026-06-30,15.0,A,categoria,Random Forest,0.0,0.0,1.0,A,True,,,
+pronostico,BANCO EFECTIVA,Banco,Banco,2026-09,2026-06-30,13.0,A,categoria,Random Forest,0.0,0.10986215612259906,0.8901378438774007,A,True,,,
+pronostico,BANCO FALABELLA,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,Random Forest,0.0,0.0024627621327685044,0.9975372378672316,A,True,,,
+pronostico,BANCO GNB,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,Random Forest,0.0,0.002033177371331348,0.9979668226286686,A,True,,,
+pronostico,BANCO PICHINCHA,Banco,Banco,2026-09,2026-06-30,13.0,A,categoria,Random Forest,0.0,0.0,1.0,A,True,,,
+pronostico,BANCO RIPLEY,Banco,Banco,2026-09,2026-06-30,12.0,B,categoria,Random Forest,0.0,0.9724512595125988,0.02754874048740121,B,True,,,
+pronostico,BANCOM,Banco,Banco,2026-09,2026-06-30,12.0,B,categoria,Random Forest,0.014989805855553366,0.976138769736163,0.008871424408283602,B,True,,,
+pronostico,BANK OF CHINA (PERU),Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,Random Forest,0.0,0.003042043588595313,0.9969579564114046,A,True,,,
+pronostico,BBVA,Banco,Banco,2026-09,2026-06-30,15.0,A,categoria,Random Forest,0.0,0.0,1.0,A,True,,,
+pronostico,BN. SANTANDER CONS.,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,Random Forest,0.0,0.008136723090797566,0.9918632769092024,A,True,,,
+pronostico,CITIBANK DEL PERU,Banco,Banco,2026-09,2026-06-30,15.0,A,categoria,Random Forest,0.0,0.001716826265389877,0.9982831737346101,A,True,,,
+pronostico,COMPARTAMOS BANCO,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,Random Forest,0.0,0.0,1.0,A,True,,,
+pronostico,ICBC PERU BANK S.A.,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,Random Forest,0.0,0.0022000353822050683,0.9977999646177949,A,True,,,
+pronostico,INTERBANK,Banco,Banco,2026-09,2026-06-30,15.0,A,categoria,Random Forest,0.0,0.0,1.0,A,True,,,
+pronostico,MIBANCO,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,Random Forest,0.0,0.0025,0.9975,A,True,,,
+pronostico,SANTANDER PERU,Banco,Banco,2026-09,2026-06-30,15.0,A,categoria,Random Forest,0.0,0.0012901554404145077,0.9987098445595854,A,True,,,
+pronostico,SCOTIABANK PERU,Banco,Banco,2026-09,2026-06-30,15.0,A,categoria,Random Forest,0.0,0.0,1.0,A,True,,,
+pronostico,CMAC AREQUIPA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,13.0,A,categoria,Random Forest,0.0,0.0,1.0,A,True,,,
+pronostico,CMAC CUSCO,Caja Municipal,Caja Municipal,2026-09,2026-06-30,13.0,A,categoria,Random Forest,0.0,0.045,0.955,A,True,,,
+pronostico,CMAC DEL SANTA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,6.0,C o menor,categoria,Random Forest,0.9884992328031873,0.011500767196812655,0.0,C o menor,True,,,
+pronostico,CMAC HUANCAYO,Caja Municipal,Caja Municipal,2026-09,2026-06-30,13.0,A,categoria,Random Forest,0.0,0.013850102669404517,0.9861498973305954,A,True,,,
+pronostico,CMAC ICA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,12.0,B,categoria,Random Forest,0.0020091661738616206,0.9917642225995271,0.006226611226611226,B,True,,,
+pronostico,CMAC MAYNAS,Caja Municipal,Caja Municipal,2026-09,2026-06-30,10.0,B,categoria,Random Forest,0.03528304056255249,0.9489586230264423,0.015758336411005165,B,True,,,
+pronostico,CMAC PAITA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,8.0,C o menor,categoria,Random Forest,0.9118790562268057,0.0881209437731946,0.0,C o menor,True,,,
+pronostico,CMAC PIURA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,11.0,B,categoria,Random Forest,0.043272457900211905,0.7719076109405075,0.1848199311592804,B,True,,,
+pronostico,CMAC TACNA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,9.0,C o menor,categoria,Random Forest,0.9066606509424416,0.09333934905755836,0.0,C o menor,True,,,
+pronostico,CMAC TRUJILLO,Caja Municipal,Caja Municipal,2026-09,2026-06-30,12.0,B,categoria,Random Forest,0.010247117325800944,0.9835469628556069,0.006205919818592095,B,True,,,
+pronostico,CMCP LIMA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,10.0,B,categoria,Random Forest,0.12244745817047739,0.8540010755424596,0.023551466287062908,B,True,,,
+pronostico,CRAC CENCOSUD SCOTIA,Caja Rural,Caja Rural,2026-09,2026-06-30,13.0,A,categoria,Random Forest,0.0,0.01737840965378036,0.9826215903462195,A,True,,,
+pronostico,CRAC INCASUR,Caja Rural,Caja Rural,2026-09,2026-06-30,7.0,C o menor,categoria,Random Forest,0.9920884538531837,0.00791154614681612,0.0,C o menor,True,,,
+pronostico,CRAC LOS ANDES,Caja Rural,Caja Rural,2026-09,2026-06-30,9.0,C o menor,categoria,Random Forest,0.9710443151863278,0.028955684813672118,0.0,C o menor,True,,,
+pronostico,CRAC PRYMERA,Caja Rural,Caja Rural,2026-09,2026-06-30,8.0,C o menor,categoria,Random Forest,0.9601172537635407,0.03738274623645918,0.0025,C o menor,True,,,
+pronostico,FINANC. PROEMPRESA,Financiera,Financiera,2026-09,2026-06-30,8.0,C o menor,categoria,Random Forest,0.9474506583657256,0.0525493416342742,0.0,C o menor,True,,,
+pronostico,FINANCIERA CONFIANZA,Financiera,Financiera,2026-09,2026-06-30,13.0,A,categoria,Random Forest,0.0,0.0025,0.9975,A,True,,,
+pronostico,FINANCIERA QAPAQ,Financiera,Financiera,2026-09,2026-06-30,8.0,C o menor,categoria,Random Forest,0.7075713924438078,0.28175834130539645,0.010670266250795691,C o menor,True,,,
+pronostico,FINANCIERA SURGIR,Financiera,Financiera,2026-09,2026-06-30,13.0,A,categoria,Random Forest,0.0,0.01890428870292887,0.9810957112970712,A,True,,,
+pronostico,INFINANCE XP S.A.,Financiera,Financiera,2026-09,2026-06-30,13.0,A,categoria,Random Forest,0.0,0.0071412983742694305,0.9928587016257306,A,True,,,
+pronostico,MITSUI AUTO FINANCE,Financiera,Financiera,2026-09,2026-06-30,13.0,A,categoria,Random Forest,0.0,0.0,1.0,A,True,,,
+pronostico_actual,ALFIN BANCO,Banco,Banco,2026-09,2026-10-31,12.0,B,categoria,Random Forest,0.010308890488687295,0.9436179853463069,0.04607312416500568,B,True,,,
+pronostico_actual,BANBIF,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,Random Forest,0.0,0.0,1.0,A,True,,,
+pronostico_actual,BANCO BCI,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,Random Forest,0.0,0.0030265600499394334,0.9969734399500606,A,True,,,
+pronostico_actual,BANCO DE CREDITO,Banco,Banco,2026-09,2026-10-31,15.0,A,categoria,Random Forest,0.0,0.0,1.0,A,True,,,
+pronostico_actual,BANCO EFECTIVA,Banco,Banco,2026-09,2026-10-31,13.0,A,categoria,Random Forest,0.0,0.08636676698047165,0.9136332330195285,A,True,,,
+pronostico_actual,BANCO FALABELLA,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,Random Forest,0.0,0.0016643694004135079,0.9983356305995865,A,True,,,
+pronostico_actual,BANCO GNB,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,Random Forest,0.0,0.0025338048354935196,0.9974661951645064,A,True,,,
+pronostico_actual,BANCO PICHINCHA,Banco,Banco,2026-09,2026-10-31,13.0,A,categoria,Random Forest,0.0,0.0,1.0,A,True,,,
+pronostico_actual,BANCO RIPLEY,Banco,Banco,2026-09,2026-10-31,12.0,B,categoria,Random Forest,0.001464613368283093,0.9882735631831231,0.010261823448593674,B,True,,,
+pronostico_actual,BANCOM,Banco,Banco,2026-09,2026-10-31,12.0,B,categoria,Random Forest,0.01700633353315986,0.9639753574352781,0.01901830903156187,B,True,,,
+pronostico_actual,BANK OF CHINA (PERU),Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,Random Forest,0.0,0.0,1.0,A,True,,,
+pronostico_actual,BBVA,Banco,Banco,2026-09,2026-10-31,15.0,A,categoria,Random Forest,0.0,0.0,1.0,A,True,,,
+pronostico_actual,BN. SANTANDER CONS.,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,Random Forest,0.0,0.007754395428550827,0.9922456045714491,A,True,,,
+pronostico_actual,CITIBANK DEL PERU,Banco,Banco,2026-09,2026-10-31,15.0,A,categoria,Random Forest,0.0,0.0,1.0,A,True,,,
+pronostico_actual,COMPARTAMOS BANCO,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,Random Forest,0.0,0.001278409090909091,0.998721590909091,A,True,,,
+pronostico_actual,ICBC PERU BANK S.A.,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,Random Forest,0.0,0.006169751456890792,0.9938302485431092,A,True,,,
+pronostico_actual,INTERBANK,Banco,Banco,2026-09,2026-10-31,15.0,A,categoria,Random Forest,0.0,0.0,1.0,A,True,,,
+pronostico_actual,MIBANCO,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,Random Forest,0.0,0.0,1.0,A,True,,,
+pronostico_actual,SANTANDER PERU,Banco,Banco,2026-09,2026-10-31,15.0,A,categoria,Random Forest,0.0,0.0019525267993874425,0.9980474732006125,A,True,,,
+pronostico_actual,SCOTIABANK PERU,Banco,Banco,2026-09,2026-10-31,15.0,A,categoria,Random Forest,0.0,0.0,1.0,A,True,,,
+pronostico_actual,CMAC AREQUIPA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,13.0,A,categoria,Random Forest,0.0,0.0025,0.9975,A,True,,,
+pronostico_actual,CMAC CUSCO,Caja Municipal,Caja Municipal,2026-09,2026-10-31,13.0,A,categoria,Random Forest,0.001068840579710145,0.04088915740821742,0.9580420020120723,A,True,,,
+pronostico_actual,CMAC DEL SANTA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,6.0,C o menor,categoria,Random Forest,0.9674902543433458,0.03250974565665429,0.0,C o menor,True,,,
+pronostico_actual,CMAC HUANCAYO,Caja Municipal,Caja Municipal,2026-09,2026-10-31,13.0,A,categoria,Random Forest,0.0,0.01635010266940452,0.9836498973305955,A,True,,,
+pronostico_actual,CMAC ICA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,12.0,B,categoria,Random Forest,0.0017896522476675148,0.9859964723009882,0.012213875451344135,B,True,,,
+pronostico_actual,CMAC MAYNAS,Caja Municipal,Caja Municipal,2026-09,2026-10-31,10.0,B,categoria,Random Forest,0.02487338090956253,0.9718428655377886,0.0032837535526489014,B,True,,,
+pronostico_actual,CMAC PAITA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,8.0,C o menor,categoria,Random Forest,0.9912829749859982,0.00871702501400176,0.0,C o menor,True,,,
+pronostico_actual,CMAC PIURA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,11.0,B,categoria,Random Forest,0.055320710605526964,0.7518771445774693,0.1928021448170036,B,True,,,
+pronostico_actual,CMAC TACNA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,9.0,C o menor,categoria,Random Forest,0.814786420982856,0.1835822230849405,0.00163135593220339,C o menor,True,,,
+pronostico_actual,CMAC TRUJILLO,Caja Municipal,Caja Municipal,2026-09,2026-10-31,12.0,B,categoria,Random Forest,0.004978462404613262,0.9943381682488401,0.000683369346546457,B,True,,,
+pronostico_actual,CMCP LIMA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,10.0,B,categoria,Random Forest,0.12255527773374389,0.867986763226828,0.00945795903942816,B,True,,,
+pronostico_actual,CRAC CENCOSUD SCOTIA,Caja Rural,Caja Rural,2026-09,2026-10-31,13.0,A,categoria,Random Forest,0.0,0.020111247644883118,0.9798887523551169,A,True,,,
+pronostico_actual,CRAC INCASUR,Caja Rural,Caja Rural,2026-09,2026-10-31,7.0,C o menor,categoria,Random Forest,0.9265661160625764,0.07093388393742348,0.0025,C o menor,True,,,
+pronostico_actual,CRAC LOS ANDES,Caja Rural,Caja Rural,2026-09,2026-10-31,9.0,C o menor,categoria,Random Forest,0.955262978946062,0.04473702105393801,0.0,C o menor,True,,,
+pronostico_actual,CRAC PRYMERA,Caja Rural,Caja Rural,2026-09,2026-10-31,8.0,C o menor,categoria,Random Forest,0.9651880971297184,0.03231190287028143,0.0025,C o menor,True,,,
+pronostico_actual,FINANC. PROEMPRESA,Financiera,Financiera,2026-09,2026-10-31,8.0,C o menor,categoria,Random Forest,0.9383500285345687,0.061649971465431136,0.0,C o menor,True,,,
+pronostico_actual,FINANCIERA CONFIANZA,Financiera,Financiera,2026-09,2026-10-31,13.0,A,categoria,Random Forest,0.0,0.0025,0.9975,A,True,,,
+pronostico_actual,FINANCIERA QAPAQ,Financiera,Financiera,2026-09,2026-10-31,8.0,C o menor,categoria,Random Forest,0.718821243850556,0.2718798070563606,0.009298949093083384,C o menor,True,,,
+pronostico_actual,FINANCIERA SURGIR,Financiera,Financiera,2026-09,2026-10-31,13.0,A,categoria,Random Forest,0.0,0.017459355943885625,0.9825406440561144,A,True,,,
+pronostico_actual,INFINANCE XP S.A.,Financiera,Financiera,2026-09,2026-10-31,13.0,A,categoria,Random Forest,0.0,0.008044807146199255,0.9919551928538007,A,True,,,
+pronostico_actual,MITSUI AUTO FINANCE,Financiera,Financiera,2026-09,2026-10-31,13.0,A,categoria,Random Forest,0.0,0.0,1.0,A,True,,,
+pronostico,ALFIN BANCO,Banco,Banco,2026-09,2026-06-30,12.0,B,categoria,LightGBM,0.0005906598319873334,0.9939787114989117,0.0054306286691009455,B,False,,,
+pronostico,BANBIF,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,LightGBM,0.00012666139161250116,0.0002856471234068328,0.9995876914849808,A,False,,,
+pronostico,BANCO BCI,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,LightGBM,0.00013072509240941066,0.0003668775438973426,0.9995023973636934,A,False,,,
+pronostico,BANCO DE CREDITO,Banco,Banco,2026-09,2026-06-30,15.0,A,categoria,LightGBM,8.695163352193301e-05,0.00024555202894143265,0.9996674963375366,A,False,,,
+pronostico,BANCO EFECTIVA,Banco,Banco,2026-09,2026-06-30,13.0,A,categoria,LightGBM,0.0005416004242738516,0.007214790506099299,0.9922436090696267,A,False,,,
+pronostico,BANCO FALABELLA,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,LightGBM,0.00010922955148852867,0.0006804622431299068,0.9992103082053815,A,False,,,
+pronostico,BANCO GNB,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,LightGBM,0.0001608648505684856,0.0005308283646921661,0.9993083067847393,A,False,,,
+pronostico,BANCO PICHINCHA,Banco,Banco,2026-09,2026-06-30,13.0,A,categoria,LightGBM,0.00013330840536796115,0.0009016449196059102,0.9989650466750263,A,False,,,
+pronostico,BANCO RIPLEY,Banco,Banco,2026-09,2026-06-30,12.0,B,categoria,LightGBM,0.000280514710130049,0.9972541062838138,0.0024653790060559515,B,False,,,
+pronostico,BANCOM,Banco,Banco,2026-09,2026-06-30,12.0,B,categoria,LightGBM,0.00028156553768194574,0.9982134226033231,0.0015050118589948795,B,False,,,
+pronostico,BANK OF CHINA (PERU),Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,LightGBM,0.00030671948818889,0.001627200637058909,0.9980660798747523,A,False,,,
+pronostico,BBVA,Banco,Banco,2026-09,2026-06-30,15.0,A,categoria,LightGBM,0.0001294746903656481,0.0004975685698958855,0.9993729567397384,A,False,,,
+pronostico,BN. SANTANDER CONS.,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,LightGBM,0.00018840145612708376,0.0010771253276692608,0.9987344732162036,A,False,,,
+pronostico,CITIBANK DEL PERU,Banco,Banco,2026-09,2026-06-30,15.0,A,categoria,LightGBM,0.00014805041189166237,0.0005345814914934871,0.9993173680966149,A,False,,,
+pronostico,COMPARTAMOS BANCO,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,LightGBM,9.154407330118672e-05,0.0005090059196594519,0.9993994500070393,A,False,,,
+pronostico,ICBC PERU BANK S.A.,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,LightGBM,0.00014933628762061693,0.0008920844242472284,0.9989585792881321,A,False,,,
+pronostico,INTERBANK,Banco,Banco,2026-09,2026-06-30,15.0,A,categoria,LightGBM,9.288464438165074e-05,0.0002847997547037389,0.9996223156009146,A,False,,,
+pronostico,MIBANCO,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,LightGBM,0.00011089071942931133,0.0005054709239877271,0.9993836383565828,A,False,,,
+pronostico,SANTANDER PERU,Banco,Banco,2026-09,2026-06-30,15.0,A,categoria,LightGBM,0.00011767352851301564,0.0003683973392711559,0.9995139291322158,A,False,,,
+pronostico,SCOTIABANK PERU,Banco,Banco,2026-09,2026-06-30,15.0,A,categoria,LightGBM,0.00010458783637090284,0.00037470276279660537,0.9995207094008324,A,False,,,
+pronostico,CMAC AREQUIPA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,13.0,A,categoria,LightGBM,0.00022562302861726355,0.0008042035542967345,0.9989701734170859,A,False,,,
+pronostico,CMAC CUSCO,Caja Municipal,Caja Municipal,2026-09,2026-06-30,13.0,A,categoria,LightGBM,0.0003018052875001116,0.002287928865217364,0.9974102658472824,A,False,,,
+pronostico,CMAC DEL SANTA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,6.0,C o menor,categoria,LightGBM,0.9992198458861248,0.0006514988929027942,0.00012865522097244448,C o menor,False,,,
+pronostico,CMAC HUANCAYO,Caja Municipal,Caja Municipal,2026-09,2026-06-30,13.0,A,categoria,LightGBM,0.00019966206152249077,0.0009907594034557923,0.998809578535022,A,False,,,
+pronostico,CMAC ICA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,12.0,B,categoria,LightGBM,0.00027429288710322273,0.9980261972889031,0.001699509823993855,B,False,,,
+pronostico,CMAC MAYNAS,Caja Municipal,Caja Municipal,2026-09,2026-06-30,10.0,B,categoria,LightGBM,0.019492036687647162,0.9792244776794728,0.0012834856328799425,B,False,,,
+pronostico,CMAC PAITA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,8.0,C o menor,categoria,LightGBM,0.996067243056,0.0035661957707606566,0.000366561173239361,C o menor,False,,,
+pronostico,CMAC PIURA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,11.0,B,categoria,LightGBM,0.0018400091051135024,0.9943042742994095,0.0038557165954771324,B,False,,,
+pronostico,CMAC TACNA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,9.0,C o menor,categoria,LightGBM,0.9874837743818882,0.011801271136513115,0.00071495448159867,C o menor,False,,,
+pronostico,CMAC TRUJILLO,Caja Municipal,Caja Municipal,2026-09,2026-06-30,12.0,B,categoria,LightGBM,0.0004565255406790918,0.9967848856536073,0.002758588805713405,B,False,,,
+pronostico,CMCP LIMA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,10.0,B,categoria,LightGBM,0.0018814128540967454,0.9974428861528571,0.0006757009930461774,B,False,,,
+pronostico,CRAC CENCOSUD SCOTIA,Caja Rural,Caja Rural,2026-09,2026-06-30,13.0,A,categoria,LightGBM,0.00028368621380273735,0.003984458002996979,0.9957318557832004,A,False,,,
+pronostico,CRAC INCASUR,Caja Rural,Caja Rural,2026-09,2026-06-30,7.0,C o menor,categoria,LightGBM,0.9981394110269586,0.00160840162941019,0.00025218734363124435,C o menor,False,,,
+pronostico,CRAC LOS ANDES,Caja Rural,Caja Rural,2026-09,2026-06-30,9.0,C o menor,categoria,LightGBM,0.9923733800586828,0.0072660250466674995,0.0003605948946497951,C o menor,False,,,
+pronostico,CRAC PRYMERA,Caja Rural,Caja Rural,2026-09,2026-06-30,8.0,C o menor,categoria,LightGBM,0.9984593782938074,0.0013273821992269624,0.00021323950696571314,C o menor,False,,,
+pronostico,FINANC. PROEMPRESA,Financiera,Financiera,2026-09,2026-06-30,8.0,C o menor,categoria,LightGBM,0.9981983014605699,0.001475293610143764,0.00032640492928628136,C o menor,False,,,
+pronostico,FINANCIERA CONFIANZA,Financiera,Financiera,2026-09,2026-06-30,13.0,A,categoria,LightGBM,0.00020476891581270722,0.001734656471299178,0.9980605746128881,A,False,,,
+pronostico,FINANCIERA QAPAQ,Financiera,Financiera,2026-09,2026-06-30,8.0,C o menor,categoria,LightGBM,0.9695375316577498,0.028732856892284678,0.001729611449965551,C o menor,False,,,
+pronostico,FINANCIERA SURGIR,Financiera,Financiera,2026-09,2026-06-30,13.0,A,categoria,LightGBM,0.000897798980004815,0.006038939125393741,0.9930632618946014,A,False,,,
+pronostico,INFINANCE XP S.A.,Financiera,Financiera,2026-09,2026-06-30,13.0,A,categoria,LightGBM,0.0002680098743438736,0.004096622039657664,0.9956353680859985,A,False,,,
+pronostico,MITSUI AUTO FINANCE,Financiera,Financiera,2026-09,2026-06-30,13.0,A,categoria,LightGBM,0.0002847324810831452,0.002059569601223248,0.9976556979176937,A,False,,,
+pronostico_actual,ALFIN BANCO,Banco,Banco,2026-09,2026-10-31,12.0,B,categoria,LightGBM,0.000456610112002664,0.9914122387398137,0.008131151148183746,B,False,,,
+pronostico_actual,BANBIF,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,LightGBM,0.00012426428144628808,0.0003166761683337023,0.9995590595502201,A,False,,,
+pronostico_actual,BANCO BCI,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,LightGBM,0.00018687853200284062,0.0006549423952345483,0.9991581790727626,A,False,,,
+pronostico_actual,BANCO DE CREDITO,Banco,Banco,2026-09,2026-10-31,15.0,A,categoria,LightGBM,0.00010114554989797631,0.0002842218795424934,0.9996146325705594,A,False,,,
+pronostico_actual,BANCO EFECTIVA,Banco,Banco,2026-09,2026-10-31,13.0,A,categoria,LightGBM,0.0002826359004196232,0.003983474283997256,0.9957338898155832,A,False,,,
+pronostico_actual,BANCO FALABELLA,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,LightGBM,0.00012487688591853664,0.0007005786110384697,0.9991745445030429,A,False,,,
+pronostico_actual,BANCO GNB,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,LightGBM,0.00016551166622136323,0.0006155228696796049,0.999218965464099,A,False,,,
+pronostico_actual,BANCO PICHINCHA,Banco,Banco,2026-09,2026-10-31,13.0,A,categoria,LightGBM,0.00013186465485795233,0.0007578198937283726,0.9991103154514137,A,False,,,
+pronostico_actual,BANCO RIPLEY,Banco,Banco,2026-09,2026-10-31,12.0,B,categoria,LightGBM,0.00021667648195596023,0.9981573416244672,0.0016259818935766876,B,False,,,
+pronostico_actual,BANCOM,Banco,Banco,2026-09,2026-10-31,12.0,B,categoria,LightGBM,0.0002532300644989219,0.9972950375400665,0.0024517323954345144,B,False,,,
+pronostico_actual,BANK OF CHINA (PERU),Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,LightGBM,0.0002102291077900513,0.000574487527418167,0.9992152833647916,A,False,,,
+pronostico_actual,BBVA,Banco,Banco,2026-09,2026-10-31,15.0,A,categoria,LightGBM,0.00013633555067709736,0.00046005567140384524,0.9994036087779191,A,False,,,
+pronostico_actual,BN. SANTANDER CONS.,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,LightGBM,0.0001253793584814919,0.00077621081589832,0.9990984098256201,A,False,,,
+pronostico_actual,CITIBANK DEL PERU,Banco,Banco,2026-09,2026-10-31,15.0,A,categoria,LightGBM,0.00013480464363140678,0.00034263804195418875,0.9995225573144145,A,False,,,
+pronostico_actual,COMPARTAMOS BANCO,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,LightGBM,7.720624754302736e-05,0.0004234294561222948,0.9994993642963347,A,False,,,
+pronostico_actual,ICBC PERU BANK S.A.,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,LightGBM,0.00022932319105219132,0.0012335327722477144,0.9985371440367001,A,False,,,
+pronostico_actual,INTERBANK,Banco,Banco,2026-09,2026-10-31,15.0,A,categoria,LightGBM,0.00010840442345118286,0.0003285803816348497,0.999563015194914,A,False,,,
+pronostico_actual,MIBANCO,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,LightGBM,0.00010829999415303443,0.0004320112209545814,0.9994596887848924,A,False,,,
+pronostico_actual,SANTANDER PERU,Banco,Banco,2026-09,2026-10-31,15.0,A,categoria,LightGBM,9.046435158774035e-05,0.0002762714088995579,0.9996332642395127,A,False,,,
+pronostico_actual,SCOTIABANK PERU,Banco,Banco,2026-09,2026-10-31,15.0,A,categoria,LightGBM,9.247687953726771e-05,0.0002870062054764909,0.9996205169149863,A,False,,,
+pronostico_actual,CMAC AREQUIPA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,13.0,A,categoria,LightGBM,0.00015167677062823893,0.0005152469915561396,0.9993330762378156,A,False,,,
+pronostico_actual,CMAC CUSCO,Caja Municipal,Caja Municipal,2026-09,2026-10-31,13.0,A,categoria,LightGBM,0.0002671695769519873,0.002191531271022896,0.9975412991520252,A,False,,,
+pronostico_actual,CMAC DEL SANTA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,6.0,C o menor,categoria,LightGBM,0.9989052836426083,0.0009173316599011173,0.00017738469749054847,C o menor,False,,,
+pronostico_actual,CMAC HUANCAYO,Caja Municipal,Caja Municipal,2026-09,2026-10-31,13.0,A,categoria,LightGBM,0.0001638484161534941,0.0006524915520272394,0.9991836600318194,A,False,,,
+pronostico_actual,CMAC ICA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,12.0,B,categoria,LightGBM,0.00021765975485712552,0.9986810647593988,0.001101275485744033,B,False,,,
+pronostico_actual,CMAC MAYNAS,Caja Municipal,Caja Municipal,2026-09,2026-10-31,10.0,B,categoria,LightGBM,0.005782639146559701,0.9937099327960796,0.0005074280573607533,B,False,,,
+pronostico_actual,CMAC PAITA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,8.0,C o menor,categoria,LightGBM,0.9989254132210753,0.0009543534094838048,0.00012023336944089286,C o menor,False,,,
+pronostico_actual,CMAC PIURA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,11.0,B,categoria,LightGBM,0.002259984390106048,0.9929013210080214,0.0048386946018725676,B,False,,,
+pronostico_actual,CMAC TACNA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,9.0,C o menor,categoria,LightGBM,0.9664064693386766,0.0322319511699253,0.001361579491398144,C o menor,False,,,
+pronostico_actual,CMAC TRUJILLO,Caja Municipal,Caja Municipal,2026-09,2026-10-31,12.0,B,categoria,LightGBM,0.00031516845782805845,0.9973959948217332,0.002288836720438663,B,False,,,
+pronostico_actual,CMCP LIMA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,10.0,B,categoria,LightGBM,0.0017515540978682647,0.9976738355022892,0.0005746103998424712,B,False,,,
+pronostico_actual,CRAC CENCOSUD SCOTIA,Caja Rural,Caja Rural,2026-09,2026-10-31,13.0,A,categoria,LightGBM,0.00035619258347614194,0.005980116753680375,0.9936636906628437,A,False,,,
+pronostico_actual,CRAC INCASUR,Caja Rural,Caja Rural,2026-09,2026-10-31,7.0,C o menor,categoria,LightGBM,0.9980268978945119,0.0016783071137512844,0.00029479499173676473,C o menor,False,,,
+pronostico_actual,CRAC LOS ANDES,Caja Rural,Caja Rural,2026-09,2026-10-31,9.0,C o menor,categoria,LightGBM,0.9676766568482759,0.03156458850329652,0.0007587546484277061,C o menor,False,,,
+pronostico_actual,CRAC PRYMERA,Caja Rural,Caja Rural,2026-09,2026-10-31,8.0,C o menor,categoria,LightGBM,0.9982912431992459,0.0014732508005627291,0.00023550600019138832,C o menor,False,,,
+pronostico_actual,FINANC. PROEMPRESA,Financiera,Financiera,2026-09,2026-10-31,8.0,C o menor,categoria,LightGBM,0.9965324830481701,0.0030747515721093292,0.0003927653797205011,C o menor,False,,,
+pronostico_actual,FINANCIERA CONFIANZA,Financiera,Financiera,2026-09,2026-10-31,13.0,A,categoria,LightGBM,0.0001702853114111862,0.0011578786012427253,0.998671836087346,A,False,,,
+pronostico_actual,FINANCIERA QAPAQ,Financiera,Financiera,2026-09,2026-10-31,8.0,C o menor,categoria,LightGBM,0.9701572961372774,0.02804798671835513,0.001794717144367408,C o menor,False,,,
+pronostico_actual,FINANCIERA SURGIR,Financiera,Financiera,2026-09,2026-10-31,13.0,A,categoria,LightGBM,0.0007663979374059193,0.0051174351105209405,0.994116166952073,A,False,,,
+pronostico_actual,INFINANCE XP S.A.,Financiera,Financiera,2026-09,2026-10-31,13.0,A,categoria,LightGBM,0.00016495588208306582,0.0020130313020104893,0.9978220128159067,A,False,,,
+pronostico_actual,MITSUI AUTO FINANCE,Financiera,Financiera,2026-09,2026-10-31,13.0,A,categoria,LightGBM,0.00019378397035214062,0.0025397296133310163,0.9972664864163169,A,False,,,
+pronostico,ALFIN BANCO,Banco,Banco,2026-09,2026-06-30,12.0,B,categoria,Red neuronal (MLP),0.043790362610939576,0.7051675638857883,0.2510420735032721,B,False,,,
+pronostico,BANBIF,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,Red neuronal (MLP),0.00017031620564130336,0.0033884664279226167,0.996441217366436,A,False,,,
+pronostico,BANCO BCI,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,Red neuronal (MLP),0.004807377352622038,0.04273209882983512,0.9524605238175429,A,False,,,
+pronostico,BANCO DE CREDITO,Banco,Banco,2026-09,2026-06-30,15.0,A,categoria,Red neuronal (MLP),1.0048746934519271e-06,0.00023247878186173057,0.9997665163434448,A,False,,,
+pronostico,BANCO EFECTIVA,Banco,Banco,2026-09,2026-06-30,13.0,A,categoria,Red neuronal (MLP),0.002685814937130452,0.005827740576977597,0.991486444485892,A,False,,,
+pronostico,BANCO FALABELLA,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,Red neuronal (MLP),5.1213390987303e-05,0.026218471495546777,0.9737303151134659,A,False,,,
+pronostico,BANCO GNB,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,Red neuronal (MLP),0.0010861292517766752,0.025581399377704893,0.9733324713705184,A,False,,,
+pronostico,BANCO PICHINCHA,Banco,Banco,2026-09,2026-06-30,13.0,A,categoria,Red neuronal (MLP),0.0037430885397987663,0.024579564399894737,0.9716773470603064,A,False,,,
+pronostico,BANCO RIPLEY,Banco,Banco,2026-09,2026-06-30,12.0,B,categoria,Red neuronal (MLP),0.014631990846026812,0.6735710276596047,0.31179698149436846,B,False,,,
+pronostico,BANCOM,Banco,Banco,2026-09,2026-06-30,12.0,B,categoria,Red neuronal (MLP),0.052915185304897285,0.6898765931124585,0.2572082215826443,B,False,,,
+pronostico,BANK OF CHINA (PERU),Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,Red neuronal (MLP),0.0021957924065363174,0.0038181411106488145,0.9939860664828148,A,False,,,
+pronostico,BBVA,Banco,Banco,2026-09,2026-06-30,15.0,A,categoria,Red neuronal (MLP),1.283737929243012e-05,0.0005496831567728579,0.9994374794639348,A,False,,,
+pronostico,BN. SANTANDER CONS.,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,Red neuronal (MLP),0.00015754722381328858,0.12233352724503589,0.8775089255311508,A,False,,,
+pronostico,CITIBANK DEL PERU,Banco,Banco,2026-09,2026-06-30,15.0,A,categoria,Red neuronal (MLP),0.00037954379436256627,0.001307190236285543,0.9983132659693519,A,False,,,
+pronostico,COMPARTAMOS BANCO,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,Red neuronal (MLP),0.00018147796407478174,0.045627813894021235,0.954190708141904,A,False,,,
+pronostico,ICBC PERU BANK S.A.,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,Red neuronal (MLP),0.002908958160686773,0.0596593920591876,0.9374316497801256,A,False,,,
+pronostico,INTERBANK,Banco,Banco,2026-09,2026-06-30,15.0,A,categoria,Red neuronal (MLP),1.6450548754630353e-05,0.0016380938683458854,0.9983454555828994,A,False,,,
+pronostico,MIBANCO,Banco,Banco,2026-09,2026-06-30,14.0,A,categoria,Red neuronal (MLP),0.00014785077161217977,0.006446775470662528,0.9934053737577252,A,False,,,
+pronostico,SANTANDER PERU,Banco,Banco,2026-09,2026-06-30,15.0,A,categoria,Red neuronal (MLP),0.00014356091776071022,0.002949613484423527,0.9969068255978157,A,False,,,
+pronostico,SCOTIABANK PERU,Banco,Banco,2026-09,2026-06-30,15.0,A,categoria,Red neuronal (MLP),5.68726499379379e-05,0.0011921459281613324,0.9987509814219008,A,False,,,
+pronostico,CMAC AREQUIPA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,13.0,A,categoria,Red neuronal (MLP),0.003577515016259711,0.39769221104231767,0.5987302739414226,A,False,,,
+pronostico,CMAC CUSCO,Caja Municipal,Caja Municipal,2026-09,2026-06-30,13.0,A,categoria,Red neuronal (MLP),0.0017440206664653707,0.6183647126360517,0.3798912666974829,A,False,,,
+pronostico,CMAC DEL SANTA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,6.0,C o menor,categoria,Red neuronal (MLP),0.9890061857285742,0.010955349788742855,3.846448268290627e-05,C o menor,False,,,
+pronostico,CMAC HUANCAYO,Caja Municipal,Caja Municipal,2026-09,2026-06-30,13.0,A,categoria,Red neuronal (MLP),0.002060996707362454,0.4131888811111445,0.5847501221814931,A,False,,,
+pronostico,CMAC ICA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,12.0,B,categoria,Red neuronal (MLP),0.022162252245576206,0.959734727487667,0.018103020266756854,B,False,,,
+pronostico,CMAC MAYNAS,Caja Municipal,Caja Municipal,2026-09,2026-06-30,10.0,B,categoria,Red neuronal (MLP),0.9122908077574589,0.0842630958563578,0.0034460963861832985,C o menor,False,,,
+pronostico,CMAC PAITA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,8.0,C o menor,categoria,Red neuronal (MLP),0.9759395077487601,0.02361442744019724,0.00044606481104265424,C o menor,False,,,
+pronostico,CMAC PIURA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,11.0,B,categoria,Red neuronal (MLP),0.011568437867202921,0.2060687986458997,0.7823627634868973,A,False,,,
+pronostico,CMAC TACNA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,9.0,C o menor,categoria,Red neuronal (MLP),0.24108630904457573,0.7549804774661572,0.003933213489267054,B,False,,,
+pronostico,CMAC TRUJILLO,Caja Municipal,Caja Municipal,2026-09,2026-06-30,12.0,B,categoria,Red neuronal (MLP),0.019887009930996097,0.9671948923531428,0.012918097715861115,B,False,,,
+pronostico,CMCP LIMA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,10.0,B,categoria,Red neuronal (MLP),0.09737135532752185,0.8928975512032921,0.009731093469186016,B,False,,,
+pronostico,CRAC CENCOSUD SCOTIA,Caja Rural,Caja Rural,2026-09,2026-06-30,13.0,A,categoria,Red neuronal (MLP),0.0027773659578777562,0.02089670400126304,0.9763259300408592,A,False,,,
+pronostico,CRAC INCASUR,Caja Rural,Caja Rural,2026-09,2026-06-30,7.0,C o menor,categoria,Red neuronal (MLP),0.9985384496333032,0.0014337304953518375,2.7819871344901406e-05,C o menor,False,,,
+pronostico,CRAC LOS ANDES,Caja Rural,Caja Rural,2026-09,2026-06-30,9.0,C o menor,categoria,Red neuronal (MLP),0.6257403081893302,0.37018146947172687,0.004078222338942897,C o menor,False,,,
+pronostico,CRAC PRYMERA,Caja Rural,Caja Rural,2026-09,2026-06-30,8.0,C o menor,categoria,Red neuronal (MLP),0.8874890638607332,0.11137931747030906,0.0011316186689577668,C o menor,False,,,
+pronostico,FINANC. PROEMPRESA,Financiera,Financiera,2026-09,2026-06-30,8.0,C o menor,categoria,Red neuronal (MLP),0.7169998962514984,0.2706076034464997,0.012392500302001935,C o menor,False,,,
+pronostico,FINANCIERA CONFIANZA,Financiera,Financiera,2026-09,2026-06-30,13.0,A,categoria,Red neuronal (MLP),0.0025599684973659762,0.24822829114709544,0.7492117403555386,A,False,,,
+pronostico,FINANCIERA QAPAQ,Financiera,Financiera,2026-09,2026-06-30,8.0,C o menor,categoria,Red neuronal (MLP),0.019344567648037252,0.8772161623905226,0.1034392699614402,B,False,,,
+pronostico,FINANCIERA SURGIR,Financiera,Financiera,2026-09,2026-06-30,13.0,A,categoria,Red neuronal (MLP),0.013582072734959021,0.9527309747341315,0.03368695253090943,B,False,,,
+pronostico,INFINANCE XP S.A.,Financiera,Financiera,2026-09,2026-06-30,13.0,A,categoria,Red neuronal (MLP),0.008792797610995863,0.7686039207359605,0.22260328165304372,B,False,,,
+pronostico,MITSUI AUTO FINANCE,Financiera,Financiera,2026-09,2026-06-30,13.0,A,categoria,Red neuronal (MLP),0.0026671028418784166,0.452019105704537,0.5453137914535845,A,False,,,
+pronostico_actual,ALFIN BANCO,Banco,Banco,2026-09,2026-10-31,12.0,B,categoria,Red neuronal (MLP),0.008237764703765171,0.5234567419669826,0.4683054933292523,A,False,,,
+pronostico_actual,BANBIF,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,Red neuronal (MLP),0.00013000784588612944,0.0025692135257468192,0.997300778628367,A,False,,,
+pronostico_actual,BANCO BCI,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,Red neuronal (MLP),0.003944062294502848,0.043328046056204515,0.9527278916492927,A,False,,,
+pronostico_actual,BANCO DE CREDITO,Banco,Banco,2026-09,2026-10-31,15.0,A,categoria,Red neuronal (MLP),8.797491375585143e-07,0.00020621542461924167,0.9997929048262433,A,False,,,
+pronostico_actual,BANCO EFECTIVA,Banco,Banco,2026-09,2026-10-31,13.0,A,categoria,Red neuronal (MLP),0.002136437906626425,0.0045524075498114295,0.9933111545435622,A,False,,,
+pronostico_actual,BANCO FALABELLA,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,Red neuronal (MLP),3.31359923962568e-05,0.011193055025934094,0.9887738089816698,A,False,,,
+pronostico_actual,BANCO GNB,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,Red neuronal (MLP),0.0015271943886371096,0.029775873427892636,0.9686969321834702,A,False,,,
+pronostico_actual,BANCO PICHINCHA,Banco,Banco,2026-09,2026-10-31,13.0,A,categoria,Red neuronal (MLP),0.0031573254549868944,0.03421957071090772,0.9626231038341054,A,False,,,
+pronostico_actual,BANCO RIPLEY,Banco,Banco,2026-09,2026-10-31,12.0,B,categoria,Red neuronal (MLP),0.029752418779803252,0.6402858125593454,0.3299617686608513,A,False,,,
+pronostico_actual,BANCOM,Banco,Banco,2026-09,2026-10-31,12.0,B,categoria,Red neuronal (MLP),0.05924572659385405,0.6387886885283122,0.30196558487783376,B,False,,,
+pronostico_actual,BANK OF CHINA (PERU),Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,Red neuronal (MLP),0.0013854071008554934,0.019090751644397483,0.979523841254747,A,False,,,
+pronostico_actual,BBVA,Banco,Banco,2026-09,2026-10-31,15.0,A,categoria,Red neuronal (MLP),1.2816440678230593e-05,0.00045685304969491145,0.9995303305096269,A,False,,,
+pronostico_actual,BN. SANTANDER CONS.,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,Red neuronal (MLP),0.00024781725728553365,0.09085453082158136,0.9088976519211331,A,False,,,
+pronostico_actual,CITIBANK DEL PERU,Banco,Banco,2026-09,2026-10-31,15.0,A,categoria,Red neuronal (MLP),0.0010031317333928983,0.004115450237673836,0.9948814180289333,A,False,,,
+pronostico_actual,COMPARTAMOS BANCO,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,Red neuronal (MLP),0.0002660441348534148,0.038421573103442505,0.9613123827617039,A,False,,,
+pronostico_actual,ICBC PERU BANK S.A.,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,Red neuronal (MLP),0.0023921182247819916,0.1105066245081433,0.8871012572670748,A,False,,,
+pronostico_actual,INTERBANK,Banco,Banco,2026-09,2026-10-31,15.0,A,categoria,Red neuronal (MLP),1.4870285850252184e-05,0.0015192360210842888,0.9984658936930655,A,False,,,
+pronostico_actual,MIBANCO,Banco,Banco,2026-09,2026-10-31,14.0,A,categoria,Red neuronal (MLP),0.0001338458779904823,0.006078076281847671,0.9937880778401619,A,False,,,
+pronostico_actual,SANTANDER PERU,Banco,Banco,2026-09,2026-10-31,15.0,A,categoria,Red neuronal (MLP),0.00010433985979924813,0.002107042169415485,0.9977886179707853,A,False,,,
+pronostico_actual,SCOTIABANK PERU,Banco,Banco,2026-09,2026-10-31,15.0,A,categoria,Red neuronal (MLP),3.688299524033295e-05,0.0009790938738374695,0.9989840231309223,A,False,,,
+pronostico_actual,CMAC AREQUIPA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,13.0,A,categoria,Red neuronal (MLP),0.002273550219284491,0.2764772110495646,0.7212492387311509,A,False,,,
+pronostico_actual,CMAC CUSCO,Caja Municipal,Caja Municipal,2026-09,2026-10-31,13.0,A,categoria,Red neuronal (MLP),0.0015031992866124354,0.4798329887969235,0.518663811916464,A,False,,,
+pronostico_actual,CMAC DEL SANTA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,6.0,C o menor,categoria,Red neuronal (MLP),0.9919169393701543,0.008062250775400863,2.0809854444868866e-05,C o menor,False,,,
+pronostico_actual,CMAC HUANCAYO,Caja Municipal,Caja Municipal,2026-09,2026-10-31,13.0,A,categoria,Red neuronal (MLP),0.003163854067481204,0.46599523732903436,0.5308409086034844,A,False,,,
+pronostico_actual,CMAC ICA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,12.0,B,categoria,Red neuronal (MLP),0.03314096682909456,0.946870216384115,0.01998881678679028,B,False,,,
+pronostico_actual,CMAC MAYNAS,Caja Municipal,Caja Municipal,2026-09,2026-10-31,10.0,B,categoria,Red neuronal (MLP),0.9092672502551382,0.0884032535714356,0.00232949617342619,C o menor,False,,,
+pronostico_actual,CMAC PAITA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,8.0,C o menor,categoria,Red neuronal (MLP),0.9761045715294924,0.02354479815199435,0.0003506303185131336,C o menor,False,,,
+pronostico_actual,CMAC PIURA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,11.0,B,categoria,Red neuronal (MLP),0.014275351783054216,0.38679827483799356,0.5989263733789523,A,False,,,
+pronostico_actual,CMAC TACNA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,9.0,C o menor,categoria,Red neuronal (MLP),0.17968117752952836,0.8167617058637403,0.003557116606731369,B,False,,,
+pronostico_actual,CMAC TRUJILLO,Caja Municipal,Caja Municipal,2026-09,2026-10-31,12.0,B,categoria,Red neuronal (MLP),0.01893424692767965,0.9704064112749845,0.010659341797335655,B,False,,,
+pronostico_actual,CMCP LIMA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,10.0,B,categoria,Red neuronal (MLP),0.0885636084668099,0.9076014479651336,0.003834943568056521,B,False,,,
+pronostico_actual,CRAC CENCOSUD SCOTIA,Caja Rural,Caja Rural,2026-09,2026-10-31,13.0,A,categoria,Red neuronal (MLP),0.014815445851746054,0.01185894880317603,0.9733256053450778,A,False,,,
+pronostico_actual,CRAC INCASUR,Caja Rural,Caja Rural,2026-09,2026-10-31,7.0,C o menor,categoria,Red neuronal (MLP),0.9966053433067391,0.003355086011473883,3.9570681787031144e-05,C o menor,False,,,
+pronostico_actual,CRAC LOS ANDES,Caja Rural,Caja Rural,2026-09,2026-10-31,9.0,C o menor,categoria,Red neuronal (MLP),0.5997819004421103,0.3964093238357331,0.003808775722156734,C o menor,False,,,
+pronostico_actual,CRAC PRYMERA,Caja Rural,Caja Rural,2026-09,2026-10-31,8.0,C o menor,categoria,Red neuronal (MLP),0.8845341365197724,0.11444115737124741,0.0010247061089802437,C o menor,False,,,
+pronostico_actual,FINANC. PROEMPRESA,Financiera,Financiera,2026-09,2026-10-31,8.0,C o menor,categoria,Red neuronal (MLP),0.626273399438913,0.36248881196638416,0.011237788594702765,C o menor,False,,,
+pronostico_actual,FINANCIERA CONFIANZA,Financiera,Financiera,2026-09,2026-10-31,13.0,A,categoria,Red neuronal (MLP),0.0019464558890231983,0.13441490151374128,0.8636386425972356,A,False,,,
+pronostico_actual,FINANCIERA QAPAQ,Financiera,Financiera,2026-09,2026-10-31,8.0,C o menor,categoria,Red neuronal (MLP),0.02414241338968828,0.9585813049676792,0.017276281642632594,B,False,,,
+pronostico_actual,FINANCIERA SURGIR,Financiera,Financiera,2026-09,2026-10-31,13.0,A,categoria,Red neuronal (MLP),0.033433649902471406,0.8851182673510315,0.08144808274649719,B,False,,,
+pronostico_actual,INFINANCE XP S.A.,Financiera,Financiera,2026-09,2026-10-31,13.0,A,categoria,Red neuronal (MLP),0.013223293549272456,0.5665180917108598,0.42025861473986775,A,False,,,
+pronostico_actual,MITSUI AUTO FINANCE,Financiera,Financiera,2026-09,2026-10-31,13.0,A,categoria,Red neuronal (MLP),0.002099598177972728,0.4461756160972516,0.5517247857247757,A,False,,,
+pronostico,ALFIN BANCO,Banco,Banco,2026-09,2026-06-30,12.0,B,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,BANBIF,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,BANCO BCI,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,BANCO DE CREDITO,Banco,Banco,2026-09,2026-06-30,15.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,BANCO EFECTIVA,Banco,Banco,2026-09,2026-06-30,13.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,BANCO FALABELLA,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,BANCO GNB,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,BANCO PICHINCHA,Banco,Banco,2026-09,2026-06-30,13.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,BANCO RIPLEY,Banco,Banco,2026-09,2026-06-30,12.0,B,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,BANCOM,Banco,Banco,2026-09,2026-06-30,12.0,B,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,BANK OF CHINA (PERU),Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,BBVA,Banco,Banco,2026-09,2026-06-30,15.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,BN. SANTANDER CONS.,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,CITIBANK DEL PERU,Banco,Banco,2026-09,2026-06-30,15.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,COMPARTAMOS BANCO,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,ICBC PERU BANK S.A.,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,INTERBANK,Banco,Banco,2026-09,2026-06-30,15.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,MIBANCO,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,SANTANDER PERU,Banco,Banco,2026-09,2026-06-30,15.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,SCOTIABANK PERU,Banco,Banco,2026-09,2026-06-30,15.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,CMAC AREQUIPA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,13.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,CMAC CUSCO,Caja Municipal,Caja Municipal,2026-09,2026-06-30,13.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,CMAC DEL SANTA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,6.0,C o menor,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,CMAC HUANCAYO,Caja Municipal,Caja Municipal,2026-09,2026-06-30,13.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,CMAC ICA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,12.0,B,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,CMAC MAYNAS,Caja Municipal,Caja Municipal,2026-09,2026-06-30,10.0,B,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,CMAC PAITA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,8.0,C o menor,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,CMAC PIURA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,11.0,B,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,CMAC TACNA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,9.0,C o menor,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,CMAC TRUJILLO,Caja Municipal,Caja Municipal,2026-09,2026-06-30,12.0,B,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,CMCP LIMA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,10.0,B,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,CRAC CENCOSUD SCOTIA,Caja Rural,Caja Rural,2026-09,2026-06-30,13.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,CRAC INCASUR,Caja Rural,Caja Rural,2026-09,2026-06-30,7.0,C o menor,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,CRAC LOS ANDES,Caja Rural,Caja Rural,2026-09,2026-06-30,9.0,C o menor,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,CRAC PRYMERA,Caja Rural,Caja Rural,2026-09,2026-06-30,8.0,C o menor,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,FINANC. PROEMPRESA,Financiera,Financiera,2026-09,2026-06-30,8.0,C o menor,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,FINANCIERA CONFIANZA,Financiera,Financiera,2026-09,2026-06-30,13.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,FINANCIERA QAPAQ,Financiera,Financiera,2026-09,2026-06-30,8.0,C o menor,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,FINANCIERA SURGIR,Financiera,Financiera,2026-09,2026-06-30,13.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,INFINANCE XP S.A.,Financiera,Financiera,2026-09,2026-06-30,13.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,MITSUI AUTO FINANCE,Financiera,Financiera,2026-09,2026-06-30,13.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,ALFIN BANCO,Banco,Banco,2026-09,2026-10-31,12.0,B,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,BANBIF,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,BANCO BCI,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,BANCO DE CREDITO,Banco,Banco,2026-09,2026-10-31,15.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,BANCO EFECTIVA,Banco,Banco,2026-09,2026-10-31,13.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,BANCO FALABELLA,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,BANCO GNB,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,BANCO PICHINCHA,Banco,Banco,2026-09,2026-10-31,13.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,BANCO RIPLEY,Banco,Banco,2026-09,2026-10-31,12.0,B,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,BANCOM,Banco,Banco,2026-09,2026-10-31,12.0,B,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,BANK OF CHINA (PERU),Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,BBVA,Banco,Banco,2026-09,2026-10-31,15.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,BN. SANTANDER CONS.,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,CITIBANK DEL PERU,Banco,Banco,2026-09,2026-10-31,15.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,COMPARTAMOS BANCO,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,ICBC PERU BANK S.A.,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,INTERBANK,Banco,Banco,2026-09,2026-10-31,15.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,MIBANCO,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,SANTANDER PERU,Banco,Banco,2026-09,2026-10-31,15.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,SCOTIABANK PERU,Banco,Banco,2026-09,2026-10-31,15.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,CMAC AREQUIPA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,13.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,CMAC CUSCO,Caja Municipal,Caja Municipal,2026-09,2026-10-31,13.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,CMAC DEL SANTA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,6.0,C o menor,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,CMAC HUANCAYO,Caja Municipal,Caja Municipal,2026-09,2026-10-31,13.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,CMAC ICA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,12.0,B,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,CMAC MAYNAS,Caja Municipal,Caja Municipal,2026-09,2026-10-31,10.0,B,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,CMAC PAITA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,8.0,C o menor,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,CMAC PIURA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,11.0,B,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,CMAC TACNA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,9.0,C o menor,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,CMAC TRUJILLO,Caja Municipal,Caja Municipal,2026-09,2026-10-31,12.0,B,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,CMCP LIMA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,10.0,B,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,CRAC CENCOSUD SCOTIA,Caja Rural,Caja Rural,2026-09,2026-10-31,13.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,CRAC INCASUR,Caja Rural,Caja Rural,2026-09,2026-10-31,7.0,C o menor,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,CRAC LOS ANDES,Caja Rural,Caja Rural,2026-09,2026-10-31,9.0,C o menor,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,CRAC PRYMERA,Caja Rural,Caja Rural,2026-09,2026-10-31,8.0,C o menor,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,FINANC. PROEMPRESA,Financiera,Financiera,2026-09,2026-10-31,8.0,C o menor,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,FINANCIERA CONFIANZA,Financiera,Financiera,2026-09,2026-10-31,13.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,FINANCIERA QAPAQ,Financiera,Financiera,2026-09,2026-10-31,8.0,C o menor,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,FINANCIERA SURGIR,Financiera,Financiera,2026-09,2026-10-31,13.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,INFINANCE XP S.A.,Financiera,Financiera,2026-09,2026-10-31,13.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico_actual,MITSUI AUTO FINANCE,Financiera,Financiera,2026-09,2026-10-31,13.0,A,cambio,Persistencia,,,,Mantiene,False,0.0,1.0,0.0
+pronostico,ALFIN BANCO,Banco,Banco,2026-09,2026-06-30,12.0,B,cambio,Regresión logística,,,,Baja,False,0.6755129609828759,0.24280206905144192,0.08168496996568204
+pronostico,BANBIF,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,Regresión logística,,,,Mantiene,False,0.07452088274341806,0.630516065992554,0.29496305126402783
+pronostico,BANCO BCI,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,Regresión logística,,,,Mantiene,False,0.07246742140565786,0.9103814083961504,0.01715117019819171
+pronostico,BANCO DE CREDITO,Banco,Banco,2026-09,2026-06-30,15.0,A,cambio,Regresión logística,,,,Mantiene,False,0.0065121035941241535,0.5233974360154858,0.47009046039039004
+pronostico,BANCO EFECTIVA,Banco,Banco,2026-09,2026-06-30,13.0,A,cambio,Regresión logística,,,,Mantiene,False,0.10183223487951018,0.8902734677187473,0.007894297401742661
+pronostico,BANCO FALABELLA,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,Regresión logística,,,,Sube,False,2.4459242477073902e-05,0.3050721989363361,0.6949033418211868
+pronostico,BANCO GNB,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,Regresión logística,,,,Mantiene,False,0.023520040883553982,0.6479761035100768,0.3285038556063693
+pronostico,BANCO PICHINCHA,Banco,Banco,2026-09,2026-06-30,13.0,A,cambio,Regresión logística,,,,Mantiene,False,0.044706030068574994,0.5629262577077127,0.3923677122237123
+pronostico,BANCO RIPLEY,Banco,Banco,2026-09,2026-06-30,12.0,B,cambio,Regresión logística,,,,Sube,False,0.007645576079197724,0.43417877789308756,0.5581756460277146
+pronostico,BANCOM,Banco,Banco,2026-09,2026-06-30,12.0,B,cambio,Regresión logística,,,,Mantiene,False,0.0364808429633099,0.6125753964174327,0.35094376061925736
+pronostico,BANK OF CHINA (PERU),Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,Regresión logística,,,,Mantiene,False,0.06444585508575991,0.927614669614336,0.007939475299904226
+pronostico,BBVA,Banco,Banco,2026-09,2026-06-30,15.0,A,cambio,Regresión logística,,,,Mantiene,False,0.006128850949905579,0.6148243470835166,0.37904680196657775
+pronostico,BN. SANTANDER CONS.,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,Regresión logística,,,,Sube,False,0.0013367613190028642,0.12272368753677342,0.8759395511442236
+pronostico,CITIBANK DEL PERU,Banco,Banco,2026-09,2026-06-30,15.0,A,cambio,Regresión logística,,,,Sube,False,0.025638235513676888,0.430272142729981,0.544089621756342
+pronostico,COMPARTAMOS BANCO,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,Regresión logística,,,,Sube,False,0.014436068761579568,0.2566097860740938,0.7289541451643267
+pronostico,ICBC PERU BANK S.A.,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,Regresión logística,,,,Sube,False,0.010952935644181322,0.39732645906137515,0.5917206052944435
+pronostico,INTERBANK,Banco,Banco,2026-09,2026-06-30,15.0,A,cambio,Regresión logística,,,,Mantiene,False,0.006048441693164658,0.8011778592187851,0.19277369908805003
+pronostico,MIBANCO,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,Regresión logística,,,,Mantiene,False,0.03342889234180661,0.5816331902016239,0.3849379174565696
+pronostico,SANTANDER PERU,Banco,Banco,2026-09,2026-06-30,15.0,A,cambio,Regresión logística,,,,Mantiene,False,0.0429460387214492,0.8433935919551802,0.11366036932337059
+pronostico,SCOTIABANK PERU,Banco,Banco,2026-09,2026-06-30,15.0,A,cambio,Regresión logística,,,,Mantiene,False,0.015259386228730654,0.8392284638279116,0.14551214994335787
+pronostico,CMAC AREQUIPA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,13.0,A,cambio,Regresión logística,,,,Mantiene,False,0.04264916634618654,0.6096957423352602,0.3476550913185531
+pronostico,CMAC CUSCO,Caja Municipal,Caja Municipal,2026-09,2026-06-30,13.0,A,cambio,Regresión logística,,,,Sube,False,0.007958999432971738,0.366078505086023,0.6259624954810054
+pronostico,CMAC DEL SANTA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,6.0,C o menor,cambio,Regresión logística,,,,Sube,False,0.07901333894409965,0.15084019754119937,0.770146463514701
+pronostico,CMAC HUANCAYO,Caja Municipal,Caja Municipal,2026-09,2026-06-30,13.0,A,cambio,Regresión logística,,,,Sube,False,0.014524604603306662,0.4791428344528479,0.5063325609438454
+pronostico,CMAC ICA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,12.0,B,cambio,Regresión logística,,,,Mantiene,False,0.03391335171090653,0.5372657593645808,0.42882088892451276
+pronostico,CMAC MAYNAS,Caja Municipal,Caja Municipal,2026-09,2026-06-30,10.0,B,cambio,Regresión logística,,,,Mantiene,False,0.3745356174428143,0.4515707010751672,0.17389368148201836
+pronostico,CMAC PAITA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,8.0,C o menor,cambio,Regresión logística,,,,Sube,False,0.24890890761112464,0.3010832776843542,0.45000781470452106
+pronostico,CMAC PIURA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,11.0,B,cambio,Regresión logística,,,,Sube,False,0.0006836813290813535,0.22696619883614094,0.7723501198347777
+pronostico,CMAC TACNA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,9.0,C o menor,cambio,Regresión logística,,,,Sube,False,3.885032232690034e-05,0.14401758489881852,0.8559435647788547
+pronostico,CMAC TRUJILLO,Caja Municipal,Caja Municipal,2026-09,2026-06-30,12.0,B,cambio,Regresión logística,,,,Sube,False,0.017624607136457457,0.3694066625939504,0.6129687302695922
+pronostico,CMCP LIMA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,10.0,B,cambio,Regresión logística,,,,Sube,False,0.00014192457046921994,0.3429502096912929,0.656907865738238
+pronostico,CRAC CENCOSUD SCOTIA,Caja Rural,Caja Rural,2026-09,2026-06-30,13.0,A,cambio,Regresión logística,,,,Mantiene,False,0.03458719631086017,0.9002481111211671,0.06516469256797294
+pronostico,CRAC INCASUR,Caja Rural,Caja Rural,2026-09,2026-06-30,7.0,C o menor,cambio,Regresión logística,,,,Mantiene,False,0.04044987736989377,0.9532604444348753,0.006289678195230825
+pronostico,CRAC LOS ANDES,Caja Rural,Caja Rural,2026-09,2026-06-30,9.0,C o menor,cambio,Regresión logística,,,,Sube,False,0.12212125280832042,0.32586152803242496,0.5520172191592546
+pronostico,CRAC PRYMERA,Caja Rural,Caja Rural,2026-09,2026-06-30,8.0,C o menor,cambio,Regresión logística,,,,Sube,False,0.00482822908273721,0.3380551900880018,0.657116580829261
+pronostico,FINANC. PROEMPRESA,Financiera,Financiera,2026-09,2026-06-30,8.0,C o menor,cambio,Regresión logística,,,,Mantiene,False,0.22198751053973279,0.5843697138480466,0.19364277561222062
+pronostico,FINANCIERA CONFIANZA,Financiera,Financiera,2026-09,2026-06-30,13.0,A,cambio,Regresión logística,,,,Sube,False,0.016487985021999524,0.4003091015137415,0.583202913464259
+pronostico,FINANCIERA QAPAQ,Financiera,Financiera,2026-09,2026-06-30,8.0,C o menor,cambio,Regresión logística,,,,Sube,False,0.002134028510713081,0.014888691659744427,0.9829772798295425
+pronostico,FINANCIERA SURGIR,Financiera,Financiera,2026-09,2026-06-30,13.0,A,cambio,Regresión logística,,,,Sube,False,0.007438993284687928,0.47665737421027277,0.5159036325050392
+pronostico,INFINANCE XP S.A.,Financiera,Financiera,2026-09,2026-06-30,13.0,A,cambio,Regresión logística,,,,Mantiene,False,0.021692680342140797,0.8201682483397521,0.1581390713181072
+pronostico,MITSUI AUTO FINANCE,Financiera,Financiera,2026-09,2026-06-30,13.0,A,cambio,Regresión logística,,,,Sube,False,0.006633199349927679,0.4081268635253286,0.5852399371247436
+pronostico_actual,ALFIN BANCO,Banco,Banco,2026-09,2026-10-31,12.0,B,cambio,Regresión logística,,,,Sube,False,0.26999608318783574,0.2022675425565755,0.5277363742555888
+pronostico_actual,BANBIF,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,Regresión logística,,,,Mantiene,False,0.07710185421471827,0.5998751291717019,0.3230230166135798
+pronostico_actual,BANCO BCI,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,Regresión logística,,,,Mantiene,False,0.07694146593231622,0.9055278602901583,0.017530673777525513
+pronostico_actual,BANCO DE CREDITO,Banco,Banco,2026-09,2026-10-31,15.0,A,cambio,Regresión logística,,,,Mantiene,False,0.003942516661331127,0.5031509683471064,0.49290651499156257
+pronostico_actual,BANCO EFECTIVA,Banco,Banco,2026-09,2026-10-31,13.0,A,cambio,Regresión logística,,,,Mantiene,False,0.07333329696253225,0.9146008878928332,0.012065815144634465
+pronostico_actual,BANCO FALABELLA,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,Regresión logística,,,,Mantiene,False,6.725834371052823e-05,0.5203913325650567,0.4795414090912328
+pronostico_actual,BANCO GNB,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,Regresión logística,,,,Mantiene,False,0.021657262875645487,0.6425016173132928,0.33584111981106163
+pronostico_actual,BANCO PICHINCHA,Banco,Banco,2026-09,2026-10-31,13.0,A,cambio,Regresión logística,,,,Sube,False,0.007644959092975496,0.2827591999873656,0.7095958409196589
+pronostico_actual,BANCO RIPLEY,Banco,Banco,2026-09,2026-10-31,12.0,B,cambio,Regresión logística,,,,Mantiene,False,0.011502392266610657,0.5632897890859168,0.42520781864747254
+pronostico_actual,BANCOM,Banco,Banco,2026-09,2026-10-31,12.0,B,cambio,Regresión logística,,,,Mantiene,False,0.03991284481801194,0.5451850239878969,0.4149021311940912
+pronostico_actual,BANK OF CHINA (PERU),Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,Regresión logística,,,,Mantiene,False,0.0001380318227052384,0.9602715095496664,0.03959045862762823
+pronostico_actual,BBVA,Banco,Banco,2026-09,2026-10-31,15.0,A,cambio,Regresión logística,,,,Mantiene,False,0.009337816151649051,0.6212454002402498,0.3694167836081012
+pronostico_actual,BN. SANTANDER CONS.,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,Regresión logística,,,,Sube,False,0.001966029079093284,0.10419630021679357,0.8938376707041131
+pronostico_actual,CITIBANK DEL PERU,Banco,Banco,2026-09,2026-10-31,15.0,A,cambio,Regresión logística,,,,Mantiene,False,0.058880229669127475,0.7850119450515002,0.1561078252793725
+pronostico_actual,COMPARTAMOS BANCO,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,Regresión logística,,,,Sube,False,0.034894833517215625,0.3788148620207945,0.5862903044619899
+pronostico_actual,ICBC PERU BANK S.A.,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,Regresión logística,,,,Mantiene,False,0.011196459240841394,0.7921702892431254,0.19663325151603328
+pronostico_actual,INTERBANK,Banco,Banco,2026-09,2026-10-31,15.0,A,cambio,Regresión logística,,,,Mantiene,False,0.0047885971253186065,0.7827180333661449,0.21249336950853662
+pronostico_actual,MIBANCO,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,Regresión logística,,,,Mantiene,False,0.05581967693384627,0.6358798115348774,0.30830051153127624
+pronostico_actual,SANTANDER PERU,Banco,Banco,2026-09,2026-10-31,15.0,A,cambio,Regresión logística,,,,Mantiene,False,0.021100046569365156,0.8120961179851318,0.16680383544550306
+pronostico_actual,SCOTIABANK PERU,Banco,Banco,2026-09,2026-10-31,15.0,A,cambio,Regresión logística,,,,Mantiene,False,0.0240803592873104,0.8455912245510967,0.13032841616159285
+pronostico_actual,CMAC AREQUIPA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,13.0,A,cambio,Regresión logística,,,,Mantiene,False,0.0395322580296665,0.5406605410487524,0.4198072009215811
+pronostico_actual,CMAC CUSCO,Caja Municipal,Caja Municipal,2026-09,2026-10-31,13.0,A,cambio,Regresión logística,,,,Sube,False,0.010952470650887164,0.3773405953122587,0.611706934036854
+pronostico_actual,CMAC DEL SANTA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,6.0,C o menor,cambio,Regresión logística,,,,Sube,False,0.16018100746821323,0.1521998473616204,0.6876191451701663
+pronostico_actual,CMAC HUANCAYO,Caja Municipal,Caja Municipal,2026-09,2026-10-31,13.0,A,cambio,Regresión logística,,,,Mantiene,False,0.041184767659764365,0.5799207528444049,0.37889447949583077
+pronostico_actual,CMAC ICA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,12.0,B,cambio,Regresión logística,,,,Mantiene,False,0.05049684695770772,0.569955995920828,0.3795471571214642
+pronostico_actual,CMAC MAYNAS,Caja Municipal,Caja Municipal,2026-09,2026-10-31,10.0,B,cambio,Regresión logística,,,,Mantiene,False,0.34714507693858043,0.48051262703736186,0.17234229602405773
+pronostico_actual,CMAC PAITA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,8.0,C o menor,cambio,Regresión logística,,,,Baja,False,0.4453887748735306,0.24634822408673537,0.308263001039734
+pronostico_actual,CMAC PIURA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,11.0,B,cambio,Regresión logística,,,,Sube,False,0.00045508150610683393,0.1030233462661472,0.896521572227746
+pronostico_actual,CMAC TACNA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,9.0,C o menor,cambio,Regresión logística,,,,Sube,False,3.7206561043665996e-05,0.15529810746679087,0.8446646859721655
+pronostico_actual,CMAC TRUJILLO,Caja Municipal,Caja Municipal,2026-09,2026-10-31,12.0,B,cambio,Regresión logística,,,,Sube,False,0.02390467684961999,0.39470447433828165,0.5813908488120985
+pronostico_actual,CMCP LIMA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,10.0,B,cambio,Regresión logística,,,,Sube,False,9.327227356558364e-05,0.24858522402771496,0.7513215036987194
+pronostico_actual,CRAC CENCOSUD SCOTIA,Caja Rural,Caja Rural,2026-09,2026-10-31,13.0,A,cambio,Regresión logística,,,,Mantiene,False,0.02222843235268194,0.9633701910341756,0.014401376613142312
+pronostico_actual,CRAC INCASUR,Caja Rural,Caja Rural,2026-09,2026-10-31,7.0,C o menor,cambio,Regresión logística,,,,Mantiene,False,0.010220767418123172,0.9595860505450539,0.03019318203682307
+pronostico_actual,CRAC LOS ANDES,Caja Rural,Caja Rural,2026-09,2026-10-31,9.0,C o menor,cambio,Regresión logística,,,,Mantiene,False,0.18555593658800523,0.40767440448833014,0.40676965892366457
+pronostico_actual,CRAC PRYMERA,Caja Rural,Caja Rural,2026-09,2026-10-31,8.0,C o menor,cambio,Regresión logística,,,,Sube,False,0.0032183668345787133,0.2582129929481433,0.7385686402172781
+pronostico_actual,FINANC. PROEMPRESA,Financiera,Financiera,2026-09,2026-10-31,8.0,C o menor,cambio,Regresión logística,,,,Sube,False,0.07104364495499772,0.4535426064656609,0.4754137485793413
+pronostico_actual,FINANCIERA CONFIANZA,Financiera,Financiera,2026-09,2026-10-31,13.0,A,cambio,Regresión logística,,,,Mantiene,False,0.025950083125719232,0.6363597216354686,0.33769019523881216
+pronostico_actual,FINANCIERA QAPAQ,Financiera,Financiera,2026-09,2026-10-31,8.0,C o menor,cambio,Regresión logística,,,,Sube,False,0.004408926474860051,0.04673524200205427,0.9488558315230857
+pronostico_actual,FINANCIERA SURGIR,Financiera,Financiera,2026-09,2026-10-31,13.0,A,cambio,Regresión logística,,,,Mantiene,False,0.019347560323724675,0.7202754374302337,0.26037700224604154
+pronostico_actual,INFINANCE XP S.A.,Financiera,Financiera,2026-09,2026-10-31,13.0,A,cambio,Regresión logística,,,,Mantiene,False,0.013737590237708439,0.8271290951308443,0.15913331463144728
+pronostico_actual,MITSUI AUTO FINANCE,Financiera,Financiera,2026-09,2026-10-31,13.0,A,cambio,Regresión logística,,,,Sube,False,0.0036402593898020425,0.3669500207500901,0.629409719860108
+pronostico,ALFIN BANCO,Banco,Banco,2026-09,2026-06-30,12.0,B,cambio,Random Forest,,,,Mantiene,True,0.0784205790404124,0.5809150290376881,0.3406643919218994
+pronostico,BANBIF,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,Random Forest,,,,Mantiene,True,0.023718578880946296,0.8542347318684769,0.12204668925057678
+pronostico,BANCO BCI,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,Random Forest,,,,Mantiene,True,0.03407647295645808,0.858445187132097,0.10747833991144522
+pronostico,BANCO DE CREDITO,Banco,Banco,2026-09,2026-06-30,15.0,A,cambio,Random Forest,,,,Mantiene,True,0.003938218376440752,0.9105926860396656,0.08546909558389343
+pronostico,BANCO EFECTIVA,Banco,Banco,2026-09,2026-06-30,13.0,A,cambio,Random Forest,,,,Mantiene,True,0.04093880376302101,0.7470702282126804,0.21199096802429873
+pronostico,BANCO FALABELLA,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,Random Forest,,,,Mantiene,True,0.02817052251802269,0.6224303288110886,0.3493991486708887
+pronostico,BANCO GNB,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,Random Forest,,,,Mantiene,True,0.03715491115003908,0.7607015132756496,0.20214357557431115
+pronostico,BANCO PICHINCHA,Banco,Banco,2026-09,2026-06-30,13.0,A,cambio,Random Forest,,,,Mantiene,True,0.12336829501735494,0.7365330752215149,0.14009862976113027
+pronostico,BANCO RIPLEY,Banco,Banco,2026-09,2026-06-30,12.0,B,cambio,Random Forest,,,,Mantiene,True,0.043251808818756406,0.5810882933093334,0.37565989787191045
+pronostico,BANCOM,Banco,Banco,2026-09,2026-06-30,12.0,B,cambio,Random Forest,,,,Mantiene,True,0.06067942060912493,0.775716166677141,0.16360441271373433
+pronostico,BANK OF CHINA (PERU),Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,Random Forest,,,,Mantiene,True,0.07369109214023244,0.8047608770444515,0.12154803081531601
+pronostico,BBVA,Banco,Banco,2026-09,2026-06-30,15.0,A,cambio,Random Forest,,,,Mantiene,True,0.014805884650299226,0.8998936663309158,0.08530044901878471
+pronostico,BN. SANTANDER CONS.,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,Random Forest,,,,Mantiene,True,0.060081239416078486,0.7454220918653023,0.19449666871861937
+pronostico,CITIBANK DEL PERU,Banco,Banco,2026-09,2026-06-30,15.0,A,cambio,Random Forest,,,,Mantiene,True,0.06508565866766794,0.846820730478826,0.08809361085350609
+pronostico,COMPARTAMOS BANCO,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,Random Forest,,,,Mantiene,True,0.021500286918105037,0.619795946904053,0.3587037661778417
+pronostico,ICBC PERU BANK S.A.,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,Random Forest,,,,Mantiene,True,0.07005309306072767,0.7617405065757644,0.16820640036350806
+pronostico,INTERBANK,Banco,Banco,2026-09,2026-06-30,15.0,A,cambio,Random Forest,,,,Mantiene,True,0.01813307367416353,0.8292437018850164,0.1526232244408202
+pronostico,MIBANCO,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,Random Forest,,,,Mantiene,True,0.016101254367427303,0.7250841139242368,0.25881463170833535
+pronostico,SANTANDER PERU,Banco,Banco,2026-09,2026-06-30,15.0,A,cambio,Random Forest,,,,Mantiene,True,0.05150563189622864,0.8849493882919197,0.06354497981185189
+pronostico,SCOTIABANK PERU,Banco,Banco,2026-09,2026-06-30,15.0,A,cambio,Random Forest,,,,Mantiene,True,0.03164681525914606,0.8720838140390099,0.0962693707018442
+pronostico,CMAC AREQUIPA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,13.0,A,cambio,Random Forest,,,,Mantiene,True,0.0383222695163557,0.7732858624825909,0.1883918680010533
+pronostico,CMAC CUSCO,Caja Municipal,Caja Municipal,2026-09,2026-06-30,13.0,A,cambio,Random Forest,,,,Mantiene,True,0.010170987722753273,0.6729461063955264,0.3168829058817205
+pronostico,CMAC DEL SANTA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,6.0,C o menor,cambio,Random Forest,,,,Mantiene,True,0.26216546058657164,0.6054914518536034,0.1323430875598245
+pronostico,CMAC HUANCAYO,Caja Municipal,Caja Municipal,2026-09,2026-06-30,13.0,A,cambio,Random Forest,,,,Mantiene,True,0.011140884243534231,0.7045373523827321,0.2843217633737335
+pronostico,CMAC ICA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,12.0,B,cambio,Random Forest,,,,Mantiene,True,0.02142068832551215,0.5399699381029605,0.4386093735715275
+pronostico,CMAC MAYNAS,Caja Municipal,Caja Municipal,2026-09,2026-06-30,10.0,B,cambio,Random Forest,,,,Mantiene,True,0.14561940557754724,0.7121474682103073,0.14223312621214515
+pronostico,CMAC PAITA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,8.0,C o menor,cambio,Random Forest,,,,Mantiene,True,0.21603566476581798,0.6600171953564457,0.12394713987773633
+pronostico,CMAC PIURA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,11.0,B,cambio,Random Forest,,,,Mantiene,True,0.0733366870870468,0.708685786480781,0.21797752643217197
+pronostico,CMAC TACNA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,9.0,C o menor,cambio,Random Forest,,,,Sube,True,0.027397288010351763,0.42118949955868884,0.5514132124309594
+pronostico,CMAC TRUJILLO,Caja Municipal,Caja Municipal,2026-09,2026-06-30,12.0,B,cambio,Random Forest,,,,Mantiene,True,0.024665029142365104,0.6033727119452991,0.371962258912336
+pronostico,CMCP LIMA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,10.0,B,cambio,Random Forest,,,,Mantiene,True,0.02701897458917789,0.6011987388869516,0.37178228652387046
+pronostico,CRAC CENCOSUD SCOTIA,Caja Rural,Caja Rural,2026-09,2026-06-30,13.0,A,cambio,Random Forest,,,,Mantiene,True,0.07232981125726205,0.6690596914893265,0.25861049725341184
+pronostico,CRAC INCASUR,Caja Rural,Caja Rural,2026-09,2026-06-30,7.0,C o menor,cambio,Random Forest,,,,Mantiene,True,0.10876467789008885,0.6307189739738418,0.260516348136069
+pronostico,CRAC LOS ANDES,Caja Rural,Caja Rural,2026-09,2026-06-30,9.0,C o menor,cambio,Random Forest,,,,Mantiene,True,0.2636594849901455,0.6601659459325666,0.07617456907728791
+pronostico,CRAC PRYMERA,Caja Rural,Caja Rural,2026-09,2026-06-30,8.0,C o menor,cambio,Random Forest,,,,Mantiene,True,0.08458812100206471,0.6815909475998653,0.23382093139806964
+pronostico,FINANC. PROEMPRESA,Financiera,Financiera,2026-09,2026-06-30,8.0,C o menor,cambio,Random Forest,,,,Mantiene,True,0.20182746764425716,0.6525018164411794,0.14567071591456351
+pronostico,FINANCIERA CONFIANZA,Financiera,Financiera,2026-09,2026-06-30,13.0,A,cambio,Random Forest,,,,Mantiene,True,0.03966061517211688,0.7513280902296704,0.2090112945982129
+pronostico,FINANCIERA QAPAQ,Financiera,Financiera,2026-09,2026-06-30,8.0,C o menor,cambio,Random Forest,,,,Mantiene,True,0.0662741943607041,0.6681745321156061,0.2655512735236897
+pronostico,FINANCIERA SURGIR,Financiera,Financiera,2026-09,2026-06-30,13.0,A,cambio,Random Forest,,,,Mantiene,True,0.084836975247703,0.6478130377163293,0.2673499870359674
+pronostico,INFINANCE XP S.A.,Financiera,Financiera,2026-09,2026-06-30,13.0,A,cambio,Random Forest,,,,Mantiene,True,0.08533168817478101,0.6650256338388074,0.2496426779864121
+pronostico,MITSUI AUTO FINANCE,Financiera,Financiera,2026-09,2026-06-30,13.0,A,cambio,Random Forest,,,,Mantiene,True,0.02826088972799067,0.7714446901429263,0.2002944201290833
+pronostico_actual,ALFIN BANCO,Banco,Banco,2026-09,2026-10-31,12.0,B,cambio,Random Forest,,,,Mantiene,True,0.0598632379216383,0.5046505542994296,0.4354862077789322
+pronostico_actual,BANBIF,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,Random Forest,,,,Mantiene,True,0.02949712374123438,0.8217953334490309,0.14870754280973494
+pronostico_actual,BANCO BCI,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,Random Forest,,,,Mantiene,True,0.06606198166244376,0.8363357589714,0.09760225936615631
+pronostico_actual,BANCO DE CREDITO,Banco,Banco,2026-09,2026-10-31,15.0,A,cambio,Random Forest,,,,Mantiene,True,0.008092988665171425,0.8968373891769598,0.09506962215786866
+pronostico_actual,BANCO EFECTIVA,Banco,Banco,2026-09,2026-10-31,13.0,A,cambio,Random Forest,,,,Mantiene,True,0.07666301017224533,0.7653322290282195,0.15800476079953515
+pronostico_actual,BANCO FALABELLA,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,Random Forest,,,,Mantiene,True,0.034784701326593795,0.6398456868889555,0.32536961178445095
+pronostico_actual,BANCO GNB,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,Random Forest,,,,Mantiene,True,0.025354031879652385,0.7931649966987184,0.18148097142162908
+pronostico_actual,BANCO PICHINCHA,Banco,Banco,2026-09,2026-10-31,13.0,A,cambio,Random Forest,,,,Mantiene,True,0.0647337189310261,0.8154086352070007,0.11985764586197316
+pronostico_actual,BANCO RIPLEY,Banco,Banco,2026-09,2026-10-31,12.0,B,cambio,Random Forest,,,,Mantiene,True,0.04307237240187693,0.757062267756023,0.19986535984210008
+pronostico_actual,BANCOM,Banco,Banco,2026-09,2026-10-31,12.0,B,cambio,Random Forest,,,,Mantiene,True,0.06151672888649329,0.7566926528107293,0.1817906183027777
+pronostico_actual,BANK OF CHINA (PERU),Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,Random Forest,,,,Mantiene,True,0.038664322617255366,0.8917535056612905,0.06958217172145434
+pronostico_actual,BBVA,Banco,Banco,2026-09,2026-10-31,15.0,A,cambio,Random Forest,,,,Mantiene,True,0.01731326085837725,0.8977350170491014,0.08495172209252098
+pronostico_actual,BN. SANTANDER CONS.,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,Random Forest,,,,Mantiene,True,0.03145080189215601,0.734439182218382,0.23411001588946184
+pronostico_actual,CITIBANK DEL PERU,Banco,Banco,2026-09,2026-10-31,15.0,A,cambio,Random Forest,,,,Mantiene,True,0.051401560832849524,0.8545928752202288,0.0940055639469218
+pronostico_actual,COMPARTAMOS BANCO,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,Random Forest,,,,Mantiene,True,0.039391805969675564,0.7435748828469038,0.2170333111834202
+pronostico_actual,ICBC PERU BANK S.A.,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,Random Forest,,,,Mantiene,True,0.07116825785975672,0.7769985054525606,0.1518332366876829
+pronostico_actual,INTERBANK,Banco,Banco,2026-09,2026-10-31,15.0,A,cambio,Random Forest,,,,Mantiene,True,0.01728306411976721,0.8244660430591572,0.15825089282107577
+pronostico_actual,MIBANCO,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,Random Forest,,,,Mantiene,True,0.016812261666650025,0.7390925628543498,0.24409517547900042
+pronostico_actual,SANTANDER PERU,Banco,Banco,2026-09,2026-10-31,15.0,A,cambio,Random Forest,,,,Mantiene,True,0.05200786774947013,0.8785245755172548,0.06946755673327519
+pronostico_actual,SCOTIABANK PERU,Banco,Banco,2026-09,2026-10-31,15.0,A,cambio,Random Forest,,,,Mantiene,True,0.02130251412189004,0.9057626905026466,0.07293479537546313
+pronostico_actual,CMAC AREQUIPA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,13.0,A,cambio,Random Forest,,,,Mantiene,True,0.033131845453801385,0.7652579320244851,0.20161022252171348
+pronostico_actual,CMAC CUSCO,Caja Municipal,Caja Municipal,2026-09,2026-10-31,13.0,A,cambio,Random Forest,,,,Mantiene,True,0.012706120106259084,0.6148519738984227,0.3724419059953183
+pronostico_actual,CMAC DEL SANTA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,6.0,C o menor,cambio,Random Forest,,,,Mantiene,True,0.24912458285125127,0.6188733924265413,0.13200202472220726
+pronostico_actual,CMAC HUANCAYO,Caja Municipal,Caja Municipal,2026-09,2026-10-31,13.0,A,cambio,Random Forest,,,,Mantiene,True,0.01037691150540692,0.7723115791960473,0.2173115092985457
+pronostico_actual,CMAC ICA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,12.0,B,cambio,Random Forest,,,,Mantiene,True,0.02950623995481318,0.6629331394599441,0.3075606205852425
+pronostico_actual,CMAC MAYNAS,Caja Municipal,Caja Municipal,2026-09,2026-10-31,10.0,B,cambio,Random Forest,,,,Mantiene,True,0.1217769272615536,0.7019912136308128,0.1762318591076336
+pronostico_actual,CMAC PAITA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,8.0,C o menor,cambio,Random Forest,,,,Mantiene,True,0.4552750605332545,0.5114190646685872,0.03330587479815823
+pronostico_actual,CMAC PIURA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,11.0,B,cambio,Random Forest,,,,Mantiene,True,0.07472639302813731,0.7095649640419494,0.21570864292991268
+pronostico_actual,CMAC TACNA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,9.0,C o menor,cambio,Random Forest,,,,Mantiene,True,0.02427138168063072,0.551870536411022,0.4238580819083474
+pronostico_actual,CMAC TRUJILLO,Caja Municipal,Caja Municipal,2026-09,2026-10-31,12.0,B,cambio,Random Forest,,,,Mantiene,True,0.022617760285246074,0.5077092311615956,0.46967300855315824
+pronostico_actual,CMCP LIMA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,10.0,B,cambio,Random Forest,,,,Mantiene,True,0.037089729505527934,0.6898703376918485,0.27303993280262384
+pronostico_actual,CRAC CENCOSUD SCOTIA,Caja Rural,Caja Rural,2026-09,2026-10-31,13.0,A,cambio,Random Forest,,,,Mantiene,True,0.04417684562058059,0.6838922161142922,0.271930938265127
+pronostico_actual,CRAC INCASUR,Caja Rural,Caja Rural,2026-09,2026-10-31,7.0,C o menor,cambio,Random Forest,,,,Mantiene,True,0.062378561421860275,0.6412713385584626,0.29635010001967727
+pronostico_actual,CRAC LOS ANDES,Caja Rural,Caja Rural,2026-09,2026-10-31,9.0,C o menor,cambio,Random Forest,,,,Mantiene,True,0.35046141484862914,0.5996066031961184,0.049931981955252704
+pronostico_actual,CRAC PRYMERA,Caja Rural,Caja Rural,2026-09,2026-10-31,8.0,C o menor,cambio,Random Forest,,,,Mantiene,True,0.0815635763634362,0.6792632567560649,0.23917316688049883
+pronostico_actual,FINANC. PROEMPRESA,Financiera,Financiera,2026-09,2026-10-31,8.0,C o menor,cambio,Random Forest,,,,Mantiene,True,0.16095572024455534,0.6975837005104099,0.14146057924503466
+pronostico_actual,FINANCIERA CONFIANZA,Financiera,Financiera,2026-09,2026-10-31,13.0,A,cambio,Random Forest,,,,Mantiene,True,0.030798683836214296,0.7143726492734335,0.25482866689035233
+pronostico_actual,FINANCIERA QAPAQ,Financiera,Financiera,2026-09,2026-10-31,8.0,C o menor,cambio,Random Forest,,,,Mantiene,True,0.060597346259378695,0.629883529917351,0.30951912382327074
+pronostico_actual,FINANCIERA SURGIR,Financiera,Financiera,2026-09,2026-10-31,13.0,A,cambio,Random Forest,,,,Mantiene,True,0.04932444842136261,0.7339303311874746,0.2167452203911624
+pronostico_actual,INFINANCE XP S.A.,Financiera,Financiera,2026-09,2026-10-31,13.0,A,cambio,Random Forest,,,,Mantiene,True,0.13740906490493374,0.7085055421418421,0.15408539295322426
+pronostico_actual,MITSUI AUTO FINANCE,Financiera,Financiera,2026-09,2026-10-31,13.0,A,cambio,Random Forest,,,,Mantiene,True,0.028718612559584508,0.7179928294792326,0.2532885579611834
+pronostico,ALFIN BANCO,Banco,Banco,2026-09,2026-06-30,12.0,B,cambio,LightGBM,,,,Mantiene,False,0.07272053108357676,0.7169179392605632,0.2103615296558601
+pronostico,BANBIF,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,LightGBM,,,,Mantiene,False,0.0026630059789711914,0.9851076842825932,0.01222930973843561
+pronostico,BANCO BCI,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,LightGBM,,,,Mantiene,False,0.0010961057740794871,0.9794395107675671,0.019464383458353367
+pronostico,BANCO DE CREDITO,Banco,Banco,2026-09,2026-06-30,15.0,A,cambio,LightGBM,,,,Mantiene,False,0.0003610759745384451,0.9949453068009051,0.004693617224556468
+pronostico,BANCO EFECTIVA,Banco,Banco,2026-09,2026-06-30,13.0,A,cambio,LightGBM,,,,Mantiene,False,0.007606584258364925,0.9421599670115247,0.05023344873011042
+pronostico,BANCO FALABELLA,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,LightGBM,,,,Mantiene,False,0.0010912139286880466,0.8297060181272213,0.1692027679440907
+pronostico,BANCO GNB,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,LightGBM,,,,Mantiene,False,0.0017373967920527704,0.9476348888451069,0.050627714362840345
+pronostico,BANCO PICHINCHA,Banco,Banco,2026-09,2026-06-30,13.0,A,cambio,LightGBM,,,,Mantiene,False,0.004929160442579375,0.9874671899087506,0.007603649648669851
+pronostico,BANCO RIPLEY,Banco,Banco,2026-09,2026-06-30,12.0,B,cambio,LightGBM,,,,Mantiene,False,0.011209989229084588,0.7377460412110572,0.25104396955985825
+pronostico,BANCOM,Banco,Banco,2026-09,2026-06-30,12.0,B,cambio,LightGBM,,,,Mantiene,False,0.007363723565263773,0.9795750599701776,0.013061216464558661
+pronostico,BANK OF CHINA (PERU),Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,LightGBM,,,,Mantiene,False,0.023039456359786485,0.9559435934706108,0.02101695016960294
+pronostico,BBVA,Banco,Banco,2026-09,2026-06-30,15.0,A,cambio,LightGBM,,,,Mantiene,False,0.0007506194498122197,0.9968208131080109,0.002428567442177066
+pronostico,BN. SANTANDER CONS.,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,LightGBM,,,,Mantiene,False,0.0026839763283738717,0.9678844725926231,0.029431551079002926
+pronostico,CITIBANK DEL PERU,Banco,Banco,2026-09,2026-06-30,15.0,A,cambio,LightGBM,,,,Mantiene,False,0.0018320785810861265,0.9953908346809756,0.0027770867379383027
+pronostico,COMPARTAMOS BANCO,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,LightGBM,,,,Mantiene,False,0.0020831127693419233,0.6221224306680823,0.3757944565625758
+pronostico,ICBC PERU BANK S.A.,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,LightGBM,,,,Mantiene,False,0.006025310834987744,0.9362905236517599,0.05768416551325226
+pronostico,INTERBANK,Banco,Banco,2026-09,2026-06-30,15.0,A,cambio,LightGBM,,,,Mantiene,False,0.0003655195872589409,0.9928158601849951,0.006818620227745804
+pronostico,MIBANCO,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,LightGBM,,,,Mantiene,False,0.00048601276768919793,0.9336656786718761,0.06584830856043476
+pronostico,SANTANDER PERU,Banco,Banco,2026-09,2026-06-30,15.0,A,cambio,LightGBM,,,,Mantiene,False,0.001039376923126304,0.9955894332205488,0.0033711898563248367
+pronostico,SCOTIABANK PERU,Banco,Banco,2026-09,2026-06-30,15.0,A,cambio,LightGBM,,,,Mantiene,False,0.0006527791931739553,0.9949513370645038,0.004395883742322281
+pronostico,CMAC AREQUIPA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,13.0,A,cambio,LightGBM,,,,Mantiene,False,0.0023289564179444122,0.9552387594104399,0.04243228417161577
+pronostico,CMAC CUSCO,Caja Municipal,Caja Municipal,2026-09,2026-06-30,13.0,A,cambio,LightGBM,,,,Mantiene,False,0.0009988852781766706,0.920741175843383,0.07825993887844034
+pronostico,CMAC DEL SANTA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,6.0,C o menor,cambio,LightGBM,,,,Mantiene,False,0.06841390512084157,0.9184319129748727,0.013154181904285807
+pronostico,CMAC HUANCAYO,Caja Municipal,Caja Municipal,2026-09,2026-06-30,13.0,A,cambio,LightGBM,,,,Mantiene,False,0.0010065534585660652,0.7962418233929389,0.20275162314849504
+pronostico,CMAC ICA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,12.0,B,cambio,LightGBM,,,,Mantiene,False,0.002869380221183833,0.58104244416305,0.4160881756157663
+pronostico,CMAC MAYNAS,Caja Municipal,Caja Municipal,2026-09,2026-06-30,10.0,B,cambio,LightGBM,,,,Mantiene,False,0.0105651031457736,0.9616455853647684,0.02778931148945805
+pronostico,CMAC PAITA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,8.0,C o menor,cambio,LightGBM,,,,Mantiene,False,0.043968094963204675,0.9492157944772632,0.006816110559532034
+pronostico,CMAC PIURA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,11.0,B,cambio,LightGBM,,,,Mantiene,False,0.009708352416300784,0.9083530068428901,0.08193864074080905
+pronostico,CMAC TACNA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,9.0,C o menor,cambio,LightGBM,,,,Sube,False,0.0037219714591536224,0.42378271369768444,0.5724953148431619
+pronostico,CMAC TRUJILLO,Caja Municipal,Caja Municipal,2026-09,2026-06-30,12.0,B,cambio,LightGBM,,,,Mantiene,False,0.001406441549640208,0.8665712674408698,0.13202229100948984
+pronostico,CMCP LIMA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,10.0,B,cambio,LightGBM,,,,Mantiene,False,0.003200367834976391,0.8366059463302976,0.160193685834726
+pronostico,CRAC CENCOSUD SCOTIA,Caja Rural,Caja Rural,2026-09,2026-06-30,13.0,A,cambio,LightGBM,,,,Mantiene,False,0.009970870158124447,0.9163442572040283,0.07368487263784702
+pronostico,CRAC INCASUR,Caja Rural,Caja Rural,2026-09,2026-06-30,7.0,C o menor,cambio,LightGBM,,,,Mantiene,False,0.016246262697935873,0.9216685118726697,0.06208522542939426
+pronostico,CRAC LOS ANDES,Caja Rural,Caja Rural,2026-09,2026-06-30,9.0,C o menor,cambio,LightGBM,,,,Mantiene,False,0.11041645456618691,0.8702223503547708,0.01936119507904223
+pronostico,CRAC PRYMERA,Caja Rural,Caja Rural,2026-09,2026-06-30,8.0,C o menor,cambio,LightGBM,,,,Mantiene,False,0.0035924900820162534,0.9543887327325978,0.04201877718538592
+pronostico,FINANC. PROEMPRESA,Financiera,Financiera,2026-09,2026-06-30,8.0,C o menor,cambio,LightGBM,,,,Mantiene,False,0.02293342735243553,0.9710519180208003,0.006014654626764402
+pronostico,FINANCIERA CONFIANZA,Financiera,Financiera,2026-09,2026-06-30,13.0,A,cambio,LightGBM,,,,Mantiene,False,0.0010843505128379169,0.9791274369130544,0.019788212574107584
+pronostico,FINANCIERA QAPAQ,Financiera,Financiera,2026-09,2026-06-30,8.0,C o menor,cambio,LightGBM,,,,Mantiene,False,0.0073288876581446075,0.8950725910534326,0.09759852128842292
+pronostico,FINANCIERA SURGIR,Financiera,Financiera,2026-09,2026-06-30,13.0,A,cambio,LightGBM,,,,Mantiene,False,0.00278808488221294,0.8215370141353201,0.17567490098246702
+pronostico,INFINANCE XP S.A.,Financiera,Financiera,2026-09,2026-06-30,13.0,A,cambio,LightGBM,,,,Mantiene,False,0.019100246293847403,0.7817324707158415,0.19916728299031114
+pronostico,MITSUI AUTO FINANCE,Financiera,Financiera,2026-09,2026-06-30,13.0,A,cambio,LightGBM,,,,Mantiene,False,0.0025837552436413164,0.979639884817503,0.01777635993885555
+pronostico_actual,ALFIN BANCO,Banco,Banco,2026-09,2026-10-31,12.0,B,cambio,LightGBM,,,,Sube,False,0.0167964131205015,0.38831990130348687,0.5948836855760117
+pronostico_actual,BANBIF,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,LightGBM,,,,Mantiene,False,0.0016099096961243022,0.9600325916521573,0.03835749865171834
+pronostico_actual,BANCO BCI,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,LightGBM,,,,Mantiene,False,0.0033657031799918594,0.9787311503520517,0.01790314646795664
+pronostico_actual,BANCO DE CREDITO,Banco,Banco,2026-09,2026-10-31,15.0,A,cambio,LightGBM,,,,Mantiene,False,0.0006727635085705417,0.9923794246991965,0.006947811792232885
+pronostico_actual,BANCO EFECTIVA,Banco,Banco,2026-09,2026-10-31,13.0,A,cambio,LightGBM,,,,Mantiene,False,0.006698812497274137,0.9654911959506783,0.027809991552047414
+pronostico_actual,BANCO FALABELLA,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,LightGBM,,,,Mantiene,False,0.0012369920429497639,0.7877819192964383,0.2109810886606119
+pronostico_actual,BANCO GNB,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,LightGBM,,,,Mantiene,False,0.003298513154943186,0.9407776328672909,0.055923853977765954
+pronostico_actual,BANCO PICHINCHA,Banco,Banco,2026-09,2026-10-31,13.0,A,cambio,LightGBM,,,,Mantiene,False,0.002113801441086751,0.9900002541369997,0.007885944421913543
+pronostico_actual,BANCO RIPLEY,Banco,Banco,2026-09,2026-10-31,12.0,B,cambio,LightGBM,,,,Mantiene,False,0.007166286623010619,0.8433714227329973,0.14946229064399197
+pronostico_actual,BANCOM,Banco,Banco,2026-09,2026-10-31,12.0,B,cambio,LightGBM,,,,Mantiene,False,0.0081889939012692,0.9406497909773248,0.051161215121405944
+pronostico_actual,BANK OF CHINA (PERU),Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,LightGBM,,,,Mantiene,False,0.0039026257563387285,0.9855544923038486,0.010542881939812766
+pronostico_actual,BBVA,Banco,Banco,2026-09,2026-10-31,15.0,A,cambio,LightGBM,,,,Mantiene,False,0.0010687999801188195,0.9953907025090131,0.003540497510868002
+pronostico_actual,BN. SANTANDER CONS.,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,LightGBM,,,,Mantiene,False,0.0028104013768232372,0.9171042460133336,0.08008535260984309
+pronostico_actual,CITIBANK DEL PERU,Banco,Banco,2026-09,2026-10-31,15.0,A,cambio,LightGBM,,,,Mantiene,False,0.0018012736127021418,0.9948624001532784,0.003336326234019328
+pronostico_actual,COMPARTAMOS BANCO,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,LightGBM,,,,Mantiene,False,0.0017790666380714292,0.8138106266972008,0.18441030666472788
+pronostico_actual,ICBC PERU BANK S.A.,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,LightGBM,,,,Mantiene,False,0.009178721531267357,0.9522731215408459,0.03854815692788687
+pronostico_actual,INTERBANK,Banco,Banco,2026-09,2026-10-31,15.0,A,cambio,LightGBM,,,,Mantiene,False,0.0004527957648641201,0.9899292921222196,0.009617912112916169
+pronostico_actual,MIBANCO,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,LightGBM,,,,Mantiene,False,0.00044601895390009103,0.9296994053851483,0.0698545756609516
+pronostico_actual,SANTANDER PERU,Banco,Banco,2026-09,2026-10-31,15.0,A,cambio,LightGBM,,,,Mantiene,False,0.0017808084219013338,0.9947826458409121,0.003436545737186481
+pronostico_actual,SCOTIABANK PERU,Banco,Banco,2026-09,2026-10-31,15.0,A,cambio,LightGBM,,,,Mantiene,False,0.0004991559248217009,0.9971292907064951,0.0023715533686831567
+pronostico_actual,CMAC AREQUIPA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,13.0,A,cambio,LightGBM,,,,Mantiene,False,0.0015033863579190497,0.9453137811188982,0.05318283252318254
+pronostico_actual,CMAC CUSCO,Caja Municipal,Caja Municipal,2026-09,2026-10-31,13.0,A,cambio,LightGBM,,,,Mantiene,False,0.0014652158383809677,0.5083504567918672,0.490184327369752
+pronostico_actual,CMAC DEL SANTA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,6.0,C o menor,cambio,LightGBM,,,,Mantiene,False,0.05099874297573936,0.9446785462190673,0.004322710805193362
+pronostico_actual,CMAC HUANCAYO,Caja Municipal,Caja Municipal,2026-09,2026-10-31,13.0,A,cambio,LightGBM,,,,Mantiene,False,0.0005796629992208709,0.9369605664070326,0.06245977059374645
+pronostico_actual,CMAC ICA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,12.0,B,cambio,LightGBM,,,,Mantiene,False,0.00411453978645467,0.7805085629208844,0.21537689729266093
+pronostico_actual,CMAC MAYNAS,Caja Municipal,Caja Municipal,2026-09,2026-10-31,10.0,B,cambio,LightGBM,,,,Mantiene,False,0.007393131204827356,0.9639809716267022,0.028625897168470506
+pronostico_actual,CMAC PAITA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,8.0,C o menor,cambio,LightGBM,,,,Mantiene,False,0.2514732497035415,0.7468033104094381,0.0017234398870203426
+pronostico_actual,CMAC PIURA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,11.0,B,cambio,LightGBM,,,,Mantiene,False,0.005808738926042359,0.9223665203487885,0.0718247407251692
+pronostico_actual,CMAC TACNA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,9.0,C o menor,cambio,LightGBM,,,,Mantiene,False,0.0011775574749913148,0.889721403914854,0.10910103861015467
+pronostico_actual,CMAC TRUJILLO,Caja Municipal,Caja Municipal,2026-09,2026-10-31,12.0,B,cambio,LightGBM,,,,Mantiene,False,0.0016919157652946853,0.7428724516394668,0.25543563259523844
+pronostico_actual,CMCP LIMA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,10.0,B,cambio,LightGBM,,,,Mantiene,False,0.002358193241397103,0.8827781447838036,0.11486366197479933
+pronostico_actual,CRAC CENCOSUD SCOTIA,Caja Rural,Caja Rural,2026-09,2026-10-31,13.0,A,cambio,LightGBM,,,,Mantiene,False,0.007237358061287415,0.8790464568582198,0.11371618508049276
+pronostico_actual,CRAC INCASUR,Caja Rural,Caja Rural,2026-09,2026-10-31,7.0,C o menor,cambio,LightGBM,,,,Mantiene,False,0.007052558227359671,0.8179806298785265,0.17496681189411384
+pronostico_actual,CRAC LOS ANDES,Caja Rural,Caja Rural,2026-09,2026-10-31,9.0,C o menor,cambio,LightGBM,,,,Mantiene,False,0.19962743525553345,0.7852240152602205,0.01514854948424616
+pronostico_actual,CRAC PRYMERA,Caja Rural,Caja Rural,2026-09,2026-10-31,8.0,C o menor,cambio,LightGBM,,,,Mantiene,False,0.00252735134472623,0.94549572504936,0.05197692360591377
+pronostico_actual,FINANC. PROEMPRESA,Financiera,Financiera,2026-09,2026-10-31,8.0,C o menor,cambio,LightGBM,,,,Mantiene,False,0.021979842908728602,0.9570024771724385,0.021017679918832754
+pronostico_actual,FINANCIERA CONFIANZA,Financiera,Financiera,2026-09,2026-10-31,13.0,A,cambio,LightGBM,,,,Mantiene,False,0.0018003825170983174,0.9262761938583399,0.07192342362456182
+pronostico_actual,FINANCIERA QAPAQ,Financiera,Financiera,2026-09,2026-10-31,8.0,C o menor,cambio,LightGBM,,,,Mantiene,False,0.0057058016802606915,0.8517229671978511,0.1425712311218883
+pronostico_actual,FINANCIERA SURGIR,Financiera,Financiera,2026-09,2026-10-31,13.0,A,cambio,LightGBM,,,,Mantiene,False,0.00338344812523171,0.9186932288175361,0.07792332305723222
+pronostico_actual,INFINANCE XP S.A.,Financiera,Financiera,2026-09,2026-10-31,13.0,A,cambio,LightGBM,,,,Mantiene,False,0.00831732386502071,0.9379861425103755,0.05369653362460367
+pronostico_actual,MITSUI AUTO FINANCE,Financiera,Financiera,2026-09,2026-10-31,13.0,A,cambio,LightGBM,,,,Mantiene,False,0.002323110041084679,0.951149766563904,0.046527123395011284
+pronostico,ALFIN BANCO,Banco,Banco,2026-09,2026-06-30,12.0,B,cambio,Red neuronal (MLP),,,,Sube,False,0.19536094177556815,0.36217526648681136,0.44246379173762035
+pronostico,BANBIF,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.06453916584480789,0.6854234908720347,0.2500373432831575
+pronostico,BANCO BCI,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.0686987204268047,0.9009717986330724,0.030329480940122895
+pronostico,BANCO DE CREDITO,Banco,Banco,2026-09,2026-06-30,15.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.0037155652561486415,0.90110026420031,0.09518417054354118
+pronostico,BANCO EFECTIVA,Banco,Banco,2026-09,2026-06-30,13.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.02890590474139776,0.8571135409569003,0.11398055430170202
+pronostico,BANCO FALABELLA,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.004547771230357122,0.8876305484110836,0.10782168035855934
+pronostico,BANCO GNB,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.0630917182813079,0.7853492569771484,0.15155902474154379
+pronostico,BANCO PICHINCHA,Banco,Banco,2026-09,2026-06-30,13.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.031002852131387697,0.8547015240993395,0.11429562376927278
+pronostico,BANCO RIPLEY,Banco,Banco,2026-09,2026-06-30,12.0,B,cambio,Red neuronal (MLP),,,,Sube,False,0.08405101503372184,0.32418480215263645,0.5917641828136416
+pronostico,BANCOM,Banco,Banco,2026-09,2026-06-30,12.0,B,cambio,Red neuronal (MLP),,,,Mantiene,False,0.1338985782828502,0.7242380619978043,0.14186335971934552
+pronostico,BANK OF CHINA (PERU),Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.06117492608395311,0.9051108056201176,0.03371426829592926
+pronostico,BBVA,Banco,Banco,2026-09,2026-06-30,15.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.007643759605188904,0.9281805023308495,0.06417573806396165
+pronostico,BN. SANTANDER CONS.,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.02877559362610721,0.6201371357010754,0.3510872706728174
+pronostico,CITIBANK DEL PERU,Banco,Banco,2026-09,2026-06-30,15.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.0326277224718822,0.9039057556633028,0.06346652186481506
+pronostico,COMPARTAMOS BANCO,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,Red neuronal (MLP),,,,Sube,False,0.017048274516147672,0.22801087300666795,0.7549408524771843
+pronostico,ICBC PERU BANK S.A.,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.03979301521446403,0.7056840839955831,0.25452290078995277
+pronostico,INTERBANK,Banco,Banco,2026-09,2026-06-30,15.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.006706280882871054,0.9638899965592698,0.02940372255785916
+pronostico,MIBANCO,Banco,Banco,2026-09,2026-06-30,14.0,A,cambio,Red neuronal (MLP),,,,Sube,False,0.015817014753940057,0.38683944449520036,0.5973435407508596
+pronostico,SANTANDER PERU,Banco,Banco,2026-09,2026-06-30,15.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.053536587634805836,0.9193663900128707,0.027097022352323592
+pronostico,SCOTIABANK PERU,Banco,Banco,2026-09,2026-06-30,15.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.010792024561377539,0.9670455984212877,0.022162377017334613
+pronostico,CMAC AREQUIPA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,13.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.05769210086860893,0.6427864721422051,0.29952142698918605
+pronostico,CMAC CUSCO,Caja Municipal,Caja Municipal,2026-09,2026-06-30,13.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.008850794318000866,0.5058607504005287,0.4852884552814706
+pronostico,CMAC DEL SANTA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,6.0,C o menor,cambio,Red neuronal (MLP),,,,Baja,False,0.37925319562055615,0.3075307404511016,0.3132160639283423
+pronostico,CMAC HUANCAYO,Caja Municipal,Caja Municipal,2026-09,2026-06-30,13.0,A,cambio,Red neuronal (MLP),,,,Sube,False,0.03563306017540201,0.4146307042015783,0.5497362356230197
+pronostico,CMAC ICA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,12.0,B,cambio,Red neuronal (MLP),,,,Mantiene,False,0.03367916143574707,0.6891694358742496,0.2771514026900033
+pronostico,CMAC MAYNAS,Caja Municipal,Caja Municipal,2026-09,2026-06-30,10.0,B,cambio,Red neuronal (MLP),,,,Sube,False,0.21161612263902968,0.3429369506879683,0.44544692667300206
+pronostico,CMAC PAITA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,8.0,C o menor,cambio,Red neuronal (MLP),,,,Sube,False,0.1967494735195721,0.32504102971575416,0.4782094967646738
+pronostico,CMAC PIURA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,11.0,B,cambio,Red neuronal (MLP),,,,Sube,False,0.001802614157801606,0.042078521917961666,0.9561188639242368
+pronostico,CMAC TACNA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,9.0,C o menor,cambio,Red neuronal (MLP),,,,Sube,False,0.0040801058838850785,0.47920300215003786,0.5167168919660771
+pronostico,CMAC TRUJILLO,Caja Municipal,Caja Municipal,2026-09,2026-06-30,12.0,B,cambio,Red neuronal (MLP),,,,Sube,False,0.014425850938960937,0.4703159640419944,0.5152581850190446
+pronostico,CMCP LIMA,Caja Municipal,Caja Municipal,2026-09,2026-06-30,10.0,B,cambio,Red neuronal (MLP),,,,Mantiene,False,0.005647470258247873,0.7253535719700142,0.268998957771738
+pronostico,CRAC CENCOSUD SCOTIA,Caja Rural,Caja Rural,2026-09,2026-06-30,13.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.08877544125133563,0.8948999438519523,0.01632461489671209
+pronostico,CRAC INCASUR,Caja Rural,Caja Rural,2026-09,2026-06-30,7.0,C o menor,cambio,Red neuronal (MLP),,,,Mantiene,False,0.025689204562649476,0.9668616531505739,0.007449142286776491
+pronostico,CRAC LOS ANDES,Caja Rural,Caja Rural,2026-09,2026-06-30,9.0,C o menor,cambio,Red neuronal (MLP),,,,Baja,False,0.422908421307159,0.3758665777735683,0.20122500091927256
+pronostico,CRAC PRYMERA,Caja Rural,Caja Rural,2026-09,2026-06-30,8.0,C o menor,cambio,Red neuronal (MLP),,,,Mantiene,False,0.10329485323832373,0.6243643496756215,0.2723407970860547
+pronostico,FINANC. PROEMPRESA,Financiera,Financiera,2026-09,2026-06-30,8.0,C o menor,cambio,Red neuronal (MLP),,,,Baja,False,0.3937383348523325,0.5377818283260761,0.0684798368215913
+pronostico,FINANCIERA CONFIANZA,Financiera,Financiera,2026-09,2026-06-30,13.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.035618652642788545,0.6117413133553011,0.35264003400191035
+pronostico,FINANCIERA QAPAQ,Financiera,Financiera,2026-09,2026-06-30,8.0,C o menor,cambio,Red neuronal (MLP),,,,Sube,False,0.0033687962686024266,0.10917704367217228,0.8874541600592253
+pronostico,FINANCIERA SURGIR,Financiera,Financiera,2026-09,2026-06-30,13.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.0271352477439638,0.619086156212297,0.35377859604373907
+pronostico,INFINANCE XP S.A.,Financiera,Financiera,2026-09,2026-06-30,13.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.04715301742870729,0.8124575796437158,0.14038940292757687
+pronostico,MITSUI AUTO FINANCE,Financiera,Financiera,2026-09,2026-06-30,13.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.037118555095644566,0.6291377104364858,0.3337437344678696
+pronostico_actual,ALFIN BANCO,Banco,Banco,2026-09,2026-10-31,12.0,B,cambio,Red neuronal (MLP),,,,Sube,False,0.03071765629669385,0.15939647021648054,0.8098858734868255
+pronostico_actual,BANBIF,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.05099953819443496,0.6131006686514869,0.33589979315407825
+pronostico_actual,BANCO BCI,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.04704751106794586,0.940825992580328,0.012126496351726256
+pronostico_actual,BANCO DE CREDITO,Banco,Banco,2026-09,2026-10-31,15.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.004078390804326539,0.8634620210152153,0.1324595881804581
+pronostico_actual,BANCO EFECTIVA,Banco,Banco,2026-09,2026-10-31,13.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.04135049969349258,0.8837282321046274,0.07492126820188008
+pronostico_actual,BANCO FALABELLA,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.004100933370212458,0.7712731024156283,0.22462596421415923
+pronostico_actual,BANCO GNB,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.07401351282585483,0.8041621262260263,0.12182436094811888
+pronostico_actual,BANCO PICHINCHA,Banco,Banco,2026-09,2026-10-31,13.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.027957126415161127,0.7283535185697372,0.2436893550151016
+pronostico_actual,BANCO RIPLEY,Banco,Banco,2026-09,2026-10-31,12.0,B,cambio,Red neuronal (MLP),,,,Mantiene,False,0.17175574592653212,0.445078808458478,0.38316544561498983
+pronostico_actual,BANCOM,Banco,Banco,2026-09,2026-10-31,12.0,B,cambio,Red neuronal (MLP),,,,Mantiene,False,0.12704007592513047,0.6613473066292874,0.2116126174455821
+pronostico_actual,BANK OF CHINA (PERU),Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.12067325616148358,0.8502940595838814,0.02903268425463516
+pronostico_actual,BBVA,Banco,Banco,2026-09,2026-10-31,15.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.008461447011969306,0.932089784157832,0.05944876883019885
+pronostico_actual,BN. SANTANDER CONS.,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,Red neuronal (MLP),,,,Sube,False,0.007911361948692639,0.19966384985359298,0.7924247881977143
+pronostico_actual,CITIBANK DEL PERU,Banco,Banco,2026-09,2026-10-31,15.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.06342528550706372,0.9259559179882445,0.010618796504691918
+pronostico_actual,COMPARTAMOS BANCO,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,Red neuronal (MLP),,,,Sube,False,0.07297833111577431,0.2579649768861786,0.6690566919980471
+pronostico_actual,ICBC PERU BANK S.A.,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.051775474514186806,0.8546722877563262,0.09355223772948701
+pronostico_actual,INTERBANK,Banco,Banco,2026-09,2026-10-31,15.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.007619279048793463,0.9547499556753017,0.037630765275904796
+pronostico_actual,MIBANCO,Banco,Banco,2026-09,2026-10-31,14.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.02581695614568157,0.5201659437093018,0.45401710014501667
+pronostico_actual,SANTANDER PERU,Banco,Banco,2026-09,2026-10-31,15.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.019002919845004334,0.9039124539138362,0.07708462624115937
+pronostico_actual,SCOTIABANK PERU,Banco,Banco,2026-09,2026-10-31,15.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.010474883385340639,0.9660641186766474,0.023460997938011992
+pronostico_actual,CMAC AREQUIPA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,13.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.04655786165119666,0.5781478630895054,0.37529427525929804
+pronostico_actual,CMAC CUSCO,Caja Municipal,Caja Municipal,2026-09,2026-10-31,13.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.01094589278012327,0.5014177576122286,0.48763634960764807
+pronostico_actual,CMAC DEL SANTA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,6.0,C o menor,cambio,Red neuronal (MLP),,,,Baja,False,0.34033169692600523,0.3194350267964032,0.3402332762775916
+pronostico_actual,CMAC HUANCAYO,Caja Municipal,Caja Municipal,2026-09,2026-10-31,13.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.06376143248211083,0.627419003905037,0.308819563612852
+pronostico_actual,CMAC ICA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,12.0,B,cambio,Red neuronal (MLP),,,,Mantiene,False,0.05563649903544918,0.7353919713431695,0.20897152962138132
+pronostico_actual,CMAC MAYNAS,Caja Municipal,Caja Municipal,2026-09,2026-10-31,10.0,B,cambio,Red neuronal (MLP),,,,Sube,False,0.19458464899488837,0.38758470413904234,0.4178306468660694
+pronostico_actual,CMAC PAITA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,8.0,C o menor,cambio,Red neuronal (MLP),,,,Baja,False,0.5511508004509649,0.3146694544184173,0.13417974513061776
+pronostico_actual,CMAC PIURA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,11.0,B,cambio,Red neuronal (MLP),,,,Sube,False,0.0014977036109609322,0.03234815297187437,0.9661541434171645
+pronostico_actual,CMAC TACNA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,9.0,C o menor,cambio,Red neuronal (MLP),,,,Mantiene,False,0.004529354821507766,0.54751907493839,0.44795157024010224
+pronostico_actual,CMAC TRUJILLO,Caja Municipal,Caja Municipal,2026-09,2026-10-31,12.0,B,cambio,Red neuronal (MLP),,,,Sube,False,0.016735269919285034,0.40318669893084935,0.5800780311498656
+pronostico_actual,CMCP LIMA,Caja Municipal,Caja Municipal,2026-09,2026-10-31,10.0,B,cambio,Red neuronal (MLP),,,,Mantiene,False,0.008269568916374743,0.6153732370692456,0.37635719401437967
+pronostico_actual,CRAC CENCOSUD SCOTIA,Caja Rural,Caja Rural,2026-09,2026-10-31,13.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.06300615745266959,0.9296901337027504,0.007303708844579923
+pronostico_actual,CRAC INCASUR,Caja Rural,Caja Rural,2026-09,2026-10-31,7.0,C o menor,cambio,Red neuronal (MLP),,,,Mantiene,False,0.02186933412063558,0.96965454013119,0.008476125748174407
+pronostico_actual,CRAC LOS ANDES,Caja Rural,Caja Rural,2026-09,2026-10-31,9.0,C o menor,cambio,Red neuronal (MLP),,,,Baja,False,0.5978261521955076,0.28673658759305504,0.11543726021143735
+pronostico_actual,CRAC PRYMERA,Caja Rural,Caja Rural,2026-09,2026-10-31,8.0,C o menor,cambio,Red neuronal (MLP),,,,Mantiene,False,0.12528569762838845,0.6049118396955044,0.269802462676107
+pronostico_actual,FINANC. PROEMPRESA,Financiera,Financiera,2026-09,2026-10-31,8.0,C o menor,cambio,Red neuronal (MLP),,,,Mantiene,False,0.13346158190746432,0.6809424662687221,0.18559595182381358
+pronostico_actual,FINANCIERA CONFIANZA,Financiera,Financiera,2026-09,2026-10-31,13.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.07090953325272596,0.7052806884687088,0.22380977827856527
+pronostico_actual,FINANCIERA QAPAQ,Financiera,Financiera,2026-09,2026-10-31,8.0,C o menor,cambio,Red neuronal (MLP),,,,Sube,False,0.006762535478381373,0.08682773681680046,0.9064097277048182
+pronostico_actual,FINANCIERA SURGIR,Financiera,Financiera,2026-09,2026-10-31,13.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.10895748270123301,0.5253416802415679,0.3657008370571991
+pronostico_actual,INFINANCE XP S.A.,Financiera,Financiera,2026-09,2026-10-31,13.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.0870482324928715,0.810676103629297,0.10227566387783142
+pronostico_actual,MITSUI AUTO FINANCE,Financiera,Financiera,2026-09,2026-10-31,13.0,A,cambio,Red neuronal (MLP),,,,Mantiene,False,0.025421547574139555,0.5775722767241567,0.39700617570170377

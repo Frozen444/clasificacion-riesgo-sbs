@@ -6,3 +6,5 @@ __pycache__/
 data/html/
 # Informes PDF de las clasificadoras: se consultan desde los enlaces de la SBS
 data/pdfs/
+# Excel originales de los indicadores financieros (se vuelven a bajar si hacen falta)
+data/financiero_xls/
